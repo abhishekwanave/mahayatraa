@@ -1,0 +1,529 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "source_ids": [
+      "src-culture-ajanta",
+      "src-asi-monuments",
+      "src-unesco-ajanta",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "source_ids": [
+      "src-culture-ellora",
+      "src-asi-monuments",
+      "src-unesco-ellora",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-unesco-elephanta",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-mahaforest-np",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "source_ids": [
+      "src-mahaforest-sanctuaries",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "source_ids": [
+      "src-mahaarch-conservation",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-matheran",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-amboli",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-unesco-westernghats"
+    ]
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc",
+      "src-mahaforest-np"
+    ]
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-asi-monuments"
+    ]
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-asi-monuments"
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-mahaforest-sanctuaries",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "source_ids": [
+      "src-mahaforest-np",
+      "src-unesco-westernghats"
+    ]
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "source_ids": [
+      "src-mahaforest-sanctuaries",
+      "src-unesco-westernghats",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "source_ids": [
+      "src-unesco-westernghats",
+      "src-maharashtra-tourism",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaforest-sanctuaries"
+    ]
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-asi-monuments"
+    ]
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "source_ids": [
+      "src-maharashtra-tourism"
+    ]
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "source_ids": [
+      "src-unesco-mumbai-victorian",
+      "src-maharashtra-tourism",
+      "src-asi-monuments"
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "source_ids": [
+      "src-asi-monuments",
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation"
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaarch-conservation",
+      "src-asi-monuments",
+      "src-mtdc"
+    ]
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "source_ids": [
+      "src-maharashtra-tourism",
+      "src-mahaforest-sanctuaries",
+      "src-asi-monuments",
+      "src-mtdc"
+    ]
+  }
+]

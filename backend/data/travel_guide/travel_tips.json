@@ -1,0 +1,765 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "travel_tips": [
+      "Carry a small torch or check lighting schedules; flash photography is strictly prohibited inside painted caves.",
+      "Arrive early morning to avoid peak mid-day queues at Caves 1, 2, 16, and 17."
+    ],
+    "restrictions": [
+      "Closed on Mondays.",
+      "Flash photography and tripods are prohibited inside caves to protect murals."
+    ]
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "travel_tips": [
+      "Allocate at least half a day; start with Cave 16 early morning before taking the shuttle to Cave 32.",
+      "Combine with nearby Grishneshwar Jyotirlinga and Daulatabad Fort."
+    ],
+    "restrictions": [
+      "Closed on Tuesdays."
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "travel_tips": [
+      "Catch an early morning ferry to avoid afternoon heat and return ferry queues.",
+      "Beware of monkeys near food stalls along the stepped walkway."
+    ],
+    "restrictions": [
+      "Closed on Mondays.",
+      "Ferry operations may be suspended during heavy monsoon sea conditions."
+    ]
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "travel_tips": [
+      "Check both SGNP park entry and ASI monument entry rules at Borivali Gate.",
+      "Morning visits offer cooler air and forest scenery."
+    ],
+    "restrictions": [
+      "Plastic bags and littering are strictly banned inside Sanjay Gandhi National Park."
+    ]
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "travel_tips": [
+      "Visit on weekday mornings to avoid heavy weekend pilgrim crowds at Ekvira Devi Temple.",
+      "Easily paired with Bhaja Caves on the opposite side of the valley."
+    ],
+    "restrictions": [
+      "Steep stone steps; wear comfortable footwear."
+    ]
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "travel_tips": [
+      "Much quieter than Karla Caves and pairs naturally with a Lohagad Fort morning trek."
+    ],
+    "restrictions": [
+      "Exercise caution near waterfall rocks during heavy monsoon rain."
+    ]
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "travel_tips": [
+      "Carry drinking water and snacks as facilities near the hill base are minimal."
+    ],
+    "restrictions": [
+      "Maintain silence inside the chaitya hall; avoid littering."
+    ]
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "travel_tips": [
+      "Morning climbs offer shaded views and pleasant temperatures before noon."
+    ],
+    "restrictions": [
+      "Climb involves ~250–300 stone steps; avoid feeding monkeys on the trail."
+    ]
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "travel_tips": [
+      "Remember the return climb is uphill out of the gorge—carry ample water."
+    ],
+    "restrictions": [
+      "Located adjacent to forest reserve; avoid staying past dusk."
+    ]
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "travel_tips": [
+      "Book ropeway tickets in advance on weekends and holidays.",
+      "Carry a windcheater and water; the plateau is expansive and sun-exposed."
+    ],
+    "restrictions": [
+      "Ropeway operations may pause during high winds or lightning in monsoon."
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "travel_tips": [
+      "Combine Shivneri with nearby Lenyadri Caves and Ozar Ashtavinayak temples in Junnar."
+    ],
+    "restrictions": [
+      "Open during daylight hours; avoid littering inside heritage precincts."
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "travel_tips": [
+      "Visit in the morning before fog rolls in from the Konkan valley."
+    ],
+    "restrictions": [
+      "Ghat road requires cautious driving in heavy monsoon fog."
+    ]
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "travel_tips": [
+      "Visit on weekday mornings to avoid heavy weekend traffic congestion on the ghat road."
+    ],
+    "restrictions": [
+      "Plastic-free fort zone; local vehicle entry toll applies at the ghat barrier."
+    ]
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "travel_tips": [
+      "Wear sturdy grip shoes in monsoon; wind gusts on Vinchu Kata can be strong."
+    ],
+    "restrictions": [
+      "Avoid cliff edges in thick fog."
+    ]
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "travel_tips": [
+      "Pair with Tarkarli Beach and Tsunami Island water activities."
+    ],
+    "restrictions": [
+      "Ferry service suspends during monsoon sea swells (June–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "travel_tips": [
+      "Carry drinking water and sun cap; little shade exists inside the fort ruins."
+    ],
+    "restrictions": [
+      "Boat crossings stop during rough monsoon months (late May to September)."
+    ]
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "travel_tips": [
+      "Carry a phone torch or hire an authorised fort guide for the dark Andheri tunnel."
+    ],
+    "restrictions": [
+      "Watch your step on steep stone stairs and inside dark passages."
+    ]
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "travel_tips": [
+      "Visit during late afternoon for sea breeze and sunset views along the western ramparts."
+    ],
+    "restrictions": [
+      "Keep safe distance from crashing waves on outer rocks during high tide."
+    ]
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "travel_tips": [
+      "Take a local guide if trekking via Khireshwar or Tolarkhind in fog.",
+      "Water inside Kedareshwar Cave is ice-cold year-round."
+    ],
+    "restrictions": [
+      "Do not approach the unguarded edge of Konkan Kada in strong winds or mist."
+    ]
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "travel_tips": [
+      "Carry at least 2 litres of water per person and good grip shoes for the steep rocky ascent."
+    ],
+    "restrictions": [
+      "Iron railings near rock patches require caution in wet weather."
+    ]
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "travel_tips": [
+      "Easy for families and senior travellers since roads reach all major monuments inside the fort."
+    ],
+    "restrictions": [
+      "Follow ASI monument guidelines inside Ambarkhana and Sajja Kothi."
+    ]
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "travel_tips": [
+      "Visit strawberry farms between December and March.",
+      "Combine with nearby Panchgani (19 km) and Pratapgad Fort (24 km)."
+    ],
+    "restrictions": [
+      "Heavy monsoon fog reduces visibility at viewpoints between July and August."
+    ]
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "travel_tips": [
+      "Visit Table Land at sunrise or sunset for gentle winds and soft light."
+    ],
+    "restrictions": [
+      "Vehicle entry onto parts of Table Land may be restricted to protect plateau ecology."
+    ]
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "travel_tips": [
+      "Avoid peak monsoon Sunday afternoons if you dislike heavy traffic; weekdays are far calmer."
+    ],
+    "restrictions": [
+      "Swimming in deep dam reservoirs is prohibited; follow police barriers at Bhushi Dam."
+    ]
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "travel_tips": [
+      "Pack light backpacks as you will walk along red-mud trails inside town.",
+      "Keep food sealed away from bonnet macaques near viewpoints."
+    ],
+    "restrictions": [
+      "Strictly no private motor vehicles permitted past Dasturi Naka eco-zone boundary."
+    ]
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "travel_tips": [
+      "Pre-monsoon (late May to mid-June) brings natural firefly sightings in forest patches.",
+      "Combine with nearby Randha Falls and Umbrella Falls."
+    ],
+    "restrictions": [
+      "Respect sanctuary quiet hours and avoid flashlights during firefly season."
+    ]
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "travel_tips": [
+      "Carry waterproof shoes and extra dry clothing if visiting between July and September."
+    ],
+    "restrictions": [
+      "Do not venture into dense forest trails at night without certified local naturalists."
+    ]
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "travel_tips": [
+      "Check Dhamma Giri visitor rules before arrival—formal courses require advance registration."
+    ],
+    "restrictions": [
+      "Maintain quietness near meditation campus zones."
+    ]
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "travel_tips": [
+      "Combine Chikhaldara with a buffer-zone wildlife visit in nearby Melghat."
+    ],
+    "restrictions": [
+      "Observe Melghat Tiger Reserve night transit rules on forest roads."
+    ]
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "travel_tips": [
+      "Pair Jawhar with nearby Dabhosa Waterfall and Kalmandavi Waterfall."
+    ],
+    "restrictions": [
+      "Check exterior/interior visiting hours before arriving at Jai Vilas Palace."
+    ]
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "travel_tips": [
+      "Choose government-certified scuba and water-sports operators with life jackets."
+    ],
+    "restrictions": [
+      "Water sports and island boats remain closed during rough monsoon months (June–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "travel_tips": [
+      "Drive along the cliff-hugging Aare-Ware beach road between Ratnagiri and Ganpatipule."
+    ],
+    "restrictions": [
+      "Strong rip currents exist at parts of the beach; follow lifeguard flags before entering water."
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "travel_tips": [
+      "Check daily tide tables before walking out to Kolaba Fort."
+    ],
+    "restrictions": [
+      "Do not stay on Kolaba Fort sandbar as high tide returns."
+    ]
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "travel_tips": [
+      "Visit Korlai Fort lighthouse area late afternoon for views of the Kundalika estuary."
+    ],
+    "restrictions": [
+      "Strong waves in certain spots; avoid swimming deep offshore."
+    ]
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "travel_tips": [
+      "Pre-book home-cooked Modak and Konkani vegetarian/seafood meals with your homestay host."
+    ],
+    "restrictions": [
+      "Keep beaches plastic-free; respect turtle nesting signs if active in winter."
+    ]
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "travel_tips": [
+      "Only walk the outer rocky pradakshina trail during low tide—check tide timings at the temple."
+    ],
+    "restrictions": [
+      "Rocky pradakshina path is dangerous and closed during high tide and rough monsoon swells."
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "travel_tips": [
+      "Easily combined with Velneshwar and Hedvi Dashabhuja Ganesh Temple."
+    ],
+    "restrictions": [
+      "Stay near shallow shoreline as strong undercurrents can occur."
+    ]
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "travel_tips": [
+      "Use the Jaigad–Tavsal car ferry to connect smoothly towards Ganpatipule."
+    ],
+    "restrictions": [
+      "Maintain caution at Hedvi Bamanghal cliffs during high tide."
+    ]
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "travel_tips": [
+      "Visit Vengurla market for locally roasted Sindhudurg cashews and kokum products."
+    ],
+    "restrictions": [
+      "Check lighthouse visiting window before climbing up to the headland."
+    ]
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "travel_tips": [
+      "Pre-book online darshan and aarti slots via the official Sansthan portal on weekends and Thursdays."
+    ],
+    "restrictions": [
+      "Mobile phones and cameras are prohibited inside the Samadhi Mandir complex."
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "travel_tips": [
+      "Visit early morning on weekdays to avoid multi-hour darshan queues.",
+      "Keep belongings safe around monkeys on Brahmagiri steps."
+    ],
+    "restrictions": [
+      "Strict dress code applies for inner sanctum entry; cameras and phones prohibited inside temple."
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "travel_tips": [
+      "Look quietly into high tree canopies along Gupt Bhimashankar trail for sightings of the Shekru (Malabar Giant Squirrel)."
+    ],
+    "restrictions": [
+      "Plastic-free wildlife sanctuary zone; avoid loud noise inside the forest."
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "travel_tips": [
+      "Visit right before or after Ellora Caves; remember Ellora is closed Tuesdays while Grishneshwar stays open daily."
+    ],
+    "restrictions": [
+      "Traditional attire rules apply for men entering the inner garbhagriha."
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "travel_tips": [
+      "Check daily abhisheka and garbhagriha darshan timings at the temple notice board."
+    ],
+    "restrictions": [
+      "Phones and photography restricted inside the sanctum."
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "travel_tips": [
+      "Combine Aundha Nagnath with Parli Vaijnath and Grishneshwar on a Marathwada Jyotirlinga circuit."
+    ],
+    "restrictions": [
+      "Descend carefully down the narrow stone steps into the underground garbhagriha."
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "travel_tips": [
+      "Check official temple trust portal for online darshan booking, especially around Ekadashi days."
+    ],
+    "restrictions": [
+      "Massive pilgrim crowds gather during Ashadi (June–July) and Kartiki (Oct–Nov) Ekadashi; plan accommodation far ahead."
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "travel_tips": [
+      "Avoid Tuesdays, Fridays, and Navratri peak hours if seeking shorter queues."
+    ],
+    "restrictions": [
+      "Cameras and bags must be deposited at cloakrooms before entering the sanctum."
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "travel_tips": [
+      "Follow temple complex heritage etiquette and combine with New Palace Museum and Panhala Fort."
+    ],
+    "restrictions": [
+      "Photography inside the main sanctum is prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "travel_tips": [
+      "Carry wet wipes or wear older clothes if visiting during Sunday or Somvati Amavasya turmeric celebrations."
+    ],
+    "restrictions": [
+      "Palanquin/festival days draw very dense crowds."
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "travel_tips": [
+      "Book core and buffer gypsy permits months in advance strictly through the official Maharashtra Forest Department portal."
+    ],
+    "restrictions": [
+      "Core zones close during monsoon (July–September). Carry original matching photo ID for gate entry."
+    ]
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "travel_tips": [
+      "Sillari and Khursapar gates offer easy day-trip connectivity from Nagpur city."
+    ],
+    "restrictions": [
+      "Core gates close during monsoon months (July–September); strictly follow forest timings."
+    ]
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "travel_tips": [
+      "Combine Semadoh/Kolkas forest stays with Chikhaldara hill station."
+    ],
+    "restrictions": [
+      "Night driving through core forest roads is strictly prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "travel_tips": [
+      "Ideal choice for travellers seeking calmer, less crowded safaris than Tadoba."
+    ],
+    "restrictions": [
+      "Core gates close during the monsoon breeding season (July–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "travel_tips": [
+      "Rent bicycles early morning at the gate for a refreshing ride up to Kanheri base."
+    ],
+    "restrictions": [
+      "Park closed on Mondays (verify gate schedule); single-use plastic strictly banned."
+    ]
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "travel_tips": [
+      "Prior permission from the Forest Range Office is mandatory before entering reserve trails."
+    ],
+    "restrictions": [
+      "Closed during peak monsoon rains; strict wildlife reserve regulations apply."
+    ]
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "travel_tips": [
+      "Early morning safari slots offer the best chance of spotting Indian Gaur herds on open laterite plateaus."
+    ],
+    "restrictions": [
+      "Core sanctuary closes during heavy monsoon months."
+    ]
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "travel_tips": [
+      "Schedule boat rides for 6:30 AM sunrise or 4:30 PM golden hour and carry binoculars/telephoto lenses."
+    ],
+    "restrictions": [
+      "Do not use loud boat engines or disturb nesting/feeding flocks."
+    ]
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "travel_tips": [
+      "Pre-book timed entry slots online during September–October peak bloom; pair with Vajrai Waterfall nearby."
+    ],
+    "restrictions": [
+      "Strictly prohibited to step off designated trails or pluck wildflowers; daily visitor cap enforced during bloom."
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "travel_tips": [
+      "Carry raincoats rather than umbrellas due to strong valley gusts."
+    ],
+    "restrictions": [
+      "Entering the gorge pool below is strictly prohibited; stay inside safety railings."
+    ]
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "travel_tips": [
+      "Wear sturdy grip shoes as the forest trail gets muddy during heavy monsoon."
+    ],
+    "restrictions": [
+      "Avoid crossing slippery streams during flash floods."
+    ]
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "travel_tips": [
+      "Visit alongside Umbrella Falls and Wilson Dam on a single Bhandardara loop."
+    ],
+    "restrictions": [
+      "Stay strictly behind safety barricades along the slippery cliff edge."
+    ]
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "travel_tips": [
+      "The paved viewpoint is accessible even for families, while the lower pool requires a steep climb."
+    ],
+    "restrictions": [
+      "Do not enter deep plunge pools during strong monsoon discharge."
+    ]
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "travel_tips": [
+      "Visit between July and November when flow is strongest; mornings offer clearest gorge views before fog thickens."
+    ],
+    "restrictions": [
+      "Swimming is prohibited at the main cliff drop; stay on forest department pathways."
+    ]
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "travel_tips": [
+      "Check current access permissions at Kune village/resort road before heading down to the stream."
+    ],
+    "restrictions": [
+      "Do not trespass onto private estate tracks or climb slippery gorge ledges."
+    ]
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "travel_tips": [
+      "Visit in late afternoon (4:30–6:30 PM) for golden light on the dome and illuminated reflections until 8 PM."
+    ],
+    "restrictions": [
+      "Open daily; follow ASI photography and lawn conservation guidelines."
+    ]
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "travel_tips": [
+      "Check evening Light & Sound Show language schedules (Marathi/English) at the ASI counter."
+    ],
+    "restrictions": [
+      "Standard ASI monument closing at 6:30 PM except Light & Sound ticketed audience."
+    ]
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "travel_tips": [
+      "Allow 1.5 hours to read the chronological photographic exhibition quietly."
+    ],
+    "restrictions": [
+      "Maintain respectful silence inside the memorial halls and samadhi garden."
+    ]
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "travel_tips": [
+      "Verify weekly closure day (typically Monday) before planning your Kolhapur museum visit."
+    ],
+    "restrictions": [
+      "Photography inside museum galleries is restricted; upper residential floors are private."
+    ]
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "travel_tips": [
+      "Visit at sunrise (6:30–8:00 AM) for soft coastal light and fewer crowds."
+    ],
+    "restrictions": [
+      "Security bag checks apply at plaza entry; drones prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "travel_tips": [
+      "Join the serene evening multi-faith prayer gathering if your schedule permits."
+    ],
+    "restrictions": [
+      "Maintain quiet, contemplative decorum throughout the ashram grounds."
+    ]
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "travel_tips": [
+      "Walk Oval Maidan in the morning and finish at Marine Drive around sunset."
+    ],
+    "restrictions": [
+      "Government buildings like High Court and University have restricted interior visitor access."
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "travel_tips": [
+      "Explore Pune's Peth areas early morning before mid-day traffic picks up."
+    ],
+    "restrictions": [
+      "Check individual museum hours (Raja Kelkar Museum typically opens 10 AM–5:30 PM)."
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "travel_tips": [
+      "Visit Panchavati in the morning or at sunset for evening Godavari Aarti."
+    ],
+    "restrictions": [
+      "Keep ghats clean; follow local dress etiquette inside Kalaram Temple."
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "travel_tips": [
+      "Use the city as your base for day trips to Ellora, Daulatabad, Ajanta, and Lonar."
+    ],
+    "restrictions": [
+      "Check ASI timings for Aurangabad Caves (sunrise to sunset)."
+    ]
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "travel_tips": [
+      "Hire a registered local eco-guide at the forest gate before descending into the crater basin."
+    ],
+    "restrictions": [
+      "Protected Ramsar wetland and wildlife sanctuary; swimming or polluting lake water is prohibited."
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "page_size": "A4",
+  "margins_pt": {"top": 42, "bottom": 42, "left": 42, "right": 42},
+  "font_family": "Helvetica",
+  "currency_prefix": "INR ",
+  "include_generated_timestamp": true
+}

@@ -1,0 +1,804 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "seasonal_guidance": {
+      "summer": "Hot in the Marathwada plains (April–May); plan early morning visits.",
+      "monsoon": "Lush green gorge and seasonal waterfalls along the cliff; carry rain gear.",
+      "winter": "Ideal pleasant weather for walking the stepped cliff pathway."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "seasonal_guidance": {
+      "summer": "Dry heat from April to May; carry sun protection and water.",
+      "monsoon": "Seasonal cascades flow beside the basalt caves.",
+      "winter": "Comfortable daytime temperatures ideal for exploring all 34 caves."
+    },
+    "festivals": [
+      "Ellora-Ajanta Festival (typically winter cultural festival, dates vary annually)"
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "seasonal_guidance": {
+      "summer": "Humid climb of ~120 steps; carry water.",
+      "monsoon": "Rough Arabian Sea swells frequently disrupt boat services.",
+      "winter": "Calm harbour waters and pleasant breeze."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "seasonal_guidance": {
+      "summer": "Warm afternoon sun on exposed basalt steps.",
+      "monsoon": "Cascading streams around the caves; wear non-slip shoes.",
+      "winter": "Cool forest trails and crisp visibility."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "seasonal_guidance": {
+      "summer": "Climb early before midday heat.",
+      "monsoon": "Misty Sahyadri hills; steps can be wet.",
+      "winter": "Clear skies and comfortable climbing weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "seasonal_guidance": {
+      "summer": "Dry hillsides; visit before 10 AM.",
+      "monsoon": "Lush green hills and active waterfall.",
+      "winter": "Ideal trekking and heritage weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "seasonal_guidance": {
+      "summer": "Exposed climb; start early.",
+      "monsoon": "Emerald Pawna valley views from the cave entrance.",
+      "winter": "Crisp morning breeze and clear ridge views."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "seasonal_guidance": {
+      "summer": "Climb early between 7 AM and 9:30 AM.",
+      "monsoon": "Greenery across Trirashmi Hill.",
+      "winter": "Pleasant cool mornings."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "seasonal_guidance": {
+      "summer": "Dry ravine; visit very early.",
+      "monsoon": "Waterfalls cascade near the caves; steps can be slippery.",
+      "winter": "Comfortable temperatures for the gorge climb."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "seasonal_guidance": {
+      "summer": "Warm plateau afternoons; hike early morning.",
+      "monsoon": "Dense fog and strong winds; scenic but slippery steps.",
+      "winter": "Crisp weather and clear Sahyadri views."
+    },
+    "festivals": [
+      "Shiv Rajyabhishek Sohala (June)",
+      "Shiv Jayanti (February)"
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "seasonal_guidance": {
+      "summer": "Start ascent early morning.",
+      "monsoon": "Lush Junnar valley views and cool mist.",
+      "winter": "Best season for walking the entire plateau."
+    },
+    "festivals": [
+      "Shiv Jayanti (February 19)"
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "seasonal_guidance": {
+      "summer": "Pleasantly breezy compared to the plains.",
+      "monsoon": "Dense fog and heavy rainfall; carry rain protection.",
+      "winter": "Crystal-clear views of the Koyna valley."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "seasonal_guidance": {
+      "summer": "Start trek at dawn (5:30–6:30 AM).",
+      "monsoon": "Misty clouds and strong breezes across Khadakwasla backwaters.",
+      "winter": "Crisp sunrise treks."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "seasonal_guidance": {
+      "summer": "Best trekked early morning.",
+      "monsoon": "Iconic waterfalls along the steps and lush clouds.",
+      "winter": "Clear panoramic views across Maval."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "seasonal_guidance": {
+      "summer": "Warm coastal sun; go on morning boats.",
+      "monsoon": "Boats suspended due to rough seas.",
+      "winter": "Calm turquoise waters and pleasant breeze."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "seasonal_guidance": {
+      "summer": "Hot mid-day sun; morning boats recommended.",
+      "monsoon": "Closed to boat crossings in rough seas.",
+      "winter": "Ideal coastal weather for boat rides and Murud beach."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "seasonal_guidance": {
+      "summer": "Steep climb becomes very hot after 10 AM.",
+      "monsoon": "Greenery across the surrounding plains; watch slippery steps.",
+      "winter": "Pleasant climb with wide views towards Ellora."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons; famous Alphonso mango season in Devgad belt.",
+      "monsoon": "Dramatic sea swells crashing against outer bastions.",
+      "winter": "Calm coastal sunshine and clear creek vistas."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "seasonal_guidance": {
+      "summer": "Dry trail; camp or hike before dawn.",
+      "monsoon": "Heavy rains and zero-visibility fog; recommended only with experienced guides.",
+      "winter": "Best clear skies for Konkan Kada views."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "seasonal_guidance": {
+      "summer": "Dry grass and strong heat; start before sunrise.",
+      "monsoon": "Lush carpets of wildflowers (Karvi / Sonki) but very slippery rock patches.",
+      "winter": "Clear Sahyadri ridge views all the way to Rajgad."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "seasonal_guidance": {
+      "summer": "Noticeably cooler than Kolhapur city below.",
+      "monsoon": "Misty ramparts and lush green hills.",
+      "winter": "Crisp weather ideal for heritage walks."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "seasonal_guidance": {
+      "summer": "Cool escape from city heat; evenings remain pleasant.",
+      "monsoon": "Very heavy rainfall and mist; waterfalls thrive though viewpoints stay fogged.",
+      "winter": "Crisp cool nights and strawberry harvest season."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "seasonal_guidance": {
+      "summer": "Pleasant breezes and clear skies.",
+      "monsoon": "Misty plateaus and wildflower blooms.",
+      "winter": "Cool evenings and ideal sightseeing weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons, cooler evenings.",
+      "monsoon": "Signature mist, waterfalls, and overflowing dams.",
+      "winter": "Crisp air ideal for nearby fort treks."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "seasonal_guidance": {
+      "summer": "Shaded forest canopy keeps walks pleasant morning and evening.",
+      "monsoon": "Very heavy rains and dense red mud; full Neral toy train often suspends in monsoon.",
+      "winter": "Clear valley views and brisk walking weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "seasonal_guidance": {
+      "summer": "Warm days, cool lakeside nights; firefly viewing in late May.",
+      "monsoon": "Overflowing Umbrella Falls and misty mountains.",
+      "winter": "Ideal for lakeside camping and Kalsubai summit treks."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "seasonal_guidance": {
+      "summer": "Quiet shaded hill climate.",
+      "monsoon": "Peak misty waterfall wonderland and biodiversity season.",
+      "winter": "Clear forest trails and pleasant sunshine."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "seasonal_guidance": {
+      "summer": "Cooler evenings than surrounding plains.",
+      "monsoon": "Dense fog over Kasara Ghat and cascading valley falls.",
+      "winter": "Crisp trekking conditions."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "seasonal_guidance": {
+      "summer": "Significantly cooler than Nagpur/Amravati plains.",
+      "monsoon": "Misty Satpura ridges and overflowing Bhimkund cascades.",
+      "winter": "Pleasant cool daytime weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons; calm rural atmosphere.",
+      "monsoon": "Emerald valleys and surrounding waterfalls.",
+      "winter": "Crisp cool mornings and art village visits."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "seasonal_guidance": {
+      "summer": "Bright beach mornings; hot midday sand.",
+      "monsoon": "Heavy rains; water activities suspended.",
+      "winter": "Clear visibility and calm sea ideal for diving and houseboats."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "seasonal_guidance": {
+      "summer": "Hot coastal afternoons; Alphonso mango season.",
+      "monsoon": "Dramatic ocean swells and lush green cliffs.",
+      "winter": "Mild sea breeze and calm sunsets."
+    },
+    "festivals": [
+      "Maghi Ganesh Jayanti",
+      "Ganesh Chaturthi"
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "seasonal_guidance": {
+      "summer": "Warm beach afternoons; lively evenings.",
+      "monsoon": "Speedboat ferries pause; Ro-Ro schedules vary.",
+      "winter": "Pleasant coastal breezes and clear sunsets."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "seasonal_guidance": {
+      "summer": "Bright sunlight; relax under casuarina shade.",
+      "monsoon": "Rough surf; swimming unsafe.",
+      "winter": "Ideal coastal weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "seasonal_guidance": {
+      "summer": "Shaded village lanes; warm afternoons.",
+      "monsoon": "Lush Tamhini Ghat drive and dramatic coastline.",
+      "winter": "Calm sea, migratory gulls, and cool evenings."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "seasonal_guidance": {
+      "summer": "Warm coastal air; early morning temple visit.",
+      "monsoon": "Heavy swells pound the basalt headland.",
+      "winter": "Clear tides and peaceful temple ambience."
+    },
+    "festivals": [
+      "Maha Shivaratri"
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "seasonal_guidance": {
+      "summer": "Mango orchard season; breezy evenings.",
+      "monsoon": "Lush green hills and misty creek views.",
+      "winter": "Clear skies and gentle surf."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "seasonal_guidance": {
+      "summer": "Quiet, warm afternoons under coconut shade.",
+      "monsoon": "Heavy coastal rain and dramatic high-tide spray at Hedvi.",
+      "winter": "Calm bay ideal for relaxing."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "seasonal_guidance": {
+      "summer": "Warm coastal sunshine; cashew harvest season.",
+      "monsoon": "Lush green hills and dramatic waves.",
+      "winter": "Clear serene beaches and cool sea air."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "seasonal_guidance": {
+      "summer": "Hot daytime queues; opt for early morning or evening darshan.",
+      "monsoon": "Pleasant rains across the Rahata plains.",
+      "winter": "Comfortable temperatures for temple walks."
+    },
+    "festivals": [
+      "Ram Navami",
+      "Guru Purnima",
+      "Vijayadashami (Punyatithi)"
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "seasonal_guidance": {
+      "summer": "Warm climbs on Brahmagiri after 9 AM.",
+      "monsoon": "Spectacular mist and waterfalls cascading down Brahmagiri cliffs.",
+      "winter": "Crisp weather for pilgrimage and hill climbs."
+    },
+    "festivals": [
+      "Maha Shivaratri",
+      "Shravan Mondays",
+      "Simhastha Kumbh Mela (12-year cycle)"
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "seasonal_guidance": {
+      "summer": "Shaded forest keeps mornings mild.",
+      "monsoon": "Dense fog and heavy rains; watch for slippery forest paths.",
+      "winter": "Clear cool trails ideal for temple and sanctuary walks."
+    },
+    "festivals": [
+      "Maha Shivaratri",
+      "Shravan Month"
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "seasonal_guidance": {
+      "summer": "Warm afternoon stone floors; wear socks or visit early.",
+      "monsoon": "Pleasant rains around Verul hills.",
+      "winter": "Ideal sightseeing weather."
+    },
+    "festivals": [
+      "Maha Shivaratri"
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "seasonal_guidance": {
+      "summer": "Dry Marathwada heat; visit early morning.",
+      "monsoon": "Pleasant green hills around Parli.",
+      "winter": "Comfortable pilgrimage weather."
+    },
+    "festivals": [
+      "Maha Shivaratri",
+      "Vaikuntha Chaturdashi"
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "seasonal_guidance": {
+      "summer": "Hot plains; morning darshan advised.",
+      "monsoon": "Lush agrarian countryside.",
+      "winter": "Cool pleasant daytime weather."
+    },
+    "festivals": [
+      "Maha Shivaratri"
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "seasonal_guidance": {
+      "summer": "Dry Solapur heat; visit dawn or evening.",
+      "monsoon": "High river water and vibrant Ashadi Wari spirit.",
+      "winter": "Comfortable temperatures along the ghats."
+    },
+    "festivals": [
+      "Ashadi Ekadashi",
+      "Kartiki Ekadashi",
+      "Maghi & Chaitra Ekadashi"
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "seasonal_guidance": {
+      "summer": "Very warm afternoons in Marathwada.",
+      "monsoon": "Breezy hills.",
+      "winter": "Pleasant cool weather for darshan."
+    },
+    "festivals": [
+      "Sharadiya Navratri",
+      "Chaitra Navratri"
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons; visit morning or evening.",
+      "monsoon": "Lush surroundings and cool showers.",
+      "winter": "Pleasant evenings around Rankala Lake."
+    },
+    "festivals": [
+      "Kiranotsav (January/November)",
+      "Navratri"
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "seasonal_guidance": {
+      "summer": "Exposed stone courtyard gets warm by midday.",
+      "monsoon": "Breezy green Purandar hills.",
+      "winter": "Crisp cool mornings."
+    },
+    "festivals": [
+      "Champa Shashti",
+      "Somvati Amavasya"
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "seasonal_guidance": {
+      "summer": "Dry deciduous canopy opens up around waterholes, peaking wildlife visibility despite 40°C+ heat.",
+      "monsoon": "Core zones closed (July–September); limited buffer zones may open per forest rules.",
+      "winter": "Pleasant cool morning safaris and lush forest scenery."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "seasonal_guidance": {
+      "summer": "High wildlife activity around streams and waterholes.",
+      "monsoon": "Core zones closed.",
+      "winter": "Crisp forest mornings; pack warm jackets for open jeeps."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "seasonal_guidance": {
+      "summer": "Dry ravines; high afternoon temperatures.",
+      "monsoon": "Core sanctuary closed; spectacular Satpura greenery from Chikhaldara.",
+      "winter": "Cold early mornings in deep valleys."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "seasonal_guidance": {
+      "summer": "Good predator sightings near forest waterholes.",
+      "monsoon": "Core safaris closed.",
+      "winter": "Migratory birds flock to Nawegaon Bandh lake."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "seasonal_guidance": {
+      "summer": "Warm after 10 AM; visit between 7:30 AM and 10 AM.",
+      "monsoon": "Lush green canopy, Karvi flowers (in bloom years), and flowing streams.",
+      "winter": "Pleasant morning walks and birding."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "seasonal_guidance": {
+      "summer": "Dry forest plateaus; warm afternoons.",
+      "monsoon": "Park closes due to extreme rainfall (>3,000 mm).",
+      "winter": "Clear Sahyadri vistas and cool mornings."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons; wildlife gathers near water sources.",
+      "monsoon": "Heavy Sahyadri rains and leeches; sanctuary closes.",
+      "winter": "Crisp forest air and rich birdlife."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "seasonal_guidance": {
+      "summer": "Receding water exposes mudflats; hot after 9 AM.",
+      "monsoon": "High water levels; fewer migratory waders.",
+      "winter": "Peak flamingo and migratory waterfowl season."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "seasonal_guidance": {
+      "summer": "Dry dormant brown plateau.",
+      "monsoon": "Early blooms start mid-August; peak carpets appear September–early October.",
+      "winter": "Quiet scenic plateau without flowers."
+    },
+    "festivals": [
+      "Kaas Wildflower Bloom Season (September–October)"
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "seasonal_guidance": {
+      "summer": "Dry waterfall bed.",
+      "monsoon": "Roaring peak flow with dramatic canyon mist.",
+      "winter": "Mild residual trickle until November."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "seasonal_guidance": {
+      "summer": "Minimal water flow.",
+      "monsoon": "Spectacular roaring white column amidst mist.",
+      "winter": "Gentle clear flow through November."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "seasonal_guidance": {
+      "summer": "Low dam release flow.",
+      "monsoon": "Massive surging river volume and spray.",
+      "winter": "Steady scenic flow until December."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "seasonal_guidance": {
+      "summer": "Light trickle.",
+      "monsoon": "Thunderous full-width amphitheatre cascade.",
+      "winter": "Clear gentle stream and calm kayaking weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "seasonal_guidance": {
+      "summer": "Often dry by April–May.",
+      "monsoon": "Peak flow and rainbow mist in sunshine breaks.",
+      "winter": "Moderate scenic trickle until December."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "seasonal_guidance": {
+      "summer": "Dry cliff face.",
+      "monsoon": "Full three-tiered white cascade through mist.",
+      "winter": "Light post-monsoon flow in October."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "seasonal_guidance": {
+      "summer": "Evening visits (5–8 PM) are comfortable.",
+      "monsoon": "Green gardens against cloudy skies.",
+      "winter": "Pleasant throughout the day."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "seasonal_guidance": {
+      "summer": "Warm midday lawns; visit morning or late afternoon.",
+      "monsoon": "Lush lawns and pleasant evenings.",
+      "winter": "Ideal for walking old Pune's heritage precinct."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "seasonal_guidance": {
+      "summer": "Shaded verandas and quiet lawns.",
+      "monsoon": "Lush green Italian-arch corridors.",
+      "winter": "Pleasant walking weather all day."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "seasonal_guidance": {
+      "summer": "Indoor museum halls stay relatively cool.",
+      "monsoon": "Lush palace grounds.",
+      "winter": "Ideal sightseeing weather."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "seasonal_guidance": {
+      "summer": "Humid afternoons; pleasant evenings by the sea breeze.",
+      "monsoon": "High waves crash along Apollo Bunder seawall.",
+      "winter": "Clear blue skies and lively harbour breeze."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "seasonal_guidance": {
+      "summer": "Very hot Vidarbha summers (42°C+); visit early morning.",
+      "monsoon": "Peaceful shaded rain-washed trees.",
+      "winter": "Crisp cool mornings ideal for walking the grounds."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "seasonal_guidance": {
+      "summer": "Humid afternoons; schedule museum interiors mid-day.",
+      "monsoon": "Heavy downpours along Marine Drive seawall.",
+      "winter": "Pleasant walkable weather and Kala Ghoda Arts Festival (typically Feb)."
+    },
+    "festivals": [
+      "Kala Ghoda Arts Festival (winter)"
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "seasonal_guidance": {
+      "summer": "Warm afternoons; visit Parvati Hill at dawn.",
+      "monsoon": "Lush Parvati hillside and cool showers.",
+      "winter": "Crisp weather ideal for heritage walking."
+    },
+    "festivals": [
+      "Pune Ganeshotsav (August/September)"
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "seasonal_guidance": {
+      "summer": "Dry pleasant evenings despite warm afternoons.",
+      "monsoon": "Swollen Godavari river and misty hills.",
+      "winter": "Crisp cool mornings and grape harvest season (Jan–Mar)."
+    },
+    "festivals": [
+      "Simhastha Kumbh Mela (12-year cycle)",
+      "Ram Navami"
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "seasonal_guidance": {
+      "summer": "Dry heat April–May.",
+      "monsoon": "Pleasant rains across surrounding hills.",
+      "winter": "Ideal weather for city and monument circuits."
+    },
+    "festivals": []
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "seasonal_guidance": {
+      "summer": "Very warm inside the crater bowl after 9:30 AM.",
+      "monsoon": "Lush green crater rim; muddy descent paths.",
+      "winter": "Cool weather and migratory birds on the crater lake."
+    },
+    "festivals": []
+  }
+]

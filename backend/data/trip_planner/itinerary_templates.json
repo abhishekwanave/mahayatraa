@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tmpl-weekend",
+    "name": "Weekend Getaway",
+    "days": 2,
+    "max_destinations": 1,
+    "style": "relaxed"
+  },
+  {
+    "id": "tmpl-short",
+    "name": "Short Trip",
+    "days": 3,
+    "max_destinations": 2,
+    "style": "moderate"
+  },
+  {
+    "id": "tmpl-standard",
+    "name": "Standard Tour",
+    "days": 5,
+    "max_destinations": 3,
+    "style": "moderate"
+  },
+  {
+    "id": "tmpl-extended",
+    "name": "Extended Explorer",
+    "days": 7,
+    "max_destinations": 5,
+    "style": "comprehensive"
+  },
+  {
+    "id": "tmpl-grand",
+    "name": "Grand Maharashtra Tour",
+    "days": 10,
+    "max_destinations": 7,
+    "style": "comprehensive"
+  }
+]

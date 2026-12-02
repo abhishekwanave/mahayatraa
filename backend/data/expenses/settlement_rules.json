@@ -1,0 +1,18 @@
+{
+  "currency": "INR",
+  "precision_decimals": 2,
+  "minimum_settlement_threshold_inr": 0.01,
+  "algorithm": "greedy_net_balance_simplification",
+  "rules": [
+    {
+      "rule_id": "set-001",
+      "name": "Net Balance Conservation",
+      "description": "Sum of all member net balances across a trip must equal zero within rounding precision."
+    },
+    {
+      "rule_id": "set-002",
+      "name": "Settlement Direction",
+      "description": "Recorded settlements transfer from debtor to creditor and reduce outstanding balances immediately."
+    }
+  ]
+}

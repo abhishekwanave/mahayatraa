@@ -1,0 +1,6 @@
+{
+  "date_format": "YYYY-MM-DD",
+  "min_trip_duration_days": 1,
+  "max_trip_duration_days": 30,
+  "enforce_end_after_or_equal_start": true
+}

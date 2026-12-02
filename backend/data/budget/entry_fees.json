@@ -1,0 +1,701 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 40,
+      "foreign_adult_inr": 600,
+      "children_under_15": "Free",
+      "notes": "ASI counter rate; online e-ticket is INR 35 (Indian). Separate parking and eco-shuttle charges apply at Fardapur T-Point.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 40,
+      "foreign_adult_inr": 600,
+      "children_under_15": "Free",
+      "notes": "ASI counter ticket; online e-ticket is INR 35 (Indian). Internal shuttle to Jain caves is charged separately.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 40,
+      "foreign_adult_inr": 600,
+      "children_under_15": "Free",
+      "notes": "ASI monument ticket only; round-trip ferry from Gateway of India and local island jetty tax (~INR 10) are separate.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Requires both Sanjay Gandhi National Park forest entry fee and ASI Kanheri monument ticket; verify current tariff at Borivali Gate / ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected monument ticket applies; verify current counter/online fee via ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected monument; verify current ticket tariff on ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected site; check ASI guidelines for current entry rules."
+    }
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI monument ticket applies at cave entry; verify current fee on ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected monument; verify applicable entry ticket at site or ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI monument; verify current monument ticket and separate private Raigad Ropeway fare before travel."
+    }
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected monument; verify current counter/online rules via ASI portal."
+    }
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "No fixed ASI ticket counter noted; verify local parking or guide charges on site."
+    }
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Foot trek has local forest/conservation rules; vehicle entry up the ghat carries a separate toll."
+    }
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected fort; check ASI / local gram panchayat parking rules on arrival."
+    }
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI monument; ferry ticket from Malvan Jetty and any applicable ASI fee are checked at boarding/entry."
+    }
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI monument; Rajapuri sailboat transfer fare and entry rules apply at the jetty."
+    }
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 25,
+      "foreign_adult_inr": 300,
+      "children_under_15": "Free",
+      "notes": "ASI monument ticket range INR 20–25 for Indian visitors; verify online e-ticket option via ASI.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected coastal fort; check local entry status on arrival."
+    }
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Located in Kalsubai-Harishchandragad Sanctuary zone; forest check-post entry or village parking charges may apply."
+    }
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "No standard ASI gate counter; local village parking fees may apply at Velhe."
+    }
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI-protected monuments on Panhala; verify local hill-station municipal vehicle entry charges."
+    }
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Municipal hill-station entry/eco-tax applies at highway checkposts; boating and strawberry farm entry are charged separately."
+    }
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Municipal hill-station entry toll applies at Wai/Panchgani entry; viewpoint parking may be charged locally."
+    }
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Public hill-station viewpoints have no central entry ticket; local parking tolls apply at Lion's Point and Bhushi Dam."
+    }
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Municipal eco-zone capitation fee applies at Dasturi/Matheran entry; toy train tickets are separate via Indian Railways."
+    }
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Open lakeside access; Kalsubai-Harishchandragad Sanctuary forest check-post fees may apply on specific trails."
+    }
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "No central monument ticket; local waterfall parking/maintenance fees may apply."
+    }
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open hill-station viewpoints; check specific adventure or resort access rules locally."
+    }
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Municipal/forest barrier tolls apply on approach; Gavilgad Fort entry follows local rules."
+    }
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Open viewpoints; check local entry status for Jai Vilas Palace grounds."
+    }
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Public beach access is open; scuba, snorkelling, and Devbag boat rides are priced per operator."
+    }
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Beach and temple entry are open; Prachin Konkan museum and parking carry separate nominal fees."
+    }
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Public beach; ferry tickets and any horse-cart or ASI Kolaba Fort fees apply separately."
+    }
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open public beach; local parking charges apply near beach access."
+    }
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open village beach; local gram panchayat parking fee may apply."
+    }
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple and beach access; nominal local parking fee may apply."
+    }
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open beach and temple; lighthouse visitor entry carries a nominal separate fee when open."
+    }
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open beach and temple access."
+    }
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open public beaches; lighthouse compound entry carries nominal government fees when open."
+    }
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "General darshan is free; optional paid priority darshan/aarti passes are issued by Shri Saibaba Sansthan Trust."
+    }
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "General temple darshan is open; optional VIP/special darshan passes managed by the temple trust."
+    }
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Temple darshan is open; Maharashtra Forest Department sanctuary entry toll applies at the forest checkpost."
+    }
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple entry; shoe-stand and parking carry nominal local fees."
+    }
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple darshan; check trust counter for optional special puja receipts."
+    }
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple entry; local trust manages optional special puja passes."
+    }
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Darshan is free; online time-slot registration is handled via Shri Vitthal Rukmini Mandir Samiti."
+    }
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "General darshan is free; optional paid passes managed by the Temple Sansthan."
+    }
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple entry managed by Paschim Maharashtra Devasthan Samiti."
+    }
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open temple entry; local parking fees apply at the hill base."
+    }
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Safari permit, gypsy hire, and guide charges vary by core/buffer gate, weekday/weekend, and nationality on mytadoba.mahaforest.gov.in."
+    }
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Verify official Maharashtra Forest Department safari permit, vehicle, and guide tariffs before booking."
+    }
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Forest entry and safari permits are issued via Maharashtra Forest Department gates at Semadoh/Shahanur."
+    }
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Verify core/buffer safari permit fees and vehicle rates through Maharashtra Forest Department."
+    }
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Maharashtra Forest Department entry ticket applies at Borivali/Yeoor gates; shuttle, cycle, and Kanheri Cave fees are separate."
+    }
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Requires Sahyadri Tiger Reserve / Chandoli forest department permit; verify current gate tariff."
+    }
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Forest department entry and vehicle/guide fees apply at Dajipur gate."
+    }
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open wetland banks; local boat hire and bird-guide fees are paid directly to community operators."
+    }
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "entry_fee": {
+      "fee_policy": "permit_required_variable",
+      "verification_status": "unverified",
+      "notes": "Timed online entry slot fee enforced by Kaas Plateau management during bloom season; verify current slot fee on official booking portal."
+    }
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Nominal local forest/gram panchayat entry and parking fee collected at the gate."
+    }
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Local village conservation/parking fee collected at Bhambavli entry."
+    }
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open viewpoint; local parking fees apply."
+    }
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Open viewpoint; adventure sports and resort entry carry operator fees."
+    }
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Maharashtra Forest Department entry ticket collected at the Lingmala forest gate."
+    }
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Roadside valley views are open; direct trail access depends on local village/safety advisories."
+    }
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 25,
+      "foreign_adult_inr": 300,
+      "children_under_15": "Free",
+      "notes": "ASI monument ticket range INR 20–25 (Indian); verify online e-ticket discount via ASI portal.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "entry_fee": {
+      "fee_policy": "asi_ticketed",
+      "verification_status": "verified",
+      "indian_adult_inr": 25,
+      "foreign_adult_inr": 300,
+      "children_under_15": "Free",
+      "notes": "ASI daytime entry ticket INR 25 (Indian); evening Light and Sound Show requires a separate ticket.",
+      "applicable_as_of": "2026-11"
+    }
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "ASI/Memorial Society entry ticket applies at the main gate; verify current tariff on arrival."
+    }
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Museum trust entry ticket applies at gate; verify current visitor timings and fee on site."
+    }
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Waterfront monument plaza is open to the public; ferry rides and harbour cruises are ticketed separately."
+    }
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Ashram grounds welcome visitors without commercial admission charges; verify Yatri Niwas stay tariffs with the trust."
+    }
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Open street heritage walks; CSMVS Museum charges a separate published museum admission fee."
+    }
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Pataleshwar ASI cave and Parvati Hill are open/nominal; Raja Dinkar Kelkar Museum charges an official museum ticket."
+    }
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "entry_fee": {
+      "fee_policy": "open_access",
+      "verification_status": "unverified",
+      "notes": "Ramkund ghats and Kalaram Temple have open access; regional museums/vineyard tours carry separate entry fees."
+    }
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Panchakki, Soneri Mahal, and Aurangabad Caves each carry modest separate monument tickets."
+    }
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "entry_fee": {
+      "fee_policy": "check_official_portal",
+      "verification_status": "unverified",
+      "notes": "Maharashtra Forest Department sanctuary entry and local guide charges apply at the crater gate."
+    }
+  }
+]

@@ -1,0 +1,529 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "restrictions": [
+      "Closed on Mondays.",
+      "Flash photography and tripods are prohibited inside caves to protect murals."
+    ]
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "restrictions": [
+      "Closed on Tuesdays."
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "restrictions": [
+      "Closed on Mondays.",
+      "Ferry operations may be suspended during heavy monsoon sea conditions."
+    ]
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "restrictions": [
+      "Plastic bags and littering are strictly banned inside Sanjay Gandhi National Park."
+    ]
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "restrictions": [
+      "Steep stone steps; wear comfortable footwear."
+    ]
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "restrictions": [
+      "Exercise caution near waterfall rocks during heavy monsoon rain."
+    ]
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "restrictions": [
+      "Maintain silence inside the chaitya hall; avoid littering."
+    ]
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "restrictions": [
+      "Climb involves ~250–300 stone steps; avoid feeding monkeys on the trail."
+    ]
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "restrictions": [
+      "Located adjacent to forest reserve; avoid staying past dusk."
+    ]
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "restrictions": [
+      "Ropeway operations may pause during high winds or lightning in monsoon."
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "restrictions": [
+      "Open during daylight hours; avoid littering inside heritage precincts."
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "restrictions": [
+      "Ghat road requires cautious driving in heavy monsoon fog."
+    ]
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "restrictions": [
+      "Plastic-free fort zone; local vehicle entry toll applies at the ghat barrier."
+    ]
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "restrictions": [
+      "Avoid cliff edges in thick fog."
+    ]
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "restrictions": [
+      "Ferry service suspends during monsoon sea swells (June–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "restrictions": [
+      "Boat crossings stop during rough monsoon months (late May to September)."
+    ]
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "restrictions": [
+      "Watch your step on steep stone stairs and inside dark passages."
+    ]
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "restrictions": [
+      "Keep safe distance from crashing waves on outer rocks during high tide."
+    ]
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "restrictions": [
+      "Do not approach the unguarded edge of Konkan Kada in strong winds or mist."
+    ]
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "restrictions": [
+      "Iron railings near rock patches require caution in wet weather."
+    ]
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "restrictions": [
+      "Follow ASI monument guidelines inside Ambarkhana and Sajja Kothi."
+    ]
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "restrictions": [
+      "Heavy monsoon fog reduces visibility at viewpoints between July and August."
+    ]
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "restrictions": [
+      "Vehicle entry onto parts of Table Land may be restricted to protect plateau ecology."
+    ]
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "restrictions": [
+      "Swimming in deep dam reservoirs is prohibited; follow police barriers at Bhushi Dam."
+    ]
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "restrictions": [
+      "Strictly no private motor vehicles permitted past Dasturi Naka eco-zone boundary."
+    ]
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "restrictions": [
+      "Respect sanctuary quiet hours and avoid flashlights during firefly season."
+    ]
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "restrictions": [
+      "Do not venture into dense forest trails at night without certified local naturalists."
+    ]
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "restrictions": [
+      "Maintain quietness near meditation campus zones."
+    ]
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "restrictions": [
+      "Observe Melghat Tiger Reserve night transit rules on forest roads."
+    ]
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "restrictions": [
+      "Check exterior/interior visiting hours before arriving at Jai Vilas Palace."
+    ]
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "restrictions": [
+      "Water sports and island boats remain closed during rough monsoon months (June–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "restrictions": [
+      "Strong rip currents exist at parts of the beach; follow lifeguard flags before entering water."
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "restrictions": [
+      "Do not stay on Kolaba Fort sandbar as high tide returns."
+    ]
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "restrictions": [
+      "Strong waves in certain spots; avoid swimming deep offshore."
+    ]
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "restrictions": [
+      "Keep beaches plastic-free; respect turtle nesting signs if active in winter."
+    ]
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "restrictions": [
+      "Rocky pradakshina path is dangerous and closed during high tide and rough monsoon swells."
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "restrictions": [
+      "Stay near shallow shoreline as strong undercurrents can occur."
+    ]
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "restrictions": [
+      "Maintain caution at Hedvi Bamanghal cliffs during high tide."
+    ]
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "restrictions": [
+      "Check lighthouse visiting window before climbing up to the headland."
+    ]
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "restrictions": [
+      "Mobile phones and cameras are prohibited inside the Samadhi Mandir complex."
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "restrictions": [
+      "Strict dress code applies for inner sanctum entry; cameras and phones prohibited inside temple."
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "restrictions": [
+      "Plastic-free wildlife sanctuary zone; avoid loud noise inside the forest."
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "restrictions": [
+      "Traditional attire rules apply for men entering the inner garbhagriha."
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "restrictions": [
+      "Phones and photography restricted inside the sanctum."
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "restrictions": [
+      "Descend carefully down the narrow stone steps into the underground garbhagriha."
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "restrictions": [
+      "Massive pilgrim crowds gather during Ashadi (June–July) and Kartiki (Oct–Nov) Ekadashi; plan accommodation far ahead."
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "restrictions": [
+      "Cameras and bags must be deposited at cloakrooms before entering the sanctum."
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "restrictions": [
+      "Photography inside the main sanctum is prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "restrictions": [
+      "Palanquin/festival days draw very dense crowds."
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "restrictions": [
+      "Core zones close during monsoon (July–September). Carry original matching photo ID for gate entry."
+    ]
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "restrictions": [
+      "Core gates close during monsoon months (July–September); strictly follow forest timings."
+    ]
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "restrictions": [
+      "Night driving through core forest roads is strictly prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "restrictions": [
+      "Core gates close during the monsoon breeding season (July–September)."
+    ]
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "restrictions": [
+      "Park closed on Mondays (verify gate schedule); single-use plastic strictly banned."
+    ]
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "restrictions": [
+      "Closed during peak monsoon rains; strict wildlife reserve regulations apply."
+    ]
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "restrictions": [
+      "Core sanctuary closes during heavy monsoon months."
+    ]
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "restrictions": [
+      "Do not use loud boat engines or disturb nesting/feeding flocks."
+    ]
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "restrictions": [
+      "Strictly prohibited to step off designated trails or pluck wildflowers; daily visitor cap enforced during bloom."
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "restrictions": [
+      "Entering the gorge pool below is strictly prohibited; stay inside safety railings."
+    ]
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "restrictions": [
+      "Avoid crossing slippery streams during flash floods."
+    ]
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "restrictions": [
+      "Stay strictly behind safety barricades along the slippery cliff edge."
+    ]
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "restrictions": [
+      "Do not enter deep plunge pools during strong monsoon discharge."
+    ]
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "restrictions": [
+      "Swimming is prohibited at the main cliff drop; stay on forest department pathways."
+    ]
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "restrictions": [
+      "Do not trespass onto private estate tracks or climb slippery gorge ledges."
+    ]
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "restrictions": [
+      "Open daily; follow ASI photography and lawn conservation guidelines."
+    ]
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "restrictions": [
+      "Standard ASI monument closing at 6:30 PM except Light & Sound ticketed audience."
+    ]
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "restrictions": [
+      "Maintain respectful silence inside the memorial halls and samadhi garden."
+    ]
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "restrictions": [
+      "Photography inside museum galleries is restricted; upper residential floors are private."
+    ]
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "restrictions": [
+      "Security bag checks apply at plaza entry; drones prohibited."
+    ]
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "restrictions": [
+      "Maintain quiet, contemplative decorum throughout the ashram grounds."
+    ]
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "restrictions": [
+      "Government buildings like High Court and University have restricted interior visitor access."
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "restrictions": [
+      "Check individual museum hours (Raja Kelkar Museum typically opens 10 AM–5:30 PM)."
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "restrictions": [
+      "Keep ghats clean; follow local dress etiquette inside Kalaram Temple."
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "restrictions": [
+      "Check ASI timings for Aurangabad Caves (sunrise to sunset)."
+    ]
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "restrictions": [
+      "Protected Ramsar wetland and wildlife sanctuary; swimming or polluting lake water is prohibited."
+    ]
+  }
+]

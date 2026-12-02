@@ -1,0 +1,1129 @@
+[
+  {
+    "tag": "unesco",
+    "destination_ids": [
+      "dest-ajanta-caves",
+      "dest-ellora-caves",
+      "dest-elephanta-caves",
+      "dest-mumbai-heritage"
+    ]
+  },
+  {
+    "tag": "buddhist-caves",
+    "destination_ids": [
+      "dest-ajanta-caves",
+      "dest-kanheri-caves",
+      "dest-karla-caves",
+      "dest-bhaja-caves",
+      "dest-bedsa-caves",
+      "dest-pandavleni-caves",
+      "dest-pitalkhora-caves"
+    ]
+  },
+  {
+    "tag": "murals",
+    "destination_ids": [
+      "dest-ajanta-caves"
+    ]
+  },
+  {
+    "tag": "heritage",
+    "destination_ids": [
+      "dest-ajanta-caves",
+      "dest-ellora-caves",
+      "dest-elephanta-caves",
+      "dest-kanheri-caves",
+      "dest-bhaja-caves"
+    ]
+  },
+  {
+    "tag": "asi-monument",
+    "destination_ids": [
+      "dest-ajanta-caves",
+      "dest-ellora-caves",
+      "dest-elephanta-caves",
+      "dest-kanheri-caves",
+      "dest-karla-caves",
+      "dest-bhaja-caves",
+      "dest-pandavleni-caves",
+      "dest-pitalkhora-caves",
+      "dest-raigad-fort",
+      "dest-shivneri-fort",
+      "dest-lohagad-fort",
+      "dest-sindhudurg-fort",
+      "dest-murud-janjira-fort",
+      "dest-daulatabad-fort",
+      "dest-vijaydurg-fort",
+      "dest-panhala-fort",
+      "dest-bibi-ka-maqbara",
+      "dest-shaniwar-wada"
+    ]
+  },
+  {
+    "tag": "monolithic-temple",
+    "destination_ids": [
+      "dest-ellora-caves"
+    ]
+  },
+  {
+    "tag": "kailasa",
+    "destination_ids": [
+      "dest-ellora-caves"
+    ]
+  },
+  {
+    "tag": "island-caves",
+    "destination_ids": [
+      "dest-elephanta-caves"
+    ]
+  },
+  {
+    "tag": "mumbai-harbour",
+    "destination_ids": [
+      "dest-elephanta-caves"
+    ]
+  },
+  {
+    "tag": "mumbai",
+    "destination_ids": [
+      "dest-kanheri-caves",
+      "dest-sanjay-gandhi-np",
+      "dest-gateway-of-india",
+      "dest-mumbai-heritage"
+    ]
+  },
+  {
+    "tag": "national-park",
+    "destination_ids": [
+      "dest-kanheri-caves",
+      "dest-sanjay-gandhi-np",
+      "dest-chandoli-np"
+    ]
+  },
+  {
+    "tag": "lonavala",
+    "destination_ids": [
+      "dest-karla-caves",
+      "dest-lohagad-fort",
+      "dest-kune-falls"
+    ]
+  },
+  {
+    "tag": "chaitya",
+    "destination_ids": [
+      "dest-karla-caves"
+    ]
+  },
+  {
+    "tag": "malavli",
+    "destination_ids": [
+      "dest-bhaja-caves"
+    ]
+  },
+  {
+    "tag": "kamshet",
+    "destination_ids": [
+      "dest-bedsa-caves"
+    ]
+  },
+  {
+    "tag": "satavahana",
+    "destination_ids": [
+      "dest-bedsa-caves",
+      "dest-pandavleni-caves"
+    ]
+  },
+  {
+    "tag": "offbeat",
+    "destination_ids": [
+      "dest-bedsa-caves"
+    ]
+  },
+  {
+    "tag": "nashik",
+    "destination_ids": [
+      "dest-pandavleni-caves",
+      "dest-igatpuri",
+      "dest-trimbakeshwar",
+      "dest-nashik-panchavati"
+    ]
+  },
+  {
+    "tag": "satmala",
+    "destination_ids": [
+      "dest-pitalkhora-caves"
+    ]
+  },
+  {
+    "tag": "early-hinayana",
+    "destination_ids": [
+      "dest-pitalkhora-caves"
+    ]
+  },
+  {
+    "tag": "maratha-capital",
+    "destination_ids": [
+      "dest-raigad-fort"
+    ]
+  },
+  {
+    "tag": "shivaji-maharaj",
+    "destination_ids": [
+      "dest-raigad-fort",
+      "dest-shivneri-fort",
+      "dest-torna-fort"
+    ]
+  },
+  {
+    "tag": "hill-fort",
+    "destination_ids": [
+      "dest-raigad-fort",
+      "dest-shivneri-fort",
+      "dest-pratapgad-fort",
+      "dest-sinhagad-fort",
+      "dest-lohagad-fort",
+      "dest-daulatabad-fort",
+      "dest-harishchandragad-fort",
+      "dest-torna-fort",
+      "dest-panhala-fort"
+    ]
+  },
+  {
+    "tag": "ropeway",
+    "destination_ids": [
+      "dest-raigad-fort"
+    ]
+  },
+  {
+    "tag": "junnar",
+    "destination_ids": [
+      "dest-shivneri-fort"
+    ]
+  },
+  {
+    "tag": "maratha-history",
+    "destination_ids": [
+      "dest-pratapgad-fort",
+      "dest-shaniwar-wada"
+    ]
+  },
+  {
+    "tag": "mahabaleshwar",
+    "destination_ids": [
+      "dest-pratapgad-fort",
+      "dest-lingmala-waterfall"
+    ]
+  },
+  {
+    "tag": "pune",
+    "destination_ids": [
+      "dest-sinhagad-fort",
+      "dest-bhimashankar",
+      "dest-jejuri",
+      "dest-shaniwar-wada",
+      "dest-aga-khan-palace",
+      "dest-pune-heritage"
+    ]
+  },
+  {
+    "tag": "trekking",
+    "destination_ids": [
+      "dest-sinhagad-fort",
+      "dest-lohagad-fort",
+      "dest-harishchandragad-fort",
+      "dest-torna-fort"
+    ]
+  },
+  {
+    "tag": "tanaji-malusare",
+    "destination_ids": [
+      "dest-sinhagad-fort"
+    ]
+  },
+  {
+    "tag": "sea-fort",
+    "destination_ids": [
+      "dest-sindhudurg-fort",
+      "dest-murud-janjira-fort",
+      "dest-vijaydurg-fort",
+      "dest-alibaug-beach"
+    ]
+  },
+  {
+    "tag": "maratha-navy",
+    "destination_ids": [
+      "dest-sindhudurg-fort",
+      "dest-vijaydurg-fort"
+    ]
+  },
+  {
+    "tag": "malvan",
+    "destination_ids": [
+      "dest-sindhudurg-fort",
+      "dest-tarkarli-beach"
+    ]
+  },
+  {
+    "tag": "konkan",
+    "destination_ids": [
+      "dest-murud-janjira-fort",
+      "dest-tarkarli-beach",
+      "dest-ganpatipule-beach",
+      "dest-alibaug-beach",
+      "dest-kashid-beach",
+      "dest-diveagar-beach",
+      "dest-harihareshwar-beach",
+      "dest-guhagar-beach",
+      "dest-velneshwar-beach",
+      "dest-vengurla-beach"
+    ]
+  },
+  {
+    "tag": "murud",
+    "destination_ids": [
+      "dest-murud-janjira-fort"
+    ]
+  },
+  {
+    "tag": "devagiri",
+    "destination_ids": [
+      "dest-daulatabad-fort"
+    ]
+  },
+  {
+    "tag": "yadava",
+    "destination_ids": [
+      "dest-daulatabad-fort"
+    ]
+  },
+  {
+    "tag": "sindhudurg",
+    "destination_ids": [
+      "dest-vijaydurg-fort",
+      "dest-amboli",
+      "dest-vengurla-beach"
+    ]
+  },
+  {
+    "tag": "konkan-kada",
+    "destination_ids": [
+      "dest-harishchandragad-fort"
+    ]
+  },
+  {
+    "tag": "sahyadri",
+    "destination_ids": [
+      "dest-harishchandragad-fort",
+      "dest-mahabaleshwar",
+      "dest-chandoli-np",
+      "dest-thoseghar-waterfall"
+    ]
+  },
+  {
+    "tag": "highest-pune-fort",
+    "destination_ids": [
+      "dest-torna-fort"
+    ]
+  },
+  {
+    "tag": "kolhapur",
+    "destination_ids": [
+      "dest-panhala-fort",
+      "dest-kolhapur-mahalaxmi",
+      "dest-radhanagari-wls",
+      "dest-new-palace-kolhapur"
+    ]
+  },
+  {
+    "tag": "family-friendly",
+    "destination_ids": [
+      "dest-panhala-fort",
+      "dest-mahabaleshwar",
+      "dest-panchgani"
+    ]
+  },
+  {
+    "tag": "hill-station",
+    "destination_ids": [
+      "dest-mahabaleshwar",
+      "dest-panchgani",
+      "dest-lonavala-khandala",
+      "dest-matheran",
+      "dest-bhandardara",
+      "dest-amboli",
+      "dest-igatpuri",
+      "dest-chikhaldara",
+      "dest-jawhar"
+    ]
+  },
+  {
+    "tag": "strawberries",
+    "destination_ids": [
+      "dest-mahabaleshwar"
+    ]
+  },
+  {
+    "tag": "table-land",
+    "destination_ids": [
+      "dest-panchgani"
+    ]
+  },
+  {
+    "tag": "satara",
+    "destination_ids": [
+      "dest-panchgani",
+      "dest-kaas-plateau",
+      "dest-thoseghar-waterfall",
+      "dest-vajrai-waterfall",
+      "dest-lingmala-waterfall"
+    ]
+  },
+  {
+    "tag": "monsoon",
+    "destination_ids": [
+      "dest-lonavala-khandala",
+      "dest-amboli",
+      "dest-thoseghar-waterfall",
+      "dest-vajrai-waterfall",
+      "dest-randha-falls",
+      "dest-dabhosa-waterfall",
+      "dest-kune-falls"
+    ]
+  },
+  {
+    "tag": "weekend-getaway",
+    "destination_ids": [
+      "dest-lonavala-khandala"
+    ]
+  },
+  {
+    "tag": "bhor-ghat",
+    "destination_ids": [
+      "dest-lonavala-khandala"
+    ]
+  },
+  {
+    "tag": "eco-sensitive",
+    "destination_ids": [
+      "dest-matheran"
+    ]
+  },
+  {
+    "tag": "vehicle-free",
+    "destination_ids": [
+      "dest-matheran"
+    ]
+  },
+  {
+    "tag": "toy-train",
+    "destination_ids": [
+      "dest-matheran"
+    ]
+  },
+  {
+    "tag": "lakeside",
+    "destination_ids": [
+      "dest-bhandardara"
+    ]
+  },
+  {
+    "tag": "kalsubai",
+    "destination_ids": [
+      "dest-bhandardara"
+    ]
+  },
+  {
+    "tag": "camping",
+    "destination_ids": [
+      "dest-bhandardara"
+    ]
+  },
+  {
+    "tag": "biodiversity",
+    "destination_ids": [
+      "dest-amboli"
+    ]
+  },
+  {
+    "tag": "vipassana",
+    "destination_ids": [
+      "dest-igatpuri"
+    ]
+  },
+  {
+    "tag": "kasara-ghat",
+    "destination_ids": [
+      "dest-igatpuri"
+    ]
+  },
+  {
+    "tag": "vidarbha",
+    "destination_ids": [
+      "dest-chikhaldara",
+      "dest-tadoba-andhari",
+      "dest-melghat-tiger-reserve",
+      "dest-nawegaon-nagzira",
+      "dest-sevagram-ashram"
+    ]
+  },
+  {
+    "tag": "satpura",
+    "destination_ids": [
+      "dest-chikhaldara",
+      "dest-pench-tiger-reserve",
+      "dest-melghat-tiger-reserve"
+    ]
+  },
+  {
+    "tag": "coffee",
+    "destination_ids": [
+      "dest-chikhaldara"
+    ]
+  },
+  {
+    "tag": "warli-art",
+    "destination_ids": [
+      "dest-jawhar"
+    ]
+  },
+  {
+    "tag": "palghar",
+    "destination_ids": [
+      "dest-jawhar",
+      "dest-dabhosa-waterfall"
+    ]
+  },
+  {
+    "tag": "tribal-heritage",
+    "destination_ids": [
+      "dest-jawhar"
+    ]
+  },
+  {
+    "tag": "white-sand",
+    "destination_ids": [
+      "dest-tarkarli-beach",
+      "dest-kashid-beach"
+    ]
+  },
+  {
+    "tag": "scuba-diving",
+    "destination_ids": [
+      "dest-tarkarli-beach"
+    ]
+  },
+  {
+    "tag": "pilgrimage",
+    "destination_ids": [
+      "dest-ganpatipule-beach",
+      "dest-shirdi",
+      "dest-trimbakeshwar",
+      "dest-parli-vaijnath",
+      "dest-pandharpur",
+      "dest-tuljapur"
+    ]
+  },
+  {
+    "tag": "beach",
+    "destination_ids": [
+      "dest-ganpatipule-beach",
+      "dest-alibaug-beach"
+    ]
+  },
+  {
+    "tag": "ratnagiri",
+    "destination_ids": [
+      "dest-ganpatipule-beach",
+      "dest-guhagar-beach",
+      "dest-velneshwar-beach"
+    ]
+  },
+  {
+    "tag": "mumbai-weekend",
+    "destination_ids": [
+      "dest-alibaug-beach"
+    ]
+  },
+  {
+    "tag": "casuarina",
+    "destination_ids": [
+      "dest-kashid-beach"
+    ]
+  },
+  {
+    "tag": "raigad",
+    "destination_ids": [
+      "dest-kashid-beach",
+      "dest-diveagar-beach",
+      "dest-harihareshwar-beach"
+    ]
+  },
+  {
+    "tag": "homestays",
+    "destination_ids": [
+      "dest-diveagar-beach"
+    ]
+  },
+  {
+    "tag": "quiet-beach",
+    "destination_ids": [
+      "dest-diveagar-beach",
+      "dest-velneshwar-beach"
+    ]
+  },
+  {
+    "tag": "dakshin-kashi",
+    "destination_ids": [
+      "dest-harihareshwar-beach"
+    ]
+  },
+  {
+    "tag": "temple-beach",
+    "destination_ids": [
+      "dest-harihareshwar-beach"
+    ]
+  },
+  {
+    "tag": "clean-beach",
+    "destination_ids": [
+      "dest-guhagar-beach"
+    ]
+  },
+  {
+    "tag": "chiplun",
+    "destination_ids": [
+      "dest-guhagar-beach"
+    ]
+  },
+  {
+    "tag": "mtdc",
+    "destination_ids": [
+      "dest-velneshwar-beach"
+    ]
+  },
+  {
+    "tag": "southern-maharashtra",
+    "destination_ids": [
+      "dest-vengurla-beach"
+    ]
+  },
+  {
+    "tag": "maritime-history",
+    "destination_ids": [
+      "dest-vengurla-beach"
+    ]
+  },
+  {
+    "tag": "sai-baba",
+    "destination_ids": [
+      "dest-shirdi"
+    ]
+  },
+  {
+    "tag": "shirdi",
+    "destination_ids": [
+      "dest-shirdi"
+    ]
+  },
+  {
+    "tag": "ahilyanagar",
+    "destination_ids": [
+      "dest-shirdi"
+    ]
+  },
+  {
+    "tag": "jyotirlinga",
+    "destination_ids": [
+      "dest-trimbakeshwar",
+      "dest-bhimashankar",
+      "dest-grishneshwar",
+      "dest-parli-vaijnath",
+      "dest-aundha-nagnath"
+    ]
+  },
+  {
+    "tag": "godavari-origin",
+    "destination_ids": [
+      "dest-trimbakeshwar"
+    ]
+  },
+  {
+    "tag": "shekru",
+    "destination_ids": [
+      "dest-bhimashankar"
+    ]
+  },
+  {
+    "tag": "wildlife-sanctuary",
+    "destination_ids": [
+      "dest-bhimashankar"
+    ]
+  },
+  {
+    "tag": "verul",
+    "destination_ids": [
+      "dest-grishneshwar"
+    ]
+  },
+  {
+    "tag": "ahilyabai-holkar",
+    "destination_ids": [
+      "dest-grishneshwar"
+    ]
+  },
+  {
+    "tag": "ellora",
+    "destination_ids": [
+      "dest-grishneshwar"
+    ]
+  },
+  {
+    "tag": "marathwada",
+    "destination_ids": [
+      "dest-parli-vaijnath",
+      "dest-chhatrapati-sambhajinagar-city"
+    ]
+  },
+  {
+    "tag": "beed",
+    "destination_ids": [
+      "dest-parli-vaijnath"
+    ]
+  },
+  {
+    "tag": "hemadpanthi",
+    "destination_ids": [
+      "dest-aundha-nagnath",
+      "dest-lonar-crater"
+    ]
+  },
+  {
+    "tag": "hingoli",
+    "destination_ids": [
+      "dest-aundha-nagnath"
+    ]
+  },
+  {
+    "tag": "sant-namdev",
+    "destination_ids": [
+      "dest-aundha-nagnath"
+    ]
+  },
+  {
+    "tag": "warkari",
+    "destination_ids": [
+      "dest-pandharpur"
+    ]
+  },
+  {
+    "tag": "vitthal",
+    "destination_ids": [
+      "dest-pandharpur"
+    ]
+  },
+  {
+    "tag": "solapur",
+    "destination_ids": [
+      "dest-pandharpur"
+    ]
+  },
+  {
+    "tag": "shakti-peetha",
+    "destination_ids": [
+      "dest-tuljapur",
+      "dest-kolhapur-mahalaxmi"
+    ]
+  },
+  {
+    "tag": "tulja-bhavani",
+    "destination_ids": [
+      "dest-tuljapur"
+    ]
+  },
+  {
+    "tag": "dharashiv",
+    "destination_ids": [
+      "dest-tuljapur"
+    ]
+  },
+  {
+    "tag": "chalukya",
+    "destination_ids": [
+      "dest-kolhapur-mahalaxmi"
+    ]
+  },
+  {
+    "tag": "kiranotsav",
+    "destination_ids": [
+      "dest-kolhapur-mahalaxmi"
+    ]
+  },
+  {
+    "tag": "khandoba",
+    "destination_ids": [
+      "dest-jejuri"
+    ]
+  },
+  {
+    "tag": "bhandara",
+    "destination_ids": [
+      "dest-jejuri"
+    ]
+  },
+  {
+    "tag": "deepmal",
+    "destination_ids": [
+      "dest-jejuri"
+    ]
+  },
+  {
+    "tag": "tiger-reserve",
+    "destination_ids": [
+      "dest-tadoba-andhari",
+      "dest-pench-tiger-reserve",
+      "dest-melghat-tiger-reserve",
+      "dest-nawegaon-nagzira"
+    ]
+  },
+  {
+    "tag": "safari",
+    "destination_ids": [
+      "dest-tadoba-andhari",
+      "dest-pench-tiger-reserve"
+    ]
+  },
+  {
+    "tag": "chandrapur",
+    "destination_ids": [
+      "dest-tadoba-andhari"
+    ]
+  },
+  {
+    "tag": "nagpur",
+    "destination_ids": [
+      "dest-pench-tiger-reserve"
+    ]
+  },
+  {
+    "tag": "gugamal",
+    "destination_ids": [
+      "dest-melghat-tiger-reserve"
+    ]
+  },
+  {
+    "tag": "gondia",
+    "destination_ids": [
+      "dest-nawegaon-nagzira"
+    ]
+  },
+  {
+    "tag": "birdwatching",
+    "destination_ids": [
+      "dest-nawegaon-nagzira",
+      "dest-bhigwan-bird-sanctuary"
+    ]
+  },
+  {
+    "tag": "urban-forest",
+    "destination_ids": [
+      "dest-sanjay-gandhi-np"
+    ]
+  },
+  {
+    "tag": "cycling",
+    "destination_ids": [
+      "dest-sanjay-gandhi-np"
+    ]
+  },
+  {
+    "tag": "unesco-western-ghats",
+    "destination_ids": [
+      "dest-chandoli-np",
+      "dest-radhanagari-wls",
+      "dest-kaas-plateau"
+    ]
+  },
+  {
+    "tag": "sangli",
+    "destination_ids": [
+      "dest-chandoli-np"
+    ]
+  },
+  {
+    "tag": "indian-bison",
+    "destination_ids": [
+      "dest-radhanagari-wls"
+    ]
+  },
+  {
+    "tag": "gaur",
+    "destination_ids": [
+      "dest-radhanagari-wls"
+    ]
+  },
+  {
+    "tag": "flamingos",
+    "destination_ids": [
+      "dest-bhigwan-bird-sanctuary"
+    ]
+  },
+  {
+    "tag": "wetland",
+    "destination_ids": [
+      "dest-bhigwan-bird-sanctuary"
+    ]
+  },
+  {
+    "tag": "pune-solapur",
+    "destination_ids": [
+      "dest-bhigwan-bird-sanctuary"
+    ]
+  },
+  {
+    "tag": "wildflowers",
+    "destination_ids": [
+      "dest-kaas-plateau"
+    ]
+  },
+  {
+    "tag": "seasonal-bloom",
+    "destination_ids": [
+      "dest-kaas-plateau"
+    ]
+  },
+  {
+    "tag": "waterfall",
+    "destination_ids": [
+      "dest-thoseghar-waterfall",
+      "dest-randha-falls",
+      "dest-dabhosa-waterfall",
+      "dest-lingmala-waterfall",
+      "dest-kune-falls"
+    ]
+  },
+  {
+    "tag": "tallest-waterfall",
+    "destination_ids": [
+      "dest-vajrai-waterfall"
+    ]
+  },
+  {
+    "tag": "kaas",
+    "destination_ids": [
+      "dest-vajrai-waterfall"
+    ]
+  },
+  {
+    "tag": "bhandardara",
+    "destination_ids": [
+      "dest-randha-falls"
+    ]
+  },
+  {
+    "tag": "pravara-river",
+    "destination_ids": [
+      "dest-randha-falls"
+    ]
+  },
+  {
+    "tag": "jawhar",
+    "destination_ids": [
+      "dest-dabhosa-waterfall"
+    ]
+  },
+  {
+    "tag": "forest-trail",
+    "destination_ids": [
+      "dest-lingmala-waterfall"
+    ]
+  },
+  {
+    "tag": "khandala",
+    "destination_ids": [
+      "dest-kune-falls"
+    ]
+  },
+  {
+    "tag": "mughal-heritage",
+    "destination_ids": [
+      "dest-bibi-ka-maqbara"
+    ]
+  },
+  {
+    "tag": "charbagh",
+    "destination_ids": [
+      "dest-bibi-ka-maqbara"
+    ]
+  },
+  {
+    "tag": "sambhajinagar",
+    "destination_ids": [
+      "dest-bibi-ka-maqbara"
+    ]
+  },
+  {
+    "tag": "peshwa",
+    "destination_ids": [
+      "dest-shaniwar-wada"
+    ]
+  },
+  {
+    "tag": "freedom-movement",
+    "destination_ids": [
+      "dest-aga-khan-palace"
+    ]
+  },
+  {
+    "tag": "mahatma-gandhi",
+    "destination_ids": [
+      "dest-aga-khan-palace",
+      "dest-sevagram-ashram"
+    ]
+  },
+  {
+    "tag": "memorial",
+    "destination_ids": [
+      "dest-aga-khan-palace"
+    ]
+  },
+  {
+    "tag": "palace-museum",
+    "destination_ids": [
+      "dest-new-palace-kolhapur"
+    ]
+  },
+  {
+    "tag": "shahu-maharaj",
+    "destination_ids": [
+      "dest-new-palace-kolhapur"
+    ]
+  },
+  {
+    "tag": "indo-saracenic",
+    "destination_ids": [
+      "dest-new-palace-kolhapur",
+      "dest-gateway-of-india"
+    ]
+  },
+  {
+    "tag": "waterfront",
+    "destination_ids": [
+      "dest-gateway-of-india"
+    ]
+  },
+  {
+    "tag": "landmark",
+    "destination_ids": [
+      "dest-gateway-of-india"
+    ]
+  },
+  {
+    "tag": "wardha",
+    "destination_ids": [
+      "dest-sevagram-ashram"
+    ]
+  },
+  {
+    "tag": "freedom-heritage",
+    "destination_ids": [
+      "dest-sevagram-ashram"
+    ]
+  },
+  {
+    "tag": "art-deco",
+    "destination_ids": [
+      "dest-mumbai-heritage"
+    ]
+  },
+  {
+    "tag": "victorian-gothic",
+    "destination_ids": [
+      "dest-mumbai-heritage"
+    ]
+  },
+  {
+    "tag": "museum",
+    "destination_ids": [
+      "dest-mumbai-heritage",
+      "dest-pune-heritage"
+    ]
+  },
+  {
+    "tag": "pataleshwar",
+    "destination_ids": [
+      "dest-pune-heritage"
+    ]
+  },
+  {
+    "tag": "wadas",
+    "destination_ids": [
+      "dest-pune-heritage"
+    ]
+  },
+  {
+    "tag": "heritage-walk",
+    "destination_ids": [
+      "dest-pune-heritage"
+    ]
+  },
+  {
+    "tag": "godavari",
+    "destination_ids": [
+      "dest-nashik-panchavati"
+    ]
+  },
+  {
+    "tag": "kalaram-temple",
+    "destination_ids": [
+      "dest-nashik-panchavati"
+    ]
+  },
+  {
+    "tag": "heritage-city",
+    "destination_ids": [
+      "dest-nashik-panchavati"
+    ]
+  },
+  {
+    "tag": "city-of-gates",
+    "destination_ids": [
+      "dest-chhatrapati-sambhajinagar-city"
+    ]
+  },
+  {
+    "tag": "panchakki",
+    "destination_ids": [
+      "dest-chhatrapati-sambhajinagar-city"
+    ]
+  },
+  {
+    "tag": "himroo",
+    "destination_ids": [
+      "dest-chhatrapati-sambhajinagar-city"
+    ]
+  },
+  {
+    "tag": "geo-heritage",
+    "destination_ids": [
+      "dest-lonar-crater"
+    ]
+  },
+  {
+    "tag": "meteorite-crater",
+    "destination_ids": [
+      "dest-lonar-crater"
+    ]
+  },
+  {
+    "tag": "ramsar",
+    "destination_ids": [
+      "dest-lonar-crater"
+    ]
+  },
+  {
+    "tag": "buldhana",
+    "destination_ids": [
+      "dest-lonar-crater"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "currency": "INR",
+  "rooms_occupancy_assumption": 2,
+  "miscellaneous_percentage": 10.0,
+  "never_assume_missing_fee_is_free": true,
+  "rules": [
+    {
+      "rule_id": "bud-001",
+      "name": "Verified vs Estimated Separation",
+      "description": "Verified monument entry fees are summed separately from estimated travel, stay, food, and activity costs."
+    },
+    {
+      "rule_id": "bud-002",
+      "name": "Missing Entry Fee Guard",
+      "description": "Destinations or attractions without verified fee records are flagged as unverified and must never be counted as 0 INR free entry."
+    },
+    {
+      "rule_id": "bud-003",
+      "name": "User Distance Override",
+      "description": "When the user supplies custom one-way distance in km, transportation calculation uses it directly; otherwise a clearly labelled regional estimate is used."
+    }
+  ]
+}

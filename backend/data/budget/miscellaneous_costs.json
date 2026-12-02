@@ -1,0 +1,18 @@
+{
+  "description": "Reference daily miscellaneous costs per person",
+  "tiers": {
+    "budget": {
+      "daily_inr": 150,
+      "notes": "Water, snacks, tips"
+    },
+    "standard": {
+      "daily_inr": 350,
+      "notes": "Water, snacks, tips, souvenirs"
+    },
+    "premium": {
+      "daily_inr": 700,
+      "notes": "Shopping, souvenirs, premium services"
+    }
+  },
+  "verification_status": "estimated"
+}

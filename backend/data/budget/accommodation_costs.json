@@ -1,0 +1,25 @@
+{
+  "description": "Reference accommodation cost per night by tier",
+  "tiers": {
+    "budget": {
+      "min_inr": 500,
+      "max_inr": 1500,
+      "typical_inr": 800,
+      "notes": "Dormitories, lodges, basic guesthouses"
+    },
+    "standard": {
+      "min_inr": 1500,
+      "max_inr": 4000,
+      "typical_inr": 2500,
+      "notes": "Mid-range hotels, MTDC resorts"
+    },
+    "premium": {
+      "min_inr": 4000,
+      "max_inr": 15000,
+      "typical_inr": 7000,
+      "notes": "Premium hotels, heritage properties"
+    }
+  },
+  "verification_status": "estimated",
+  "notes": "Rates vary by location, season, and availability."
+}

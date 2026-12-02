@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ctpl-general-maharashtra",
+    "name": "Essential Maharashtra Trip Checklist",
+    "description": "Core documents, health, and travel essentials suitable for any Maharashtra trip.",
+    "applicable_categories": ["all"]
+  },
+  {
+    "id": "ctpl-fort-trekking",
+    "name": "Sahyadri Fort & Trekking Checklist",
+    "description": "Tailored gear and safety items for hill forts, rock steps, and monsoon ridges.",
+    "applicable_categories": ["cat-forts", "cat-waterfalls", "cat-hill-stations"]
+  },
+  {
+    "id": "ctpl-wildlife-safari",
+    "name": "Tiger Reserve & Wildlife Safari Checklist",
+    "description": "Permits, neutral clothing, and optics for national parks and sanctuaries.",
+    "applicable_categories": ["cat-wildlife-nature"]
+  },
+  {
+    "id": "ctpl-coastal-konkan",
+    "name": "Konkan Beach & Sea Fort Checklist",
+    "description": "Sun protection, ferry essentials, and coastal footwear for Konkan beaches.",
+    "applicable_categories": ["cat-beaches"]
+  },
+  {
+    "id": "ctpl-heritage-pilgrimage",
+    "name": "Heritage Caves & Temple Visit Checklist",
+    "description": "Comfortable slip-on footwear, modest attire, and ASI e-ticket essentials.",
+    "applicable_categories": ["cat-caves", "cat-religious-places", "cat-historical-places"]
+  }
+]

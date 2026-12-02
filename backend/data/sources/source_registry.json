@@ -1,0 +1,142 @@
+[
+  {
+    "id": "src-maharashtra-tourism",
+    "organisation_name": "Department of Tourism, Government of Maharashtra",
+    "website_title": "Maharashtra Tourism Official Portal",
+    "description": "Official state tourism portal covering Maharashtra destinations, heritage circuits, culture, and regional guides.",
+    "url": "https://www.maharashtratourism.gov.in/",
+    "source_type": "State Tourism Authority",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-mtdc",
+    "organisation_name": "Maharashtra Tourism Development Corporation (MTDC)",
+    "website_title": "MTDC Official Resorts & Tourism Portal",
+    "description": "Official Maharashtra Tourism Development Corporation portal for state-run resorts and regional tourism information.",
+    "url": "https://www.mtdc.co/",
+    "source_type": "State Tourism Authority",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-asi-monuments",
+    "organisation_name": "Archaeological Survey of India (ASI)",
+    "website_title": "ASI — Centrally Protected Monuments",
+    "description": "Official Archaeological Survey of India portal listing centrally protected monuments, visitor rules, and conservation details.",
+    "url": "https://asi.nic.in/pages/Monuments",
+    "source_type": "Central Archaeological Authority",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-asi-main",
+    "organisation_name": "Archaeological Survey of India (ASI)",
+    "website_title": "Archaeological Survey of India Official Portal",
+    "description": "Main official portal of the Archaeological Survey of India for heritage monuments and ticketing links.",
+    "url": "https://asi.nic.in/",
+    "source_type": "Central Archaeological Authority",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-culture-ajanta",
+    "organisation_name": "Ministry of Culture, Government of India",
+    "website_title": "Ministry of Culture — Ajanta Caves",
+    "description": "Official Ministry of Culture profile for the Ajanta Caves Buddhist rock-cut monuments.",
+    "url": "https://culture.gov.in/ajanta-caves",
+    "source_type": "Central Government Ministry",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-culture-ellora",
+    "organisation_name": "Ministry of Culture, Government of India",
+    "website_title": "Ministry of Culture — Ellora Caves",
+    "description": "Official Ministry of Culture profile for the Ellora Caves multi-faith rock-cut monuments and Kailasa Temple.",
+    "url": "https://culture.gov.in/ellora-caves",
+    "source_type": "Central Government Ministry",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-mahaforest-np",
+    "organisation_name": "Maharashtra Forest Department",
+    "website_title": "Maharashtra Forest Department — National Parks",
+    "description": "Official directory of National Parks in Maharashtra managed by the Maharashtra Forest Department.",
+    "url": "https://mahaforest.gov.in/index.php/nationalpark/index/en",
+    "source_type": "State Forest Department",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-mahaforest-sanctuaries",
+    "organisation_name": "Maharashtra Forest Department",
+    "website_title": "Maharashtra Forest Department — Wildlife Sanctuaries",
+    "description": "Official directory of Wildlife Sanctuaries in Maharashtra managed by the Maharashtra Forest Department.",
+    "url": "https://mahaforest.gov.in/index.php/sanctuaries/index/en",
+    "source_type": "State Forest Department",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-mahaarch-conservation",
+    "organisation_name": "Directorate of Archaeology and Museums, Government of Maharashtra",
+    "website_title": "Maharashtra Archaeology — Protection & Conservation",
+    "description": "Official portal of the Maharashtra Directorate of Archaeology and Museums covering state-protected monuments and forts.",
+    "url": "https://www.mahaarchaeology.in/en/protection_conservation_and_preservation",
+    "source_type": "State Archaeological Authority",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-unesco-ajanta",
+    "organisation_name": "UNESCO World Heritage Centre",
+    "website_title": "UNESCO — Ajanta Caves (WHC #242)",
+    "description": "Official UNESCO World Heritage listing for Ajanta Caves inscribed in 1983.",
+    "url": "https://whc.unesco.org/en/list/242/",
+    "source_type": "International Heritage Body",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-unesco-ellora",
+    "organisation_name": "UNESCO World Heritage Centre",
+    "website_title": "UNESCO — Ellora Caves (WHC #243)",
+    "description": "Official UNESCO World Heritage listing for Ellora Caves inscribed in 1983.",
+    "url": "https://whc.unesco.org/en/list/243/",
+    "source_type": "International Heritage Body",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-unesco-elephanta",
+    "organisation_name": "UNESCO World Heritage Centre",
+    "website_title": "UNESCO — Elephanta Caves (WHC #244)",
+    "description": "Official UNESCO World Heritage listing for Elephanta Caves inscribed in 1987.",
+    "url": "https://whc.unesco.org/en/list/244/",
+    "source_type": "International Heritage Body",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-unesco-westernghats",
+    "organisation_name": "UNESCO World Heritage Centre",
+    "website_title": "UNESCO — Western Ghats Serial Property (WHC #1342)",
+    "description": "Official UNESCO World Heritage listing for the Western Ghats biodiversity hotspot including Maharashtra Sahyadri sub-clusters.",
+    "url": "https://whc.unesco.org/en/list/1342/",
+    "source_type": "International Heritage Body",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  },
+  {
+    "id": "src-unesco-mumbai-victorian",
+    "organisation_name": "UNESCO World Heritage Centre",
+    "website_title": "UNESCO — Victorian Gothic and Art Deco Ensembles of Mumbai (WHC #1480)",
+    "description": "Official UNESCO World Heritage listing for Mumbai's Victorian Gothic and Art Deco Ensembles inscribed in 2018.",
+    "url": "https://whc.unesco.org/en/list/1480/",
+    "source_type": "International Heritage Body",
+    "verification_status": "verified",
+    "last_checked": "2026-11-29"
+  }
+]

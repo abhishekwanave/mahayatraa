@@ -1,0 +1,17 @@
+{
+  "source_of_truth": "sqlite_trips_table",
+  "allow_overlapping_trips_with_warning": true,
+  "auto_classify_status_by_today": true,
+  "rules": [
+    {
+      "rule_id": "cal-001",
+      "name": "Chronological Bounds",
+      "description": "Trip end_date must be greater than or equal to start_date."
+    },
+    {
+      "rule_id": "cal-002",
+      "name": "Overlap Detection",
+      "description": "Any saved trip whose [start_date, end_date] intersects another trip is flagged with overlap metadata."
+    }
+  ]
+}

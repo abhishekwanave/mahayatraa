@@ -1,0 +1,9 @@
+[
+  {"id": "sec-overview", "title": "Trip Overview & Starting Location", "order": 1},
+  {"id": "sec-destinations", "title": "Selected Maharashtra Destinations", "order": 2},
+  {"id": "sec-itinerary", "title": "Day-wise Smart Itinerary", "order": 3},
+  {"id": "sec-budget", "title": "Estimated Budget vs. Actual Spending", "order": 4},
+  {"id": "sec-expenses", "title": "Group Expense & Settlement Summary", "order": 5},
+  {"id": "sec-checklist", "title": "Checklist Progress", "order": 6},
+  {"id": "sec-sources", "title": "Official Websites & Source References", "order": 7}
+]

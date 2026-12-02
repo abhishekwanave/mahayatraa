@@ -1,0 +1,1037 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "local_info": {
+      "nearest_railhead": "Jalgaon Junction / Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar (Aurangabad) Airport",
+      "local_transport": "Mandatory MSRTC eco-shuttle buses operate between Fardapur T-Point parking and the cave entrance.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "local_info": {
+      "nearest_railhead": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "Frequent MSRTC buses and cabs from Chhatrapati Sambhajinagar; site shuttle connects to Jain caves.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "local_info": {
+      "nearest_railhead": "Churchgate / CSMT Mumbai (for Gateway of India ferry)",
+      "nearest_airport": "Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+      "local_transport": "Hourly ferries depart from Gateway of India (~1 hour sea crossing each way).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "local_info": {
+      "nearest_railhead": "Borivali (Western Line)",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Enter via SGNP Borivali Gate; forest department shuttle buses or cycles reach the caves (~6 km inside).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "local_info": {
+      "nearest_railhead": "Malavli / Lonavala",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Short auto-rickshaw ride from Malavli station or highway exit near Lonavala, followed by stepped climb.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "local_info": {
+      "nearest_railhead": "Malavli",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "2 km from Malavli suburban rail station; paved stairs ascend from Bhaja village.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "local_info": {
+      "nearest_railhead": "Kamshet",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Accessible via Kamshet road to Bedsa village, followed by a 20-minute stone-step ascent.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "local_info": {
+      "nearest_railhead": "Nashik Road",
+      "nearest_airport": "Nashik Airport (Ozar)",
+      "local_transport": "Located directly off NH-160 (Mumbai–Agra highway) on Nashik's southern edge.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "local_info": {
+      "nearest_railhead": "Chalisgaon / Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "Accessible by road via Kannad through Gautala Autramghat Sanctuary outskirts.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "local_info": {
+      "nearest_railhead": "Veer (Konkan Railway) / Mangaon",
+      "nearest_airport": "Pune / Mumbai",
+      "local_transport": "Reach Pachad base by MSRTC bus or car from Mahad; climb ~1,737 steps or use the Raigad Ropeway.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "local_info": {
+      "nearest_railhead": "Pune Junction / Talegaon",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Regular MSRTC buses run from Pune (Shivajinagar) to Junnar (~2.5–3 hours).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "local_info": {
+      "nearest_railhead": "Satara / Wathar / Veer",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "24 km downhill west of Mahabaleshwar via Ambenali Ghat.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "local_info": {
+      "nearest_railhead": "Pune Junction",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "PMPML buses reach Donaje/Sinhagad Paytha; trekkers climb ~1 hour or drive up when road is open.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "local_info": {
+      "nearest_railhead": "Malavli",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Trek from Malavli station via Bhaja (~6 km) or drive up to Lohagadwadi base village.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "local_info": {
+      "nearest_railhead": "Kudal / Sindhudurg (Konkan Railway)",
+      "nearest_airport": "Sindhudurg Airport (Chipi)",
+      "local_transport": "15-minute ferry boats operate from Malvan Jetty.",
+      "languages": [
+        "Marathi",
+        "Malvani",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "local_info": {
+      "nearest_railhead": "Roha",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Sailboats/ferries depart continuously from Rajapuri Jetty (4 km south of Murud).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "local_info": {
+      "nearest_railhead": "Daulatabad / Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "Located right on the Chhatrapati Sambhajinagar–Ellora highway.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "local_info": {
+      "nearest_railhead": "Vaibhavwadi Road / Kankavli",
+      "nearest_airport": "Sindhudurg Airport (Chipi)",
+      "local_transport": "Connected by coastal road from Devgad and Rajapur.",
+      "languages": [
+        "Marathi",
+        "Malvani",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "local_info": {
+      "nearest_railhead": "Igatpuri / Kalyan",
+      "nearest_airport": "Pune / Mumbai",
+      "local_transport": "Pachnai route (via Bhandardara) is shortest (~2 hrs hike); Khireshwar and Nalichi Vaat are longer trekking routes.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "local_info": {
+      "nearest_railhead": "Pune Junction",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "MSRTC buses or drive from Pune to Velhe base village (~2 hours), followed by a 2.5–3 hour steep climb.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "local_info": {
+      "nearest_railhead": "Kolhapur (CSMT)",
+      "nearest_airport": "Kolhapur Airport",
+      "local_transport": "40-minute drive or MSRTC bus directly up to the fort town from Kolhapur.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "local_info": {
+      "nearest_railhead": "Satara / Wathar / Pune",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "MSRTC buses and private cabs from Pune/Mumbai; local taxis operate fixed point-to-point circuits.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "local_info": {
+      "nearest_railhead": "Satara / Pune",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Located on the Wai–Mahabaleshwar road via Pasarni Ghat.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "local_info": {
+      "nearest_railhead": "Lonavala / Khandala",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Direct Central Railway trains and expressway buses from both Mumbai and Pune.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "local_info": {
+      "nearest_railhead": "Neral Junction",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Private cars must park at Dasturi Naka; walk (~2.5 km) or take the Aman Lodge–Matheran shuttle train.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "local_info": {
+      "nearest_railhead": "Igatpuri",
+      "nearest_airport": "Nashik / Shirdi / Mumbai",
+      "local_transport": "MSRTC buses or cabs from Igatpuri (~45 km) or Ghoti on NH-160.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "local_info": {
+      "nearest_railhead": "Sawantwadi Road",
+      "nearest_airport": "Mopa (Goa) / Belagavi / Sindhudurg",
+      "local_transport": "30 km uphill from Sawantwadi via Amboli Ghat.",
+      "languages": [
+        "Marathi",
+        "Malvani",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "local_info": {
+      "nearest_railhead": "Igatpuri",
+      "nearest_airport": "Nashik / Mumbai",
+      "local_transport": "Major Central Railway express stop (~2.5 hours from Mumbai CSMT).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "local_info": {
+      "nearest_railhead": "Amravati / Badnera",
+      "nearest_airport": "Nagpur Airport",
+      "local_transport": "Connected by road via Paratwada from Amravati (~85 km).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "Korku"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "local_info": {
+      "nearest_railhead": "Dahanu Road / Igatpuri / Kasara",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Accessible by road from Manor (NH-48) or Trimbakeshwar.",
+      "languages": [
+        "Marathi",
+        "Warli",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "local_info": {
+      "nearest_railhead": "Kudal / Sindhudurg",
+      "nearest_airport": "Sindhudurg Airport (Chipi)",
+      "local_transport": "Auto-rickshaws and cabs from Malvan town (7 km) or Kudal station (35 km).",
+      "languages": [
+        "Marathi",
+        "Malvani",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "local_info": {
+      "nearest_railhead": "Ratnagiri (Konkan Railway)",
+      "nearest_airport": "Kolhapur / Sindhudurg",
+      "local_transport": "25 km north of Ratnagiri via scenic coastal Aare-Ware road.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "local_info": {
+      "nearest_railhead": "Pen",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Take M2M Ro-Ro or speedboats from Bhaucha Dhakka / Gateway of India to Mandwa, then 30-min bus/cab.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "local_info": {
+      "nearest_railhead": "Roha / Pen",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "30 km south of Alibaug along the coastal state highway.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "local_info": {
+      "nearest_railhead": "Mangaon",
+      "nearest_airport": "Pune / Mumbai",
+      "local_transport": "Accessible via Tamhini Ghat from Pune (~4 hours) and Mangaon.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "local_info": {
+      "nearest_railhead": "Mangaon / Veer",
+      "nearest_airport": "Pune Airport",
+      "local_transport": "Connected by road via Mangaon–Shrivardhan; ferry from Bagmandala jetty crosses to Bankot Fort.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "local_info": {
+      "nearest_railhead": "Chiplun (Konkan Railway)",
+      "nearest_airport": "Pune / Kolhapur",
+      "local_transport": "44 km west of Chiplun along the Vashishti valley road.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "local_info": {
+      "nearest_railhead": "Chiplun / Sangameshwar Road",
+      "nearest_airport": "Kolhapur / Pune",
+      "local_transport": "20 km south of Guhagar; accessible via Chiplun or Tavsal ferry from Jaigad.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "local_info": {
+      "nearest_railhead": "Sawantwadi Road / Kudal",
+      "nearest_airport": "Sindhudurg (Chipi) / Mopa (Goa)",
+      "local_transport": "25 km west of Sawantwadi via NH-66 feeder road.",
+      "languages": [
+        "Marathi",
+        "Malvani",
+        "Konkani",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "local_info": {
+      "nearest_railhead": "Sainagar Shirdi / Kopargaon",
+      "nearest_airport": "Shirdi International Airport (Kakadi)",
+      "local_transport": "Direct trains, MSRTC buses, and flights connect Shirdi with Mumbai, Pune, and Nashik.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "local_info": {
+      "nearest_railhead": "Nashik Road",
+      "nearest_airport": "Nashik Airport (Ozar)",
+      "local_transport": "Frequent city buses and cabs from Nashik CBS (~45 minutes).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "local_info": {
+      "nearest_railhead": "Karjat (trek route) / Pune Junction (road route)",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "MSRTC buses operate from Pune (Shivajinagar) via Manchar; trekkers ascend from Khandas near Karjat.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "local_info": {
+      "nearest_railhead": "Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "Walking/auto distance from Ellora Caves entrance.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "local_info": {
+      "nearest_railhead": "Parli Vaijnath",
+      "nearest_airport": "Nanded / Chhatrapati Sambhajinagar / Latur",
+      "local_transport": "Direct railhead at Parli Vaijnath connects Hyderabad, Pune, and Mumbai routes.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "local_info": {
+      "nearest_railhead": "Hingoli Deccan / Parbhani",
+      "nearest_airport": "Nanded Airport",
+      "local_transport": "25 km from Hingoli town by MSRTC bus or cab.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "local_info": {
+      "nearest_railhead": "Pandharpur",
+      "nearest_airport": "Solapur / Pune",
+      "local_transport": "Direct trains and frequent MSRTC buses from Pune and Solapur.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "Kannada"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "local_info": {
+      "nearest_railhead": "Solapur",
+      "nearest_airport": "Kalaburagi / Pune",
+      "local_transport": "45 km northeast of Solapur by frequent MSRTC buses and cabs.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "local_info": {
+      "nearest_railhead": "Kolhapur (CSMT)",
+      "nearest_airport": "Kolhapur Airport",
+      "local_transport": "Located in central Kolhapur city; 10 minutes by auto from the railway station.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "local_info": {
+      "nearest_railhead": "Jejuri",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "1.5 hours from Pune via Saswad on Pune–Phaltan highway.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "local_info": {
+      "nearest_railhead": "Chandrapur / Nagpur",
+      "nearest_airport": "Dr. Babasaheb Ambedkar International Airport, Nagpur",
+      "local_transport": "2.5–3 hours drive south from Nagpur to Moharli or Kolara entry gates.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "local_info": {
+      "nearest_railhead": "Nagpur Junction",
+      "nearest_airport": "Nagpur Airport",
+      "local_transport": "1.5 hours north of Nagpur via NH-44 towards Ramtek/Sillari.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "local_info": {
+      "nearest_railhead": "Amravati / Akola",
+      "nearest_airport": "Nagpur Airport",
+      "local_transport": "Accessible via Paratwada (from Amravati) or Akot (for Shahanur gate).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "Korku"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "local_info": {
+      "nearest_railhead": "Gondia / Bhandara Road",
+      "nearest_airport": "Nagpur Airport",
+      "local_transport": "2–2.5 hours east of Nagpur via NH-53 (Sakoli).",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "local_info": {
+      "nearest_railhead": "Borivali (Western Railway)",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "10 minutes walk or auto from Borivali East railway station.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "local_info": {
+      "nearest_railhead": "Sangli / Kolhapur / Karad",
+      "nearest_airport": "Kolhapur Airport",
+      "local_transport": "Accessible via Islampur–Shirala–Chandoli Dam road (~75 km from Kolhapur).",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "local_info": {
+      "nearest_railhead": "Kolhapur (CSMT)",
+      "nearest_airport": "Kolhapur Airport",
+      "local_transport": "2 hours southwest of Kolhapur on the Kolhapur–Phonda Ghat–Konkan highway.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "local_info": {
+      "nearest_railhead": "Bhigwan / Daund",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "2 hours east of Pune directly along NH-65 (Pune–Solapur highway).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "local_info": {
+      "nearest_railhead": "Satara",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "25 km from Satara city via Yavateshwar road.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "local_info": {
+      "nearest_railhead": "Satara",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Accessible via Satara–Sajjangad–Thoseghar road (~45 mins from Satara).",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "local_info": {
+      "nearest_railhead": "Satara",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "27 km west of Satara, just 5 km past Kaas Plateau.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "local_info": {
+      "nearest_railhead": "Igatpuri",
+      "nearest_airport": "Nashik / Shirdi",
+      "local_transport": "10 km east of Bhandardara (Shendi) on the Rajur road.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "local_info": {
+      "nearest_railhead": "Igatpuri / Dahanu Road",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "18 km northeast of Jawhar along the Jawhar–Silvassa/Nashik road.",
+      "languages": [
+        "Marathi",
+        "Warli",
+        "Hindi"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "local_info": {
+      "nearest_railhead": "Satara / Pune",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Easy 15-minute taxi ride from Mahabaleshwar market.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "local_info": {
+      "nearest_railhead": "Khandala / Lonavala",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Located just off the old Khandala–Lonavala road near Kune village.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "local_info": {
+      "nearest_railhead": "Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "15 minutes from city centre by auto-rickshaw or cab.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "Urdu",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "local_info": {
+      "nearest_railhead": "Pune Junction",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Located in central Pune; easily reached via Pune Metro (PMC / Kasba Peth stations) or city buses.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "local_info": {
+      "nearest_railhead": "Pune Junction",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Located on Nagar Road in Kalyani Nagar/Yerwada (~15 mins from Pune Station).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "local_info": {
+      "nearest_railhead": "Kolhapur (CSMT)",
+      "nearest_airport": "Kolhapur Airport",
+      "local_transport": "Located in Kasba Bawda area (~10 mins from Kolhapur railway station).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "local_info": {
+      "nearest_railhead": "Churchgate / CSMT Mumbai",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "10 minutes by taxi or BEST bus from CSMT or Churchgate stations.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "local_info": {
+      "nearest_railhead": "Wardha Junction / Sevagram",
+      "nearest_airport": "Nagpur Airport",
+      "local_transport": "15 minutes from Wardha railway station; 1.5 hours southwest of Nagpur.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "local_info": {
+      "nearest_railhead": "CSMT / Churchgate",
+      "nearest_airport": "Mumbai Airport",
+      "local_transport": "Walkable precinct connected by Churchgate, CSMT, and Mumbai Metro Aqua Line stations.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "local_info": {
+      "nearest_railhead": "Pune Junction / Shivajinagar",
+      "nearest_airport": "Pune International Airport",
+      "local_transport": "Well connected by Pune Metro (Deccan, Mandai, Kasba Peth) and PMPML buses.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "local_info": {
+      "nearest_railhead": "Nashik Road",
+      "nearest_airport": "Nashik Airport (Ozar)",
+      "local_transport": "Auto-rickshaws and city buses connect Nashik Road station to Panchavati (~25 mins).",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "local_info": {
+      "nearest_railhead": "Chhatrapati Sambhajinagar",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "Major regional hub with city buses, autos, and tourist cabs.",
+      "languages": [
+        "Marathi",
+        "Hindi",
+        "Urdu",
+        "English"
+      ]
+    }
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "local_info": {
+      "nearest_railhead": "Jalna / Malkapur",
+      "nearest_airport": "Chhatrapati Sambhajinagar Airport",
+      "local_transport": "3 hours east of Chhatrapati Sambhajinagar via Jalna–Sindkhed Raja–Mehkar road.",
+      "languages": [
+        "Marathi",
+        "Hindi"
+      ]
+    }
+  }
+]

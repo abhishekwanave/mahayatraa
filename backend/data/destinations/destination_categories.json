@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cat-hill-stations",
+    "slug": "hill-stations",
+    "name": "Hill Stations",
+    "description": "Cool highland retreats across the Sahyadri and Satpura ranges offering plateaus, lakes, valleys, and viewpoints."
+  },
+  {
+    "id": "cat-forts",
+    "slug": "forts",
+    "name": "Forts",
+    "description": "Historic hill, land, and coastal sea forts reflecting Maratha, Satavahana, and Deccan military architecture."
+  },
+  {
+    "id": "cat-historical-places",
+    "slug": "historical-places",
+    "name": "Historical Places",
+    "description": "Monuments, palaces, memorials, and historic landmarks preserving Maharashtra's political and cultural heritage."
+  },
+  {
+    "id": "cat-religious-places",
+    "slug": "religious-places",
+    "name": "Religious Places",
+    "description": "Revered Jyotirlingas, Shakti Peethas, Warkari pilgrimage centres, and historic temples across Maharashtra."
+  },
+  {
+    "id": "cat-beaches",
+    "slug": "beaches",
+    "name": "Beaches",
+    "description": "Coastal stretches along the Konkan Arabian Sea shoreline known for clean sands, sea forts, and coastal villages."
+  },
+  {
+    "id": "cat-waterfalls",
+    "slug": "waterfalls",
+    "name": "Waterfalls",
+    "description": "Scenic cascades and valley drops across the Western Ghats, most vibrant during and immediately after the monsoon."
+  },
+  {
+    "id": "cat-wildlife-nature",
+    "slug": "wildlife-and-nature",
+    "name": "Wildlife and Nature",
+    "description": "National parks, tiger reserves, wildlife sanctuaries, bird wetlands, and protected biodiversity plateaus."
+  },
+  {
+    "id": "cat-caves",
+    "slug": "caves",
+    "name": "Caves",
+    "description": "Ancient Buddhist, Hindu, and Jain rock-cut cave complexes, chaityagrihas, viharas, and monolithic temples."
+  },
+  {
+    "id": "cat-cities-heritage",
+    "slug": "cities-and-heritage",
+    "name": "Cities and Heritage Locations",
+    "description": "Historic urban precincts, heritage neighbourhoods, ancient ghats, and geological heritage landmarks."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "min_amount_inr": 0.01,
+  "max_amount_inr": 10000000.0,
+  "share_sum_tolerance_inr": 0.05,
+  "require_payer_in_trip_members": true,
+  "require_at_least_one_participant": true
+}

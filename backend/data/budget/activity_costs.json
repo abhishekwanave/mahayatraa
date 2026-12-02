@@ -1,0 +1,30 @@
+{
+  "description": "Reference activity costs by type",
+  "activities": {
+    "heritage_sightseeing": {
+      "typical_inr": 0,
+      "notes": "Entry fee handled separately"
+    },
+    "boat_ride": {
+      "typical_inr": 200,
+      "notes": "Per person; varies by duration and location"
+    },
+    "safari": {
+      "typical_inr": 1500,
+      "notes": "Per person for shared gypsy; private safaris cost more"
+    },
+    "trekking_guide": {
+      "typical_inr": 500,
+      "notes": "Per group; optional"
+    },
+    "water_sports": {
+      "typical_inr": 800,
+      "notes": "Per activity; varies by coastal operator"
+    },
+    "ropeway": {
+      "typical_inr": 250,
+      "notes": "Round trip per person; varies by site"
+    }
+  },
+  "verification_status": "estimated"
+}

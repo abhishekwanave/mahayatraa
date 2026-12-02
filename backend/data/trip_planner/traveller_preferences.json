@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pref-budget",
+    "name": "Budget",
+    "accommodation_tier": "budget",
+    "daily_accommodation_estimate_inr": 1400,
+    "daily_food_estimate_inr": 500,
+    "daily_local_transport_estimate_inr": 400,
+    "pace": "balanced",
+    "verification_status": "estimated"
+  },
+  {
+    "id": "pref-standard",
+    "name": "Standard / Comfort",
+    "accommodation_tier": "standard",
+    "daily_accommodation_estimate_inr": 3200,
+    "daily_food_estimate_inr": 900,
+    "daily_local_transport_estimate_inr": 800,
+    "pace": "balanced",
+    "verification_status": "estimated"
+  },
+  {
+    "id": "pref-premium",
+    "name": "Premium",
+    "accommodation_tier": "premium",
+    "daily_accommodation_estimate_inr": 7000,
+    "daily_food_estimate_inr": 1800,
+    "daily_local_transport_estimate_inr": 1500,
+    "pace": "relaxed",
+    "verification_status": "estimated"
+  }
+]

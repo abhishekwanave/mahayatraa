@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "rule_id": "ver-001",
+      "name": "No Fabricated Official URLs",
+      "description": "Only include official URLs directly verified against government, statutory, or UNESCO portals."
+    },
+    {
+      "rule_id": "ver-002",
+      "name": "Explicit Verification Status",
+      "description": "Every source mapping and pricing record must specify verification_status as verified, estimated, or unverified."
+    },
+    {
+      "rule_id": "ver-003",
+      "name": "Missing Fee Safety",
+      "description": "Unverified entry fees must never be stored as zero or marked free."
+    }
+  ],
+  "allowed_statuses": ["verified", "estimated", "unverified"],
+  "applicable_as_of": "2026-11-29"
+}

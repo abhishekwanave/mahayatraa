@@ -1,0 +1,31 @@
+{
+  "max_attractions_per_day": 4,
+  "recommended_daily_sightseeing_hours": 7.5,
+  "max_daily_sightseeing_hours": 9.5,
+  "buffer_hours_between_attractions": 0.5,
+  "allow_duplicate_attractions": false,
+  "arrival_day_reduced_capacity_hours": 5.0,
+  "departure_day_reduced_capacity_hours": 4.5,
+  "rules": [
+    {
+      "rule_id": "plan-001",
+      "name": "No Duplicate Attractions",
+      "description": "Every attraction ID may appear at most once in a generated itinerary."
+    },
+    {
+      "rule_id": "plan-002",
+      "name": "Daily Capacity Guard",
+      "description": "Total scheduled visit duration plus intra-day transit buffers on any single day must not exceed max_daily_sightseeing_hours."
+    },
+    {
+      "rule_id": "plan-003",
+      "name": "Duration Compliance",
+      "description": "Generated itinerary day numbers must fall strictly within 1..trip_duration_days."
+    },
+    {
+      "rule_id": "plan-004",
+      "name": "Closure Day Awareness",
+      "description": "Flag attractions/monuments that have known weekly closure days (e.g., Ajanta closed Monday, Ellora closed Tuesday, Elephanta closed Monday)."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Reference daily food cost per person by tier",
+  "tiers": {
+    "budget": {
+      "daily_inr": 300,
+      "notes": "Street food, local dhabas, basic meals"
+    },
+    "standard": {
+      "daily_inr": 700,
+      "notes": "Restaurant meals, mix of casual and sit-down"
+    },
+    "premium": {
+      "daily_inr": 1500,
+      "notes": "Fine dining, hotel restaurants, specialty cuisine"
+    }
+  },
+  "verification_status": "estimated"
+}

@@ -1,0 +1,21 @@
+[
+  {"id": "chk-01", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-documents", "title": "Government Photo ID (Aadhaar / Passport / Driving Licence)", "is_essential": true},
+  {"id": "chk-02", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-documents", "title": "Saved Train / Bus / Flight & Hotel Booking Confirmations", "is_essential": true},
+  {"id": "chk-03", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-documents", "title": "UPI App + Emergency Cash in INR (small denominations for rural areas)", "is_essential": true},
+  {"id": "chk-04", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-health", "title": "Personal Medicines, ORS Sachets, and Basic First-Aid Kit", "is_essential": true},
+  {"id": "chk-05", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-electronics", "title": "Power Bank, Charging Cable & Offline Maps Downloaded", "is_essential": true},
+  {"id": "chk-06", "template_id": "ctpl-general-maharashtra", "category_id": "ccat-clothing", "title": "Reusable Water Bottle (1–2 Litres per person)", "is_essential": true},
+  {"id": "chk-07", "template_id": "ctpl-fort-trekking", "category_id": "ccat-clothing", "title": "High-Grip Trekking Shoes (essential for wet basalt fort steps)", "is_essential": true},
+  {"id": "chk-08", "template_id": "ctpl-fort-trekking", "category_id": "ccat-destination-gear", "title": "Rain Poncho / Windcheater (monsoon & plateau winds)", "is_essential": true},
+  {"id": "chk-09", "template_id": "ctpl-fort-trekking", "category_id": "ccat-health", "title": "Electrolytes, Energy Bars & Blister Bandages", "is_essential": false},
+  {"id": "chk-10", "template_id": "ctpl-fort-trekking", "category_id": "ccat-electronics", "title": "Headlamp or Compact Torch (for early morning starts)", "is_essential": false},
+  {"id": "chk-11", "template_id": "ctpl-wildlife-safari", "category_id": "ccat-documents", "title": "Official Forest Department Safari Permit & Matching Original ID", "is_essential": true},
+  {"id": "chk-12", "template_id": "ctpl-wildlife-safari", "category_id": "ccat-clothing", "title": "Earth-Toned / Olive / Khaki Clothing & Warm Layer for Morning Gypsy", "is_essential": true},
+  {"id": "chk-13", "template_id": "ctpl-wildlife-safari", "category_id": "ccat-destination-gear", "title": "Binoculars & Dust Scarf / Buff", "is_essential": false},
+  {"id": "chk-14", "template_id": "ctpl-coastal-konkan", "category_id": "ccat-clothing", "title": "Quick-Dry Clothes, Waterproof Sandals & Extra Dry Bag", "is_essential": true},
+  {"id": "chk-15", "template_id": "ctpl-coastal-konkan", "category_id": "ccat-health", "title": "Sunscreen, Sunglasses & Sun Hat", "is_essential": true},
+  {"id": "chk-16", "template_id": "ctpl-coastal-konkan", "category_id": "ccat-documents", "title": "Verify Tide & Ferry Timings for Sea Forts (Janjira / Sindhudurg)", "is_essential": true},
+  {"id": "chk-17", "template_id": "ctpl-heritage-pilgrimage", "category_id": "ccat-documents", "title": "ASI Monument E-Ticket / Darshan Pass Confirmation", "is_essential": true},
+  {"id": "chk-18", "template_id": "ctpl-heritage-pilgrimage", "category_id": "ccat-clothing", "title": "Easy Slip-On Footwear (for temples & caves) & Modest Attire", "is_essential": true},
+  {"id": "chk-19", "template_id": "ctpl-heritage-pilgrimage", "category_id": "ccat-destination-gear", "title": "Small Torch (helpful inside dimly lit cave interiors where permitted)", "is_essential": false}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "ccat-documents", "name": "Documents & Bookings", "order": 1},
+  {"id": "ccat-clothing", "name": "Clothing & Footwear", "order": 2},
+  {"id": "ccat-health", "name": "Health & Safety", "order": 3},
+  {"id": "ccat-electronics", "name": "Electronics & Power", "order": 4},
+  {"id": "ccat-destination-gear", "name": "Destination-Specific Gear", "order": 5}
+]

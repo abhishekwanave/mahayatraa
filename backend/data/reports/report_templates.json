@@ -1,0 +1,7 @@
+[
+  {
+    "id": "tpl-full-trip-report",
+    "name": "Complete Trip Dossier (PDF)",
+    "description": "Standard MahaYatra trip dossier including overview, itinerary, destination notes, estimated vs actual budget, group split summary, and verified references."
+  }
+]

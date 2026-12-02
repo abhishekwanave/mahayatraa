@@ -1,0 +1,31 @@
+{
+  "description": "Reference transport cost estimates per km by mode and tier",
+  "modes": {
+    "train": {
+      "budget_per_km_inr": 0.5,
+      "standard_per_km_inr": 1.2,
+      "premium_per_km_inr": 2.5,
+      "notes": "General/Sleeper, AC 3-Tier, AC 2-Tier respectively"
+    },
+    "bus": {
+      "budget_per_km_inr": 0.8,
+      "standard_per_km_inr": 1.5,
+      "premium_per_km_inr": 3.0,
+      "notes": "MSRTC ordinary, semi-luxury, Shivneri/Volvo"
+    },
+    "car": {
+      "budget_per_km_inr": 5.0,
+      "standard_per_km_inr": 8.0,
+      "premium_per_km_inr": 14.0,
+      "notes": "Hatchback, sedan, SUV/Innova; includes fuel estimate"
+    },
+    "flight_transfer": {
+      "budget_per_trip_inr": 3000,
+      "standard_per_trip_inr": 5500,
+      "premium_per_trip_inr": 10000,
+      "notes": "Domestic economy; varies by route and booking time"
+    }
+  },
+  "verification_status": "estimated",
+  "notes": "Approximate reference rates. Actual fares depend on route, booking time, and vehicle type."
+}

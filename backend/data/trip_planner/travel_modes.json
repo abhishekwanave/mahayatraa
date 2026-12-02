@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mode-train",
+    "name": "Train (Indian Railways)",
+    "typical_speed_label": "Rail schedule dependent",
+    "base_fare_estimate_inr_per_km": 1.2,
+    "notes": "Estimated average intercity rail fare across sleeper/3AC; verify live IRCTC fares for exact bookings.",
+    "verification_status": "estimated"
+  },
+  {
+    "id": "mode-bus",
+    "name": "MSRTC / Intercity Bus",
+    "typical_speed_label": "Highway / Ghat dependent",
+    "base_fare_estimate_inr_per_km": 1.6,
+    "notes": "Estimated average intercity Shivneri/semi-luxury/MSRTC bus fare.",
+    "verification_status": "estimated"
+  },
+  {
+    "id": "mode-car",
+    "name": "Private Car / Cab",
+    "typical_speed_label": "Highway / Ghat dependent",
+    "base_fare_estimate_inr_per_km": 12.0,
+    "notes": "Estimated per-vehicle cab/fuel + toll assumption per km; shared among travellers.",
+    "verification_status": "estimated"
+  },
+  {
+    "id": "mode-flight-rail",
+    "name": "Flight + Local Transfer",
+    "typical_speed_label": "Air + last-mile road",
+    "base_fare_estimate_inr_per_km": 5.5,
+    "notes": "Estimated airfare + airport transfer for long-distance arrivals into Mumbai, Pune, Nagpur, Chhatrapati Sambhajinagar, Kolhapur, or Shirdi.",
+    "verification_status": "estimated"
+  }
+]

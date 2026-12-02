@@ -1,0 +1,8 @@
+[
+  {"id": "ecat-transport", "name": "Transportation", "budget_category_id": "bcat-transport"},
+  {"id": "ecat-accommodation", "name": "Accommodation", "budget_category_id": "bcat-accommodation"},
+  {"id": "ecat-food", "name": "Food & Dining", "budget_category_id": "bcat-food"},
+  {"id": "ecat-entry-fees", "name": "Entry Fees & Permits", "budget_category_id": "bcat-entry-fees"},
+  {"id": "ecat-activities", "name": "Activities & Safaris", "budget_category_id": "bcat-activities"},
+  {"id": "ecat-miscellaneous", "name": "Miscellaneous", "budget_category_id": "bcat-miscellaneous"}
+]

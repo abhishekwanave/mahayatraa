@@ -1,0 +1,19 @@
+{
+  "supports_any_indian_location": true,
+  "location_input_guidance": "Enter any city, town, or village in India (e.g., Pune, Mumbai, Nagpur, Delhi, Bengaluru, Satara, Washim, or a village name + district/state).",
+  "major_hubs_reference": [
+    {"name": "Mumbai", "state": "Maharashtra", "region_tier": "intra_state_metro", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Pune", "state": "Maharashtra", "region_tier": "intra_state_metro", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Nagpur", "state": "Maharashtra", "region_tier": "vidarbha_hub", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Nashik", "state": "Maharashtra", "region_tier": "north_maharashtra_hub", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Chhatrapati Sambhajinagar", "state": "Maharashtra", "region_tier": "marathwada_hub", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Kolhapur", "state": "Maharashtra", "region_tier": "western_maharashtra_hub", "approx_distance_label": "Estimated based on regional hub"},
+    {"name": "Delhi", "state": "Delhi", "region_tier": "inter_state_far", "approx_distance_label": "Long-distance inter-state estimate"},
+    {"name": "Bengaluru", "state": "Karnataka", "region_tier": "inter_state_adjacent", "approx_distance_label": "Inter-state adjacent estimate"},
+    {"name": "Hyderabad", "state": "Telangana", "region_tier": "inter_state_adjacent", "approx_distance_label": "Inter-state adjacent estimate"},
+    {"name": "Ahmedabad", "state": "Gujarat", "region_tier": "inter_state_adjacent", "approx_distance_label": "Inter-state adjacent estimate"},
+    {"name": "Chennai", "state": "Tamil Nadu", "region_tier": "inter_state_far", "approx_distance_label": "Long-distance inter-state estimate"},
+    {"name": "Kolkata", "state": "West Bengal", "region_tier": "inter_state_far", "approx_distance_label": "Long-distance inter-state estimate"}
+  ],
+  "distance_disclaimer": "Exact road distances and transit durations depend on live routes and user-chosen operators. Where exact user-entered distance is not provided, MahaYatra displays clearly labelled planning estimates."
+}

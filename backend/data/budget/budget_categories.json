@@ -1,0 +1,8 @@
+[
+  {"id": "bcat-transport", "name": "Transportation", "description": "Intercity travel from starting location plus local sightseeing transit."},
+  {"id": "bcat-accommodation", "name": "Accommodation", "description": "Lodging per room/night scaled by traveller count and tier."},
+  {"id": "bcat-food", "name": "Food", "description": "Daily meals, water, and local refreshments per person."},
+  {"id": "bcat-entry-fees", "name": "Entry Fees", "description": "Monument, fort, museum, or sanctuary entry fees (verified where published, otherwise flagged unverified)."},
+  {"id": "bcat-activities", "name": "Activities", "description": "Safaris, boating, ropeways, guided tours, and local experiences."},
+  {"id": "bcat-miscellaneous", "name": "Miscellaneous", "description": "Contingency, tips, parking, and emergency buffer."}
+]

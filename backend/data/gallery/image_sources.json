@@ -1,0 +1,14 @@
+[
+  {
+    "id": "imgsrc-wikimedia-commons",
+    "name": "Wikimedia Commons",
+    "license_policy": "Creative Commons / Public Domain open-licensed photography with explicit author/source attribution.",
+    "base_url": "https://commons.wikimedia.org/"
+  },
+  {
+    "id": "imgsrc-mahayatra-svg-fallback",
+    "name": "MahaYatra Curated Vector Fallback",
+    "license_policy": "Built-in deterministic SVG artwork rendered when an external photograph is unavailable or offline.",
+    "base_url": "local://fallback"
+  }
+]

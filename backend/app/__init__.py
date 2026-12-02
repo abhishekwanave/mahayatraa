@@ -1,0 +1,1 @@
+"""MahaYatra Backend Application Package."""

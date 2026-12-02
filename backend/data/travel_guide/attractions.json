@@ -1,0 +1,1490 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "name": "Ajanta Caves",
+    "attractions": [
+      {
+        "name": "Cave 1 & Cave 2 Murals",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Iconic Bodhisattva Padmapani and Vajrapani paintings and richly painted ceilings."
+      },
+      {
+        "name": "Cave 19 & Cave 26 Chaityagrihas",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Ornate prayer halls featuring carved stupas and reclining Buddha sculptures."
+      },
+      {
+        "name": "Ajanta Viewpoint (Waghora Gorge)",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Panoramic crescent view of the rock-cut facade across the Waghora river valley."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "name": "Ellora Caves",
+    "attractions": [
+      {
+        "name": "Kailasa Temple (Cave 16)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 2.0,
+        "description": "Multi-storeyed monolithic Shiva temple carved top-down from a single basalt cliff."
+      },
+      {
+        "name": "Buddhist Caves Complex (Caves 1–12)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Includes Vishvakarma Cave (Cave 10) with its ribbed vaulted chaitya hall."
+      },
+      {
+        "name": "Jain Caves (Caves 30–34 / Indra Sabha)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Detailed carvings of Mahavira, Parshvanatha, and Chhota Kailasa."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "name": "Elephanta Caves",
+    "attractions": [
+      {
+        "name": "Great Cave (Cave 1) & Maheshamurti",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Columned rock-cut hall housing the towering three-faced Shiva sculpture."
+      },
+      {
+        "name": "Cannon Hill Viewpoint",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 0.75,
+        "description": "Short ridge walk offering views across Mumbai Harbour."
+      },
+      {
+        "name": "ASI Site Museum",
+        "activity_type": "museum_visit",
+        "recommended_hours": 0.5,
+        "description": "Displays excavated sculptures and historical context of Gharapuri Island."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "name": "Kanheri Caves",
+    "attractions": [
+      {
+        "name": "Great Chaitya Hall (Cave 3)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Colossal prayer hall flanked by standing Buddha figures and stupa."
+      },
+      {
+        "name": "Darbar Hall (Cave 11) & Vihara Galleries",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Assembly hall with stone benches and upper-tier monastic cells."
+      },
+      {
+        "name": "Rock-Cut Water Cistern Network",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.5,
+        "description": "Ancient rainwater harvesting channels carved directly along cave facades."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "name": "Karla Caves",
+    "attractions": [
+      {
+        "name": "Great Chaitya Hall (Cave 8)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Monumental rock-cut apsidal prayer hall with carved mithuna sculptures and wooden ribs."
+      },
+      {
+        "name": "Ekvira Devi Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 0.75,
+        "description": "Historic coastal-community shrine situated right beside the cave complex."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "name": "Bhaja Caves",
+    "attractions": [
+      {
+        "name": "Cave 12 Chaityagriha",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Horseshoe-arched prayer hall featuring wooden roof beams and tapering octagonal pillars."
+      },
+      {
+        "name": "Monastic Stupa Cluster (Cave 20)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Group of 14 rock-cut stupas honouring resident monastic elders."
+      },
+      {
+        "name": "Bhaja Monsoon Waterfall",
+        "activity_type": "nature_walk",
+        "recommended_hours": 0.75,
+        "description": "Seasonal cascade flowing adjacent to the cave terrace during rains."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "name": "Bedsa Caves",
+    "attractions": [
+      {
+        "name": "Chaitya Hall Portico (Cave 7)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Four monumental pillars featuring intricate animal-and-rider capitals."
+      },
+      {
+        "name": "Apsidal Vihara (Cave 11)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Unusual apsidal monastic hall lined with nine monk cells."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "name": "Pandavleni Caves (Trirashmi Caves)",
+    "attractions": [
+      {
+        "name": "Cave 3 & Cave 10 Viharas",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Royal Satavahana and Kshatrapa cave halls with historical inscriptions."
+      },
+      {
+        "name": "Cave 18 Chaityagriha",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Ornate facade with finely carved horse-shoe arch and stupa."
+      },
+      {
+        "name": "Dadasaheb Phalke Smarak (Base)",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.0,
+        "description": "Memorial and exhibition complex dedicated to the pioneer of Indian cinema."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "name": "Pitalkhora Caves",
+    "attractions": [
+      {
+        "name": "Cave 3 Chaitya & Cave 4 Elephant Vihara",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Monumental row of sculpted elephants supporting the vihara facade."
+      },
+      {
+        "name": "Satmala Gorge Waterfall Trail",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.0,
+        "description": "Stepped descent into the forested basalt canyon."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "name": "Raigad Fort",
+    "attractions": [
+      {
+        "name": "Raj Sabha & Nagarkhana",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Royal coronation courtyard with acoustic architecture."
+      },
+      {
+        "name": "Jagdishwar Temple & Shivaji Maharaj Samadhi",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Sacred memorial complex on the eastern plateau."
+      },
+      {
+        "name": "Takmak Tok & Hirakani Buruj",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Dramatic cliff edges overlooking the Konkan valleys."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "name": "Shivneri Fort",
+    "attractions": [
+      {
+        "name": "Shiv Janmasthan & Shivai Devi Temple",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Preserved birthplace monument and hilltop goddess shrine."
+      },
+      {
+        "name": "Seven Defensive Gates & Kadelot Point",
+        "activity_type": "fort_trek",
+        "recommended_hours": 1.5,
+        "description": "Stepped ascent through historic fortified gateways to the sheer cliff edge."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "name": "Pratapgad Fort",
+    "attractions": [
+      {
+        "name": "Balekilla & Bhavani Mata Temple",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Upper citadel, temple courtyard, and panoramic valley ramparts."
+      },
+      {
+        "name": "Afzal Buruj & Lower Machi",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Historic bastion and outer defence perimeter."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "name": "Sinhagad Fort",
+    "attractions": [
+      {
+        "name": "Pune Darwaja & Tanaji Samadhi",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Historic ramparts and memorial to Tanaji Malusare."
+      },
+      {
+        "name": "Kalyan Darwaja & Dev Take",
+        "activity_type": "fort_trek",
+        "recommended_hours": 1.25,
+        "description": "Western gateway trail and perennial rock-cut freshwater springs."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "name": "Lohagad Fort",
+    "attractions": [
+      {
+        "name": "Four Gates (Ganesh to Maha Darwaja)",
+        "activity_type": "fort_trek",
+        "recommended_hours": 1.25,
+        "description": "Successive stone fortifications climbing up from Lohagadwadi."
+      },
+      {
+        "name": "Vinchu Kata (Scorpion Tail Spur)",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Long fortified ridge overlooking Pawna Dam and Tung-Tikona peaks."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "attractions": [
+      {
+        "name": "Fort Ramparts & Concealed Main Gate",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Zigzag 30-foot walls designed to hide the entrance from approaching ships."
+      },
+      {
+        "name": "Shivrajeshwar Temple & Sweet-Water Wells",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Temple within the sea fort and freshwater wells amidst salty ocean."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "name": "Murud-Janjira Fort",
+    "attractions": [
+      {
+        "name": "Kalal Bangadi & Iconic Bastion Cannons",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Massive forged cannons and 40-foot sea-facing walls."
+      },
+      {
+        "name": "Freshwater Tanks & Inner Palace Ruins",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Multi-storeyed Darbar ruins and sweet-water reservoirs inside the sea fort."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "name": "Daulatabad (Devagiri) Fort",
+    "attractions": [
+      {
+        "name": "Chand Minar & Chini Mahal",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Iconic 15th-century victory tower and fortified inner enclosures."
+      },
+      {
+        "name": "Andheri Passage & Baradari Summit",
+        "activity_type": "fort_trek",
+        "recommended_hours": 1.5,
+        "description": "Maze-like dark ascent tunnel leading to the Mendha cannon and summit pavilion."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "attractions": [
+      {
+        "name": "Triple Ramparts & Sea Bastions",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Expansive seaside battlements overlooking Vaghotan creek and the Arabian Sea."
+      },
+      {
+        "name": "Historic Naval Dockyard (Vaghotan)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Creek-side remains of Maratha shipbuilding yards."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "name": "Harishchandragad Fort",
+    "attractions": [
+      {
+        "name": "Konkan Kada Cliff",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.5,
+        "description": "Iconic overhanging cliff drop offering sweeping Konkan views."
+      },
+      {
+        "name": "Kedareshwar Cave & Harishchandreshwar Temple",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Ancient rock-cut Shiva shrine surrounded by cold cave water."
+      },
+      {
+        "name": "Taramati Peak",
+        "activity_type": "fort_trek",
+        "recommended_hours": 1.5,
+        "description": "High vantage summit above the fort plateau."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "name": "Torna Fort (Prachandagad)",
+    "attractions": [
+      {
+        "name": "Zunjar Machi & Budhla Machi",
+        "activity_type": "fort_trek",
+        "recommended_hours": 2.0,
+        "description": "Dramatic fortified spurs offering panoramic views of Rajgad and Sinhagad."
+      },
+      {
+        "name": "Menghai Devi & Toranjai Temples",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Hilltop shrines on the expansive grassy plateau."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "name": "Panhala Fort",
+    "attractions": [
+      {
+        "name": "Teen Darwaza & Andhar Bavadi",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Three-storeyed main gateway and concealed stepwell bastion."
+      },
+      {
+        "name": "Sajja Kothi & Ambarkhana",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Historic pavilion overlooking the valley and massive vaulted stone granaries."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "name": "Mahabaleshwar",
+    "attractions": [
+      {
+        "name": "Arthur's Seat & Savitri Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.5,
+        "description": "Iconic cliff viewpoints offering sheer drops into the Konkan valley."
+      },
+      {
+        "name": "Venna Lake",
+        "activity_type": "boating_leisure",
+        "recommended_hours": 1.5,
+        "description": "Scenic man-made lake for paddle boating and evening walks."
+      },
+      {
+        "name": "Old Mahabaleshwar & Panchganga Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.0,
+        "description": "Historic stone temple marking the traditional origin of five rivers."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "name": "Panchgani",
+    "attractions": [
+      {
+        "name": "Table Land Plateau",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.5,
+        "description": "Vast flat laterite plateau ideal for sunset walks and valley views."
+      },
+      {
+        "name": "Parsi Point & Sydney Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.25,
+        "description": "Overlooking the shimmering Krishna valley and Dhom Dam waters."
+      },
+      {
+        "name": "Mapro Garden (Gureghar)",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.0,
+        "description": "Popular fruit-preserve garden and café between Panchgani and Mahabaleshwar."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "name": "Lonavala & Khandala",
+    "attractions": [
+      {
+        "name": "Tiger's Leap & Lion's Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.5,
+        "description": "Dramatic cliff-edge viewpoints looking over misty valleys and seasonal cascades."
+      },
+      {
+        "name": "Bhushi Dam",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.25,
+        "description": "Masonry dam famous for overflowing stepped cascades during monsoon."
+      },
+      {
+        "name": "Rajmachi Point (Khandala)",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Highway viewpoint overlooking Rajmachi Fort and the Ulhas valley gorge."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-matheran",
+    "name": "Matheran",
+    "attractions": [
+      {
+        "name": "Panorama Point & Louisa Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 2.0,
+        "description": "360-degree sunrise and sunset escarpments facing Prabalgad and Chanderi."
+      },
+      {
+        "name": "Charlotte Lake & Echo Point",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.5,
+        "description": "Peaceful forest reservoir and cliff echo viewpoint."
+      },
+      {
+        "name": "Neral–Matheran Heritage Toy Train (Aman Lodge–Matheran)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Iconic narrow-gauge mountain shuttle rail experience."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "name": "Bhandardara",
+    "attractions": [
+      {
+        "name": "Arthur Lake & Wilson Dam",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.5,
+        "description": "Expansive Sahyadri reservoir and historic stone dam gardens."
+      },
+      {
+        "name": "Amruteshwar Temple (Ratanwadi)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "12th-century Hemadpanthi Shiva temple across the lake valley."
+      },
+      {
+        "name": "Kalsubai Peak Base (Bari)",
+        "activity_type": "trekking",
+        "recommended_hours": 2.0,
+        "description": "Gateway to Maharashtra's highest summit (1,646 m)."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-amboli",
+    "name": "Amboli",
+    "attractions": [
+      {
+        "name": "Amboli Main Waterfall",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.0,
+        "description": "Stepped roadside cascade roaring during monsoon months."
+      },
+      {
+        "name": "Shirgaonkar & Kavlesad Points",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.5,
+        "description": "Deep valley escarpments where reverse waterfalls occur in strong monsoon winds."
+      },
+      {
+        "name": "Hiranyakeshi Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 0.75,
+        "description": "Sacred forest shrine marking the origin of the Hiranyakeshi River."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "name": "Igatpuri",
+    "attractions": [
+      {
+        "name": "Dhamma Giri Vipassana Pagoda (External View / Visitor Area)",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 1.0,
+        "description": "Iconic golden meditation pagoda complex."
+      },
+      {
+        "name": "Bhatsa River Valley & Camel Valley",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.25,
+        "description": "Sweeping ghat views and seasonal monsoon waterfalls."
+      },
+      {
+        "name": "Tringalwadi Fort & Lake",
+        "activity_type": "fort_trek",
+        "recommended_hours": 2.0,
+        "description": "Scenic hilltop fort overlooking Igatpuri dam."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "name": "Chikhaldara",
+    "attractions": [
+      {
+        "name": "Gavilgad Fort",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Sprawling Satpura hilltop fortress with grand gateways and tanks."
+      },
+      {
+        "name": "Bhimkund (Kichakdara Gorge)",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Deep misty canyon with seasonal cascades."
+      },
+      {
+        "name": "Hurricane Point & Mozari Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.25,
+        "description": "Panoramic Satpura valley lookout points."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "name": "Jawhar",
+    "attractions": [
+      {
+        "name": "Jai Vilas Palace",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Neoclassical syenite-stone hilltop palace surrounded by gardens."
+      },
+      {
+        "name": "Sunset Point & Hanuman Point",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.25,
+        "description": "Deep valley overlooks across Palghar hills."
+      },
+      {
+        "name": "Shirpamal",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "Historic halt point associated with Chhatrapati Shivaji Maharaj's Surat expedition."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "attractions": [
+      {
+        "name": "Tarkarli Main Beach & Snorkelling Zone",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.5,
+        "description": "Long white-sand coastline with calm winter waters."
+      },
+      {
+        "name": "Devbag Sangam & Tsunami Island",
+        "activity_type": "boating_leisure",
+        "recommended_hours": 2.0,
+        "description": "Estuary sandbar where Karli river meets the sea."
+      },
+      {
+        "name": "Malvan Marine Sanctuary Boat View",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.0,
+        "description": "Protected coastal ecosystem around Sindhudurg."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "name": "Ganpatipule Beach",
+    "attractions": [
+      {
+        "name": "Swayambhu Ganpati Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Iconic beachfront temple facing west towards the sea."
+      },
+      {
+        "name": "Ganpatipule Beachfront",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.0,
+        "description": "Clean wide sandy shoreline backed by lush hills."
+      },
+      {
+        "name": "Prachin Konkan Open-Air Museum",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.25,
+        "description": "Guided cultural diorama depicting traditional Konkan village life."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "name": "Alibaug Beach",
+    "attractions": [
+      {
+        "name": "Kolaba Fort (Low Tide Walk)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "17th-century Maratha sea fort reachable on foot during low tide."
+      },
+      {
+        "name": "Alibaug & Varsoli Beaches",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.0,
+        "description": "Wide tidal shoreline with sunset views over the Arabian Sea."
+      },
+      {
+        "name": "Mandwa Jetty Promenade",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.0,
+        "description": "Ferry terminal gateway with coastal dining."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "name": "Kashid Beach",
+    "attractions": [
+      {
+        "name": "Kashid Main Beach",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.5,
+        "description": "Wide white-sand crescent framed by casuarina trees."
+      },
+      {
+        "name": "Korlai Fort & Lighthouse (Nearby)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Historic Portuguese coastal fort on a headland overlooking Revdanda creek."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "name": "Diveagar Beach",
+    "attractions": [
+      {
+        "name": "Diveagar Main Beach",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.5,
+        "description": "Long, flat sandy beach lined with suru (casuarina) trees."
+      },
+      {
+        "name": "Rupnarayan & Suvarna Ganesh Temples",
+        "activity_type": "religious_visit",
+        "recommended_hours": 0.75,
+        "description": "Traditional Konkani village shrines set amidst orchards."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "name": "Harihareshwar Beach",
+    "attractions": [
+      {
+        "name": "Harihareshwar Temple & Rocky Pradakshina",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Historic temple and coastal basalt walkway accessible at low tide."
+      },
+      {
+        "name": "Harihareshwar South Beach",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 1.5,
+        "description": "Quiet black-and-golden sand cove facing Bagmandala."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "name": "Guhagar Beach",
+    "attractions": [
+      {
+        "name": "Guhagar Main Beach",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.5,
+        "description": "Clean 6-km shoreline ideal for long morning and sunset walks."
+      },
+      {
+        "name": "Vyadeshwar Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 0.75,
+        "description": "Traditional Konkani stone-and-wood Shiva temple."
+      },
+      {
+        "name": "Anjanvel Lighthouse & Gopalgad Fort",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.25,
+        "description": "Headland fort and lighthouse overlooking the Vashishti creek."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "name": "Velneshwar Beach",
+    "attractions": [
+      {
+        "name": "Velneshwar Crescent Cove",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.0,
+        "description": "Sheltered palm-lined beach away from commercial crowds."
+      },
+      {
+        "name": "Velneshwar Shiva Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 0.75,
+        "description": "Historic coastal shrine overlooking the bay."
+      },
+      {
+        "name": "Hedvi Bamanghal (Nearby Gorge)",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 0.75,
+        "description": "Natural basalt sea fissure spraying dramatic water columns at high tide."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "name": "Vengurla & Sagareshwar Beach",
+    "attractions": [
+      {
+        "name": "Sagareshwar Beach",
+        "activity_type": "beach_leisure",
+        "recommended_hours": 2.0,
+        "description": "Clean golden beach flanked by a coastal Shiva temple and casuarinas."
+      },
+      {
+        "name": "Vengurla Lighthouse & Rocks View",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Coastal headland offering sweeping views toward the Vengurla Rocks islets."
+      },
+      {
+        "name": "Historic Dutch Wakhar (Factory Ruins)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "17th-century maritime trading warehouse heritage site."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "name": "Shirdi Sai Baba Temple",
+    "attractions": [
+      {
+        "name": "Samadhi Mandir & Gurusthan",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Main sanctum housing Sai Baba's marble statue and sacred neem tree."
+      },
+      {
+        "name": "Dwarkamai & Chavadi",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.0,
+        "description": "Historic mosque-residence and ceremonial resting site."
+      },
+      {
+        "name": "Lendi Baug & Dixit Wada Museum",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 1.0,
+        "description": "Peaceful gardens and preserved personal artefacts."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "name": "Trimbakeshwar Jyotirlinga Temple",
+    "attractions": [
+      {
+        "name": "Trimbakeshwar Jyotirlinga Sanctum",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Intricately carved black-stone temple complex and Kushavarta Tirtha."
+      },
+      {
+        "name": "Brahmagiri Hill & Godavari Origin",
+        "activity_type": "trekking",
+        "recommended_hours": 2.5,
+        "description": "Stepped sacred hill ascent overlooking misty Sahyadri ridges."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "attractions": [
+      {
+        "name": "Bhimashankar Jyotirlinga Mandir",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Carved black-stone shrine set in misty forest hills."
+      },
+      {
+        "name": "Gupt Bhimashankar & Hanuman Lake",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.5,
+        "description": "Forested trail showcasing origin streams and wildlife habitat."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "attractions": [
+      {
+        "name": "Grishneshwar Main Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.0,
+        "description": "Red-stone temple complex with carved pillars and Nandi mandapa."
+      },
+      {
+        "name": "Verul Village & Shivalaya Tirtha",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 0.5,
+        "description": "Sacred stepped tank near the temple courtyard."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "name": "Parli Vaijnath Jyotirlinga Temple",
+    "attractions": [
+      {
+        "name": "Vaijnath Jyotirlinga Temple Complex",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Fortified hilltop stone shrine accessed via broad steps."
+      },
+      {
+        "name": "Ambajogai Yogeshwari Temple (Regional Circuit)",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.0,
+        "description": "Historic Shakti shrine ~25 km away in Beed district."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "name": "Aundha Nagnath Jyotirlinga Temple",
+    "attractions": [
+      {
+        "name": "Aundha Nagnath Hemadpanthi Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Intricately carved stone plinths, underground sanctum steps, and Sant Namdev shrine."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "name": "Pandharpur Vitthal Rukmini Temple",
+    "attractions": [
+      {
+        "name": "Shri Vitthal Rukmini Mandir",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Historic temple complex at the heart of Pandharpur."
+      },
+      {
+        "name": "Chandrabhaga River Ghats & Pundalik Temple",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 1.0,
+        "description": "Scenic riverside steps and shrines along the Bhima river."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "name": "Tuljapur Tulja Bhavani Temple",
+    "attractions": [
+      {
+        "name": "Tulja Bhavani Temple & Kallol Tirtha",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.5,
+        "description": "Stepped hillside sanctum, sacred water tanks, and historic stone arches."
+      },
+      {
+        "name": "Ghatshil Viewpoint",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 0.5,
+        "description": "Hillside terrace overlooking the Bala Ghat valley."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "attractions": [
+      {
+        "name": "Mahalaxmi Temple & Garud Mandap",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Carved five-spired stone temple and wooden assembly hall."
+      },
+      {
+        "name": "Rankala Lake Promenade (Nearby)",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.0,
+        "description": "Popular historic lakeside walkway in Kolhapur."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "name": "Jejuri Khandoba Temple",
+    "attractions": [
+      {
+        "name": "Jejuri Gad Temple & Deepmal Pillars",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Fortified hilltop temple courtyard lined with dozens of stone lamp towers."
+      },
+      {
+        "name": "Kadepathar Ancient Temple",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.0,
+        "description": "Quieter hilltop original shrine further up the ridge."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "attractions": [
+      {
+        "name": "Core Zone Jungle Safari (Moharli / Kolara / Navegaon)",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.5,
+        "description": "Guided open-gypsy wildlife drives into core forest ranges."
+      },
+      {
+        "name": "Buffer Zone Safari & Butterfly Garden",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.0,
+        "description": "Agarzari, Devada-Adegaon, and Madnapur buffer wildlife corridors."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "name": "Pench Tiger Reserve (Maharashtra)",
+    "attractions": [
+      {
+        "name": "Sillari / Khursapar Gypsy Safari",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.5,
+        "description": "Morning or afternoon safari tracking tigers, leopards, and wild dogs."
+      },
+      {
+        "name": "Totladoh Dam Backwaters View",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.0,
+        "description": "Scenic forest reservoir bordering the Madhya Pradesh state line."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "name": "Melghat Tiger Reserve & Gugamal",
+    "attractions": [
+      {
+        "name": "Semadoh & Kolkas Safari Circuits",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.5,
+        "description": "Deep valley drives through bamboo and teak forests."
+      },
+      {
+        "name": "Narnala Fort Forest Zone (Shahanur)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 2.0,
+        "description": "Ancient forest-enveloped Satpura fort complex."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "name": "Nawegaon-Nagzira Tiger Reserve",
+    "attractions": [
+      {
+        "name": "Nagzira Gate Safari (Pitezari / Chorkhamara)",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.5,
+        "description": "Quiet, uncrowded forest safaris through bamboo and mixed teak."
+      },
+      {
+        "name": "Nawegaon Bandh Lake & Watchtower",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.5,
+        "description": "Historic 18th-century lake and winter migratory waterfowl viewpoint."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "name": "Sanjay Gandhi National Park",
+    "attractions": [
+      {
+        "name": "Shilonda & Nature Interpretation Trails",
+        "activity_type": "nature_walk",
+        "recommended_hours": 2.0,
+        "description": "Guided forest walks along streams and seasonal monsoon flora."
+      },
+      {
+        "name": "Gandhi Tekdi & Tulsi Lake Area",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Hilltop memorial overlooking the forest canopy."
+      },
+      {
+        "name": "Krishnagiri Upavan Boating & Butterfly Park",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.25,
+        "description": "Family picnic area and native butterfly garden."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "name": "Chandoli National Park",
+    "attractions": [
+      {
+        "name": "Warna Dam (Vasant Sagar) & Forest Watchpoints",
+        "activity_type": "nature_walk",
+        "recommended_hours": 2.0,
+        "description": "Expansive forest reservoir flanked by steep Sahyadri crests."
+      },
+      {
+        "name": "Zolambi Sada & Prachitgad Approach",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.0,
+        "description": "Laterite plateau grasslands and forest trails."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "attractions": [
+      {
+        "name": "Dajipur Bison Sanctuary Trail",
+        "activity_type": "wildlife_safari",
+        "recommended_hours": 3.0,
+        "description": "Forest department guided vehicle/walk route along Savrai Sada plateau."
+      },
+      {
+        "name": "Radhanagari Dam Backwaters",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Historic stone masonry dam surrounded by forested hills."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "attractions": [
+      {
+        "name": "Kumbhargaon & Diksal Boat Birding",
+        "activity_type": "birdwatching",
+        "recommended_hours": 2.5,
+        "description": "Dawn or sunset rowboat ride into shallow flamingo mudflats."
+      },
+      {
+        "name": "Ujani Wetland Shoreline",
+        "activity_type": "nature_walk",
+        "recommended_hours": 1.0,
+        "description": "Grassland edge frequented by harriers, larks, and waders."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "name": "Kaas Plateau of Flowers",
+    "attractions": [
+      {
+        "name": "Kaas Floral Plateau Walkways",
+        "activity_type": "nature_walk",
+        "recommended_hours": 2.0,
+        "description": "Guided boardwalks and fenced trails across blooming meadows."
+      },
+      {
+        "name": "Kaas Lake & Kumudini Lake",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Picturesque Sahyadri lakes bordering the plateau."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "name": "Thoseghar Waterfall",
+    "attractions": [
+      {
+        "name": "Thoseghar Viewing Platform",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.25,
+        "description": "Fenced stone walkways overlooking twin and main gorge cascades."
+      },
+      {
+        "name": "Chalkewadi Windmill Plateau",
+        "activity_type": "scenic_viewpoint",
+        "recommended_hours": 1.0,
+        "description": "Misty highland plateau lined with wind turbines."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "name": "Vajrai (Bhambavli) Waterfall",
+    "attractions": [
+      {
+        "name": "Bhambavli Vajrai Viewpoint Trail",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.5,
+        "description": "Short forest trail facing the soaring three-tier cascade."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "name": "Randha Falls",
+    "attractions": [
+      {
+        "name": "Randha Falls Gorge Overlook",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.0,
+        "description": "Fenced viewpoints right above the roaring Pravara gorge."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "name": "Dabhosa Waterfall",
+    "attractions": [
+      {
+        "name": "Dabhosa Waterfall Gorge View & Pool Descent",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.5,
+        "description": "Stepped viewpoints facing the semicircular cliff cascade."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "name": "Lingmala Waterfall",
+    "attractions": [
+      {
+        "name": "Lingmala Upper & Main Gorge Viewpoints",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.5,
+        "description": "Two-level forest trail leading to panoramic waterfall railings."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "name": "Kune Falls",
+    "attractions": [
+      {
+        "name": "Kune Valley Waterfall Overlook",
+        "activity_type": "waterfall_visit",
+        "recommended_hours": 1.0,
+        "description": "Scenic viewing spots looking across the three-tier cascade."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "name": "Bibi Ka Maqbara",
+    "attractions": [
+      {
+        "name": "Main Mausoleum & Marble Dome",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Octagonal marble screen enclosure and stucco floral arabesques."
+      },
+      {
+        "name": "Charbagh Gardens & ASI Site Museum",
+        "activity_type": "museum_visit",
+        "recommended_hours": 0.75,
+        "description": "Symmetrical reflecting pools and Mughal-era artefacts."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "name": "Shaniwar Wada",
+    "attractions": [
+      {
+        "name": "Dilli Darwaja & Palace Plinths",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Iconic 21-foot spiked entrance gate and landscaped courtyard foundations."
+      },
+      {
+        "name": "Hazari Karanje & Mastani Darwaja",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "16-petal lotus fountain structure and historic gates."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "name": "Aga Khan Palace",
+    "attractions": [
+      {
+        "name": "Gandhi National Memorial Museum",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.25,
+        "description": "Curated photo galleries and preserved living quarters from 1942–44."
+      },
+      {
+        "name": "Kasturba Gandhi & Mahadev Desai Samadhis",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.5,
+        "description": "Serene marble memorials set inside the palace gardens."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "name": "New Palace & Shahu Chhatrapati Museum",
+    "attractions": [
+      {
+        "name": "Shahaji Chhatrapati Museum & Darbar Hall",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.5,
+        "description": "Royal costumes, historic letters, silverware, and grand stained-glass hall."
+      },
+      {
+        "name": "Palace Lawns & Lake",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 0.5,
+        "description": "Tree-lined gardens surrounding the basalt facade."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "name": "Gateway of India",
+    "attractions": [
+      {
+        "name": "Gateway Arch & Apollo Bunder Plaza",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Carved yellow-basalt arch and waterfront promenade."
+      },
+      {
+        "name": "Harbour Ferry Pier",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 0.75,
+        "description": "Departure point for Elephanta Island and short harbour cruises."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "name": "Sevagram Ashram",
+    "attractions": [
+      {
+        "name": "Bapu Kuti & Ba Kuti Cottages",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Original mud-walled cottages with preserved daily belongings."
+      },
+      {
+        "name": "Gandhi Photo Exhibition & Bookshop",
+        "activity_type": "museum_visit",
+        "recommended_hours": 0.75,
+        "description": "Quiet gallery chronicling the Wardha–Sevagram years."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "name": "Mumbai South Heritage Precinct",
+    "attractions": [
+      {
+        "name": "Oval Maidan Heritage Walk (Victorian Gothic & Art Deco)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "Side-by-side promenade showcasing UNESCO-listed 19th and 20th century ensembles."
+      },
+      {
+        "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (CSMVS)",
+        "activity_type": "museum_visit",
+        "recommended_hours": 2.0,
+        "description": "Premier art, archaeology, and natural history museum in Kala Ghoda."
+      },
+      {
+        "name": "Marine Drive & Horniman Circle",
+        "activity_type": "leisure_visit",
+        "recommended_hours": 1.5,
+        "description": "Neoclassical circular plaza and iconic Queen's Necklace promenade."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "attractions": [
+      {
+        "name": "Pataleshwar Rock-Cut Cave Temple",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 0.75,
+        "description": "8th-century Rashtrakuta monolithic basalt Shiva cave on Jangli Maharaj Road."
+      },
+      {
+        "name": "Raja Dinkar Kelkar Museum",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.5,
+        "description": "Remarkable collection of over 20,000 traditional Indian artefacts and Mastani Mahal."
+      },
+      {
+        "name": "Parvati Hill Temples & Peshwa Museum",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "108-step hill temple offering panoramic views of Pune."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "name": "Nashik Panchavati & Godavari Ghats",
+    "attractions": [
+      {
+        "name": "Ramkund & Godavari Aarti Ghats",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 1.25,
+        "description": "Historic bathing ghats and evening river aarti."
+      },
+      {
+        "name": "Kalaram Temple & Panchavati Heritage Walk",
+        "activity_type": "religious_visit",
+        "recommended_hours": 1.25,
+        "description": "Iconic 18th-century black-basalt Rama temple and historic lanes."
+      },
+      {
+        "name": "Gargoti Mineral Museum (Sinnar) / Coin Museum (Anjaneri)",
+        "activity_type": "museum_visit",
+        "recommended_hours": 1.5,
+        "description": "Renowned regional geological and numismatic collections."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "name": "Chhatrapati Sambhajinagar Heritage City",
+    "attractions": [
+      {
+        "name": "Panchakki (17th-Century Watermill)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.0,
+        "description": "Ingenious subterranean water-channel flour mill and shaded garden."
+      },
+      {
+        "name": "Aurangabad Caves (Northern Hills)",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.5,
+        "description": "6th–7th century rock-cut Buddhist caves overlooking the city."
+      },
+      {
+        "name": "Soneri Mahal & Himroo Weaving Centres",
+        "activity_type": "cultural_visit",
+        "recommended_hours": 1.25,
+        "description": "State archaeology palace museum and historic silk-cotton brocade workshops."
+      }
+    ]
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "name": "Lonar Crater Lake & Ancient Temples",
+    "attractions": [
+      {
+        "name": "Crater Rim & Kamalja Devi Descent Trail",
+        "activity_type": "nature_walk",
+        "recommended_hours": 2.0,
+        "description": "Forest rim walk and guided descent down to the alkaline lake shore."
+      },
+      {
+        "name": "Daitya Sudan Temple & Gomukh Mandir",
+        "activity_type": "heritage_sightseeing",
+        "recommended_hours": 1.25,
+        "description": "Intricately carved Hemadpanthi Vishnu temple in Lonar town."
+      }
+    ]
+  }
+]

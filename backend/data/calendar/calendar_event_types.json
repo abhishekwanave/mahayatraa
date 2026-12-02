@@ -1,0 +1,6 @@
+[
+  {"id": "cal-upcoming", "name": "Upcoming Trip", "color_token": "blue"},
+  {"id": "cal-active", "name": "Ongoing Trip", "color_token": "emerald"},
+  {"id": "cal-completed", "name": "Completed Trip", "color_token": "slate"},
+  {"id": "cal-overlap-warning", "name": "Overlapping Schedule", "color_token": "amber"}
+]

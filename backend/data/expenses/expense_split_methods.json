@@ -1,0 +1,12 @@
+[
+  {
+    "id": "split-equal",
+    "name": "Equal Split",
+    "description": "Divides total expense evenly across selected participants, rounding remainder paise deterministically."
+  },
+  {
+    "id": "split-custom",
+    "name": "Custom Amount Split",
+    "description": "Assigns explicit custom INR share amounts per participant; total shares must equal the expense amount."
+  }
+]

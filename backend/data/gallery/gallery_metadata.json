@@ -1,0 +1,5 @@
+{
+  "require_attribution_for_external_images": true,
+  "fallback_policy": "If an external photograph is not yet verified or fails to load offline, display the local MahaYatra category emblem card with destination name, district, and category badge rather than a broken link or unlicensed stock photo.",
+  "applicable_as_of": "2026-11-29"
+}

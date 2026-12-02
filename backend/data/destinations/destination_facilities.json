@@ -1,0 +1,706 @@
+[
+  {
+    "destination_id": "dest-ajanta-caves",
+    "destination_name": "Ajanta Caves",
+    "facilities": [
+      "Eco-Shuttle from T-Point",
+      "ASI Ticket Counter",
+      "Drinking Water",
+      "Restrooms",
+      "Visitor Interpretation Centre"
+    ]
+  },
+  {
+    "destination_id": "dest-ellora-caves",
+    "destination_name": "Ellora Caves",
+    "facilities": [
+      "ASI E-Ticket Entry",
+      "Battery Shuttle (Cave 16 to 30–34)",
+      "Parking",
+      "Restrooms",
+      "Cafeteria"
+    ]
+  },
+  {
+    "destination_id": "dest-elephanta-caves",
+    "destination_name": "Elephanta Caves",
+    "facilities": [
+      "Ferry Jetty at Gateway of India",
+      "Toy Train on Jetty Pier",
+      "ASI Ticket Counter",
+      "Drinking Water",
+      "Restrooms"
+    ]
+  },
+  {
+    "destination_id": "dest-kanheri-caves",
+    "destination_name": "Kanheri Caves",
+    "facilities": [
+      "SGNP Shuttle Bus",
+      "ASI Ticket Counter",
+      "Restrooms",
+      "Forest Gate Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-karla-caves",
+    "destination_name": "Karla Caves",
+    "facilities": [
+      "Base Village Parking",
+      "ASI Ticket Counter",
+      "Local Refreshment Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-bhaja-caves",
+    "destination_name": "Bhaja Caves",
+    "facilities": [
+      "Base Village Parking",
+      "ASI Ticket Counter",
+      "Local Tea Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-bedsa-caves",
+    "destination_name": "Bedsa Caves",
+    "facilities": [
+      "Base Village Parking",
+      "Stone Steps Trail"
+    ]
+  },
+  {
+    "destination_id": "dest-pandavleni-caves",
+    "destination_name": "Pandavleni Caves (Trirashmi Caves)",
+    "facilities": [
+      "Base Parking",
+      "Ticket Counter",
+      "Paved Steps",
+      "Drinking Water"
+    ]
+  },
+  {
+    "destination_id": "dest-pitalkhora-caves",
+    "destination_name": "Pitalkhora Caves",
+    "facilities": [
+      "Base Parking",
+      "Stepped Descent Path"
+    ]
+  },
+  {
+    "destination_id": "dest-raigad-fort",
+    "destination_name": "Raigad Fort",
+    "facilities": [
+      "Raigad Ropeway",
+      "MTDC Resort at Plateau",
+      "Drinking Water",
+      "Restrooms",
+      "Base Parking at Pachad"
+    ]
+  },
+  {
+    "destination_id": "dest-shivneri-fort",
+    "destination_name": "Shivneri Fort",
+    "facilities": [
+      "Base Parking",
+      "Restrooms",
+      "Drinking Water",
+      "Well-Maintained Steps"
+    ]
+  },
+  {
+    "destination_id": "dest-pratapgad-fort",
+    "destination_name": "Pratapgad Fort",
+    "facilities": [
+      "Road Access to Foothills",
+      "Local Guides",
+      "Eateries & Shops",
+      "Restrooms"
+    ]
+  },
+  {
+    "destination_id": "dest-sinhagad-fort",
+    "destination_name": "Sinhagad Fort",
+    "facilities": [
+      "Base Parking",
+      "Ghat Road Access",
+      "Local Food Stalls",
+      "Restrooms"
+    ]
+  },
+  {
+    "destination_id": "dest-lohagad-fort",
+    "destination_name": "Lohagad Fort",
+    "facilities": [
+      "Lohagadwadi Homestays & Eateries",
+      "Parking at Base"
+    ]
+  },
+  {
+    "destination_id": "dest-sindhudurg-fort",
+    "destination_name": "Sindhudurg Fort",
+    "facilities": [
+      "Malvan Jetty Ferry Service",
+      "Local Guides"
+    ]
+  },
+  {
+    "destination_id": "dest-murud-janjira-fort",
+    "destination_name": "Murud-Janjira Fort",
+    "facilities": [
+      "Rajapuri Jetty Sailboats",
+      "Local Guides",
+      "Beachfront Eateries at Murud"
+    ]
+  },
+  {
+    "destination_id": "dest-daulatabad-fort",
+    "destination_name": "Daulatabad (Devagiri) Fort",
+    "facilities": [
+      "ASI Ticket Counter",
+      "Parking",
+      "Restrooms",
+      "Drinking Water"
+    ]
+  },
+  {
+    "destination_id": "dest-vijaydurg-fort",
+    "destination_name": "Vijaydurg Fort",
+    "facilities": [
+      "Road Access right to Fort Gate",
+      "Parking",
+      "Local Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-harishchandragad-fort",
+    "destination_name": "Harishchandragad Fort",
+    "facilities": [
+      "Base Village Homestays (Pachnai / Khireshwar)",
+      "Local Mountain Guides"
+    ]
+  },
+  {
+    "destination_id": "dest-torna-fort",
+    "destination_name": "Torna Fort (Prachandagad)",
+    "facilities": [
+      "Velhe Base Parking",
+      "Basic Village Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-panhala-fort",
+    "destination_name": "Panhala Fort",
+    "facilities": [
+      "Motorable Road to Fort",
+      "MTDC & Local Hotels",
+      "Restrooms",
+      "Restaurants"
+    ]
+  },
+  {
+    "destination_id": "dest-mahabaleshwar",
+    "destination_name": "Mahabaleshwar",
+    "facilities": [
+      "MTDC Resort",
+      "Hotels & Homestays",
+      "Taxi Unions",
+      "Market & Restaurants",
+      "Medical Facilities"
+    ]
+  },
+  {
+    "destination_id": "dest-panchgani",
+    "destination_name": "Panchgani",
+    "facilities": [
+      "Hotels & Resorts",
+      "Restaurants",
+      "Parking",
+      "Local Taxis"
+    ]
+  },
+  {
+    "destination_id": "dest-lonavala-khandala",
+    "destination_name": "Lonavala & Khandala",
+    "facilities": [
+      "Frequent Trains & Buses",
+      "Resorts & Hotels",
+      "Restaurants",
+      "Chikki Markets"
+    ]
+  },
+  {
+    "destination_id": "dest-matheran",
+    "destination_name": "Matheran",
+    "facilities": [
+      "Dasturi Naka Parking",
+      "Heritage Hotels & MTDC",
+      "Hand-Pulled Rickshaws / Horse Rides",
+      "Market Bazaar"
+    ]
+  },
+  {
+    "destination_id": "dest-bhandardara",
+    "destination_name": "Bhandardara",
+    "facilities": [
+      "MTDC Bhandardara Resort",
+      "Lakeside Camps & Homestays",
+      "Local Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-amboli",
+    "destination_name": "Amboli",
+    "facilities": [
+      "Homestays & Resorts",
+      "Local Eateries",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-igatpuri",
+    "destination_name": "Igatpuri",
+    "facilities": [
+      "Igatpuri Railway Station",
+      "Resorts & Villas",
+      "Highway Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-chikhaldara",
+    "destination_name": "Chikhaldara",
+    "facilities": [
+      "MTDC Chikhaldara Resort",
+      "Local Hotels",
+      "Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-jawhar",
+    "destination_name": "Jawhar",
+    "facilities": [
+      "Resorts & Homestays",
+      "Warli Craft Shops",
+      "Local Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-tarkarli-beach",
+    "destination_name": "Tarkarli Beach",
+    "facilities": [
+      "MTDC Tarkarli Beach Resort",
+      "Homestays",
+      "Licensed Water-Sport Operators",
+      "Malvani Restaurants"
+    ]
+  },
+  {
+    "destination_id": "dest-ganpatipule-beach",
+    "destination_name": "Ganpatipule Beach",
+    "facilities": [
+      "MTDC Beachfront Resort",
+      "Temple Trust Bhakta Niwas",
+      "Restaurants",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-alibaug-beach",
+    "destination_name": "Alibaug Beach",
+    "facilities": [
+      "Ro-Ro Ferry Terminal at Mandwa",
+      "Resorts & Homestays",
+      "Konkani Eateries",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-kashid-beach",
+    "destination_name": "Kashid Beach",
+    "facilities": [
+      "Beachfront Cottages & Homestays",
+      "Parking",
+      "Local Snack Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-diveagar-beach",
+    "destination_name": "Diveagar Beach",
+    "facilities": [
+      "Home-Cooked Konkani Homestays",
+      "Resorts",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-harihareshwar-beach",
+    "destination_name": "Harihareshwar Beach",
+    "facilities": [
+      "MTDC Harihareshwar Resort",
+      "Local Guesthouses",
+      "Vegetarian Konkani Eateries",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-guhagar-beach",
+    "destination_name": "Guhagar Beach",
+    "facilities": [
+      "Homestays & Beach Resorts",
+      "Konkani Dining",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-velneshwar-beach",
+    "destination_name": "Velneshwar Beach",
+    "facilities": [
+      "MTDC Velneshwar Cottages",
+      "Family Homestays",
+      "Basic Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-vengurla-beach",
+    "destination_name": "Vengurla & Sagareshwar Beach",
+    "facilities": [
+      "Local Hotels & Homestays",
+      "Coastal Eateries",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-shirdi",
+    "destination_name": "Shirdi Sai Baba Temple",
+    "facilities": [
+      "Sansthan Bhakta Niwas",
+      "Sai Prasadalaya",
+      "Cloakrooms & Shoe Counters",
+      "Shirdi Airport & Railhead"
+    ]
+  },
+  {
+    "destination_id": "dest-trimbakeshwar",
+    "destination_name": "Trimbakeshwar Jyotirlinga Temple",
+    "facilities": [
+      "Temple Darshan Queues",
+      "Parking",
+      "Local Lodges & Eateries",
+      "Cloakrooms"
+    ]
+  },
+  {
+    "destination_id": "dest-bhimashankar",
+    "destination_name": "Bhimashankar Jyotirlinga Temple",
+    "facilities": [
+      "Temple Parking",
+      "Sanctuary Rest Houses",
+      "Local Vegetarian Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-grishneshwar",
+    "destination_name": "Grishneshwar Jyotirlinga Temple",
+    "facilities": [
+      "Parking",
+      "Shoe & Locker Counters",
+      "Eateries near Ellora"
+    ]
+  },
+  {
+    "destination_id": "dest-parli-vaijnath",
+    "destination_name": "Parli Vaijnath Jyotirlinga Temple",
+    "facilities": [
+      "Bhakta Niwas",
+      "Parking",
+      "Temple Market"
+    ]
+  },
+  {
+    "destination_id": "dest-aundha-nagnath",
+    "destination_name": "Aundha Nagnath Jyotirlinga Temple",
+    "facilities": [
+      "Temple Complex Parking",
+      "Local Guesthouses",
+      "Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-pandharpur",
+    "destination_name": "Pandharpur Vitthal Rukmini Temple",
+    "facilities": [
+      "Bhakta Niwas Complexes",
+      "Prasad Counters",
+      "Railway & Bus Terminus"
+    ]
+  },
+  {
+    "destination_id": "dest-tuljapur",
+    "destination_name": "Tuljapur Tulja Bhavani Temple",
+    "facilities": [
+      "Temple Trust Stays",
+      "Parking",
+      "Prasad & Flower Markets"
+    ]
+  },
+  {
+    "destination_id": "dest-kolhapur-mahalaxmi",
+    "destination_name": "Mahalaxmi (Ambabai) Temple, Kolhapur",
+    "facilities": [
+      "City Parking",
+      "Cloakrooms",
+      "Kolhapuri Footwear & Food Markets"
+    ]
+  },
+  {
+    "destination_id": "dest-jejuri",
+    "destination_name": "Jejuri Khandoba Temple",
+    "facilities": [
+      "Base Parking",
+      "Stepped Ascent (~200 steps)",
+      "Local Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-tadoba-andhari",
+    "destination_name": "Tadoba-Andhari Tiger Reserve",
+    "facilities": [
+      "MTDC Tadoba Moharli",
+      "Eco-Resorts",
+      "Official Safari Gates",
+      "Forest Guides"
+    ]
+  },
+  {
+    "destination_id": "dest-pench-tiger-reserve",
+    "destination_name": "Pench Tiger Reserve (Maharashtra)",
+    "facilities": [
+      "MTDC Sillari / Pench Resorts",
+      "Safari Gates",
+      "Nature Guides"
+    ]
+  },
+  {
+    "destination_id": "dest-melghat-tiger-reserve",
+    "destination_name": "Melghat Tiger Reserve & Gugamal",
+    "facilities": [
+      "Forest Rest Houses at Semadoh/Kolkas",
+      "Nature Interpretation Centre"
+    ]
+  },
+  {
+    "destination_id": "dest-nawegaon-nagzira",
+    "destination_name": "Nawegaon-Nagzira Tiger Reserve",
+    "facilities": [
+      "MTDC Nawegaon Bandh",
+      "Pitezari Eco-Homestays",
+      "Safari Booking Gates"
+    ]
+  },
+  {
+    "destination_id": "dest-sanjay-gandhi-np",
+    "destination_name": "Sanjay Gandhi National Park",
+    "facilities": [
+      "Borivali Main Gate",
+      "Cycle Rentals",
+      "Eco-Shuttle Buses",
+      "Nature Information Centre"
+    ]
+  },
+  {
+    "destination_id": "dest-chandoli-np",
+    "destination_name": "Chandoli National Park",
+    "facilities": [
+      "Forest Department Checkpost at Chandoli",
+      "Limited Eco-Stays"
+    ]
+  },
+  {
+    "destination_id": "dest-radhanagari-wls",
+    "destination_name": "Radhanagari Wildlife Sanctuary (Dajipur)",
+    "facilities": [
+      "MTDC Dajipur Resort",
+      "Forest Checkpost",
+      "Local Homestays"
+    ]
+  },
+  {
+    "destination_id": "dest-bhigwan-bird-sanctuary",
+    "destination_name": "Bhigwan Bird Sanctuary (Ujani Backwaters)",
+    "facilities": [
+      "Community Eco-Homestays (Kumbhargaon)",
+      "Local Boatmen & Bird Guides"
+    ]
+  },
+  {
+    "destination_id": "dest-kaas-plateau",
+    "destination_name": "Kaas Plateau of Flowers",
+    "facilities": [
+      "Controlled Slot Entry Gate",
+      "Eco-Shuttle Buses",
+      "Local Village Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-thoseghar-waterfall",
+    "destination_name": "Thoseghar Waterfall",
+    "facilities": [
+      "Paid Parking",
+      "Viewing Decks",
+      "Local Tea & Corn Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-vajrai-waterfall",
+    "destination_name": "Vajrai (Bhambavli) Waterfall",
+    "facilities": [
+      "Village Parking",
+      "Local Guides & Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-randha-falls",
+    "destination_name": "Randha Falls",
+    "facilities": [
+      "Parking",
+      "Local Snack Stalls",
+      "Protective Railings"
+    ]
+  },
+  {
+    "destination_id": "dest-dabhosa-waterfall",
+    "destination_name": "Dabhosa Waterfall",
+    "facilities": [
+      "Adventure Resort Nearby",
+      "Parking",
+      "Local Stalls"
+    ]
+  },
+  {
+    "destination_id": "dest-lingmala-waterfall",
+    "destination_name": "Lingmala Waterfall",
+    "facilities": [
+      "Forest Gate Ticket Counter",
+      "Parking",
+      "Paved Trail"
+    ]
+  },
+  {
+    "destination_id": "dest-kune-falls",
+    "destination_name": "Kune Falls",
+    "facilities": [
+      "Roadside Viewing Areas",
+      "Eateries in Khandala"
+    ]
+  },
+  {
+    "destination_id": "dest-bibi-ka-maqbara",
+    "destination_name": "Bibi Ka Maqbara",
+    "facilities": [
+      "ASI Ticket Counter",
+      "Parking",
+      "Maintained Lawns",
+      "Restrooms",
+      "Drinking Water"
+    ]
+  },
+  {
+    "destination_id": "dest-shaniwar-wada",
+    "destination_name": "Shaniwar Wada",
+    "facilities": [
+      "ASI Ticket Counter",
+      "Parking",
+      "Restrooms",
+      "Light & Sound Amphitheatre"
+    ]
+  },
+  {
+    "destination_id": "dest-aga-khan-palace",
+    "destination_name": "Aga Khan Palace",
+    "facilities": [
+      "Ticket Counter",
+      "Garden Lawns",
+      "Bookshop",
+      "Parking",
+      "Restrooms"
+    ]
+  },
+  {
+    "destination_id": "dest-new-palace-kolhapur",
+    "destination_name": "New Palace & Shahu Chhatrapati Museum",
+    "facilities": [
+      "Ticket Counter",
+      "Parking",
+      "Restrooms",
+      "Garden Benches"
+    ]
+  },
+  {
+    "destination_id": "dest-gateway-of-india",
+    "destination_name": "Gateway of India",
+    "facilities": [
+      "Public Waterfront Plaza",
+      "Security Screening",
+      "Ferry Ticket Counters",
+      "Nearby Colaba Cafés"
+    ]
+  },
+  {
+    "destination_id": "dest-sevagram-ashram",
+    "destination_name": "Sevagram Ashram",
+    "facilities": [
+      "Ashram Visitor Reception",
+      "Yatri Niwas",
+      "Bookstall",
+      "Shaded Grounds"
+    ]
+  },
+  {
+    "destination_id": "dest-mumbai-heritage",
+    "destination_name": "Mumbai South Heritage Precinct",
+    "facilities": [
+      "Mumbai Metro & Suburban Rail",
+      "Museums",
+      "Heritage Walk Guides",
+      "Cafés"
+    ]
+  },
+  {
+    "destination_id": "dest-pune-heritage",
+    "destination_name": "Pune Old City & Pataleshwar Heritage Circuit",
+    "facilities": [
+      "Pune Metro",
+      "Museums",
+      "Traditional Eateries",
+      "Parking"
+    ]
+  },
+  {
+    "destination_id": "dest-nashik-panchavati",
+    "destination_name": "Nashik Panchavati & Godavari Ghats",
+    "facilities": [
+      "City Hotels",
+      "Parking",
+      "Guided Heritage Walks",
+      "Eateries"
+    ]
+  },
+  {
+    "destination_id": "dest-chhatrapati-sambhajinagar-city",
+    "destination_name": "Chhatrapati Sambhajinagar Heritage City",
+    "facilities": [
+      "Airport & Rail Hub",
+      "MTDC Holiday Resort",
+      "Handloom Markets",
+      "Restaurants"
+    ]
+  },
+  {
+    "destination_id": "dest-lonar-crater",
+    "destination_name": "Lonar Crater Lake & Ancient Temples",
+    "facilities": [
+      "MTDC Lonar Resort",
+      "Forest Checkpost",
+      "Local Guides"
+    ]
+  }
+]
