@@ -13,8 +13,10 @@ import type {
   TripMember,
 } from '../types';
 
+const API_BASE_URL = 'https://mahayatra-backend-azvc.onrender.com';
+
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
-  const res = await fetch(url, {
+  const res = await fetch(`${API_BASE_URL}${url}`, {
     headers: { 'Content-Type': 'application/json', ...(options?.headers || {}) },
     ...options,
   });
@@ -113,5 +115,6 @@ export const api = {
     ),
 
   // PDF Download URL
-  getTripPdfUrl: (tripId: string) => `/api/reports/trip/${tripId}/pdf`,
+  getTripPdfUrl: (tripId: string) =>
+  `${API_BASE_URL}/api/reports/trip/${tripId}/pdf`,
 };
