@@ -1,6 +1,7 @@
 """Idempotent database seeding from validated JSON datasets."""
 
 import json
+from sqlalchemy import inspect, text
 from sqlalchemy.orm import Session
 
 from app.config import settings
@@ -12,6 +13,17 @@ from app.models import (
     DestinationImage,
     OfficialSource,
 )
+from app.services.auth_service import seed_demo_accounts
+
+
+def _ensure_additive_columns() -> None:
+    """Safely add additive columns to existing tables without dropping data."""
+    inspector = inspect(engine)
+    if inspector.has_table("trips"):
+        cols = {c["name"] for c in inspector.get_columns("trips")}
+        if "owner_user_id" not in cols:
+            with engine.begin() as conn:
+                conn.execute(text("ALTER TABLE trips ADD COLUMN owner_user_id VARCHAR"))
 
 
 def _load_json(relative_path: str):
@@ -21,10 +33,12 @@ def _load_json(relative_path: str):
 
 
 def seed_reference_data(db: Session, force: bool = False) -> dict[str, int]:
-    """Upsert reference tables (categories, sources, 75 destinations, attractions, images).
-    Preserves all user-created trips, expenses, checklists, and settlements.
+    """Upsert reference tables (categories, sources, 75 destinations, attractions, images)
+    and seed 4 demo user accounts. Preserves all user-created trips, expenses, checklists, and settlements.
     """
+    _ensure_additive_columns()
     Base.metadata.create_all(bind=engine)
+    seed_demo_accounts(db)
     if not force:
         dest_count = db.query(Destination).count()
         cat_count = db.query(DestinationCategory).count()

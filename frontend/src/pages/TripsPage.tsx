@@ -210,14 +210,13 @@ export const TripsPage: React.FC = () => {
                 >
                   <CheckSquare className="w-3.5 h-3.5 text-saffron-600" /> Checklist
                 </Link>
-                <a
-                  href={api.getTripPdfUrl(selectedTrip.id)}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={() => api.downloadTripPdf(selectedTrip.id, selectedTrip.title)}
                   className="flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800"
                 >
                   <FileText className="w-3.5 h-3.5" /> Export PDF
-                </a>
+                </button>
               </div>
 
               <div>

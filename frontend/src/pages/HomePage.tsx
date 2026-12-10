@@ -13,19 +13,36 @@ import {
   Search,
   Sparkles,
   ArrowRight,
+  Bot,
 } from 'lucide-react';
 import { api } from '../api/client';
-import type { KnowledgeSearchResult, Trip } from '../types';
+import { useAuth } from '../context/AuthContext';
+import type { AssistantAskResponse, AssistantStatusResponse, KnowledgeSearchResult, Trip } from '../types';
 
 export const HomePage: React.FC = () => {
+  const { user } = useAuth();
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [ragResults, setRagResults] = useState<KnowledgeSearchResult[]>([]);
   const [ragMode, setRagMode] = useState<string>('');
   const [trips, setTrips] = useState<Trip[]>([]);
 
+  const [aiQuestion, setAiQuestion] = useState('');
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiResponse, setAiResponse] = useState<AssistantAskResponse | null>(null);
+  const [aiStatus, setAiStatus] = useState<AssistantStatusResponse | null>(null);
+  const [aiError, setAiError] = useState('');
+
   useEffect(() => {
-    api.getTrips().then(setTrips).catch(() => {});
+    if (user) {
+      api.getTrips().then(setTrips).catch(() => {});
+    } else {
+      setTrips([]);
+    }
+  }, [user]);
+
+  useEffect(() => {
+    api.getAssistantStatus().then(setAiStatus).catch(() => {});
   }, []);
 
   const handleSearch = async (e: React.FormEvent) => {
@@ -38,6 +55,21 @@ export const HomePage: React.FC = () => {
       setRagMode(res.mode);
     } finally {
       setSearching(false);
+    }
+  };
+
+  const handleAskAi = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (aiQuestion.trim().length < 2) return;
+    setAiLoading(true);
+    setAiError('');
+    try {
+      const res = await api.askAssistant({ question: aiQuestion.trim(), top_k: 4 });
+      setAiResponse(res);
+    } catch (err) {
+      setAiError(err instanceof Error ? err.message : 'Assistant request failed.');
+    } finally {
+      setAiLoading(false);
     }
   };
 
@@ -126,13 +158,100 @@ export const HomePage: React.FC = () => {
           <div className="text-xs text-slate-500 mt-0.5">Tourism Categories</div>
         </div>
         <div className="bg-white rounded-2xl p-4 border border-slate-200">
-          <div className="text-2xl font-bold text-saffron-600">{trips.length}</div>
-          <div className="text-xs text-slate-500 mt-0.5">Saved Trips in SQLite</div>
+          <div className="text-2xl font-bold text-saffron-600">{user ? trips.length : '—'}</div>
+          <div className="text-xs text-slate-500 mt-0.5">{user ? 'Your Saved Trips' : 'Sign in for Trips'}</div>
         </div>
         <div className="bg-white rounded-2xl p-4 border border-slate-200">
           <div className="text-2xl font-bold text-sahyadri-700">14</div>
           <div className="text-xs text-slate-500 mt-0.5">Official Govt/UNESCO Sources</div>
         </div>
+      </section>
+
+      {/* AI Travel Assistant (Chunked RAG + LangChain + LangGraph + Ollama) */}
+      <section className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <div className="w-9 h-9 rounded-xl bg-saffron-50 text-saffron-600 flex items-center justify-center">
+              <Bot className="w-5 h-5" />
+            </div>
+            <div>
+              <h2 className="text-lg font-bold text-slate-900">AI Travel Assistant</h2>
+              <p className="text-xs text-slate-500">
+                Grounded Q&amp;A powered by Chunked RAG, LangChain, LangGraph &amp; local Ollama
+              </p>
+            </div>
+          </div>
+          {aiStatus && (
+            <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+              <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 font-medium">
+                Chunks: {aiStatus.chunks_count}
+              </span>
+              <span
+                className={`px-2 py-0.5 rounded-full font-medium ${
+                  aiStatus.ollama.available
+                    ? 'bg-emerald-50 text-emerald-700'
+                    : 'bg-amber-50 text-amber-700'
+                }`}
+              >
+                {aiStatus.ollama.available
+                  ? `Ollama: ${aiStatus.ollama.configured_model}`
+                  : 'Ollama offline (Grounded fallback)'}
+              </span>
+            </div>
+          )}
+        </div>
+
+        <form onSubmit={handleAskAi} className="flex flex-col sm:flex-row gap-2.5">
+          <input
+            type="text"
+            value={aiQuestion}
+            onChange={(e) => setAiQuestion(e.target.value)}
+            placeholder="Ask a travel question: e.g. 'What are the best monsoon waterfalls near Pune?' or 'Tell me about Ajanta Caves'"
+            className="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500"
+          />
+          <button
+            type="submit"
+            disabled={aiLoading}
+            className="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 disabled:opacity-60 text-white font-semibold text-sm transition-colors"
+          >
+            {aiLoading ? 'Thinking...' : 'Ask AI'}
+          </button>
+        </form>
+
+        {aiError && (
+          <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs">{aiError}</div>
+        )}
+
+        {aiResponse && (
+          <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+              <span>
+                Workflow: {aiResponse.workflow_steps.join(' → ')} • Engine: {aiResponse.mode}
+              </span>
+              <span className="px-2 py-0.5 rounded bg-white border border-slate-200 font-medium text-slate-700">
+                {aiResponse.llm_used ? `LLM: ${aiResponse.model}` : 'Grounded Retrieval Summary'}
+              </span>
+            </div>
+            <p className="text-sm text-slate-800 whitespace-pre-line leading-relaxed">{aiResponse.answer}</p>
+            {aiResponse.sources.length > 0 && (
+              <div className="pt-2 border-t border-slate-200 grid sm:grid-cols-2 gap-2">
+                {aiResponse.sources.map((src) => (
+                  <Link
+                    key={src.chunk_id}
+                    to={`/explore/${src.destination_id}`}
+                    className="p-2.5 rounded-lg bg-white border border-slate-200 hover:border-saffron-300 transition-colors"
+                  >
+                    <div className="flex items-center justify-between text-xs font-semibold text-slate-900">
+                      <span>{src.title}</span>
+                      <span className="text-saffron-700">{(src.score * 100).toFixed(0)}%</span>
+                    </div>
+                    <p className="text-[11px] text-slate-500 mt-0.5 line-clamp-2">{src.snippet}</p>
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
       </section>
 
       {/* All Modules Grid */}

@@ -309,3 +309,67 @@ export interface KnowledgeSearchResult {
   snippet: string;
   score: number;
 }
+
+export interface User {
+  id: string;
+  email: string;
+  username: string;
+  full_name: string;
+  role: 'admin' | 'user' | string;
+  is_active: boolean;
+  is_demo: boolean;
+  created_at: string;
+}
+
+export interface AuthTokenResponse {
+  access_token: string;
+  token_type: string;
+  expires_in: number;
+  user: User;
+}
+
+export interface DemoAccountInfo {
+  id: string;
+  email: string;
+  username: string;
+  full_name: string;
+  role: string;
+}
+
+export interface AssistantSourceChunk {
+  chunk_id: string;
+  doc_id: string;
+  destination_id: string;
+  title: string;
+  category: string;
+  chunk_index: number;
+  total_chunks: number;
+  source: string;
+  snippet: string;
+  score: number;
+}
+
+export interface AssistantAskResponse {
+  question: string;
+  answer: string;
+  sources: AssistantSourceChunk[];
+  mode: string;
+  llm_used: boolean;
+  model: string | null;
+  fallback_reason: string | null;
+  workflow_steps: string[];
+}
+
+export interface AssistantStatusResponse {
+  rag_mode: string;
+  documents_count: number;
+  chunks_count: number;
+  langchain_enabled: boolean;
+  langgraph_enabled: boolean;
+  ollama: {
+    available: boolean;
+    base_url: string;
+    configured_model: string;
+    model_ready: boolean;
+  };
+}

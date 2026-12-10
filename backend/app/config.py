@@ -1,12 +1,19 @@
 ﻿"""Application configuration and filesystem paths."""
 
 from pathlib import Path
-from pydantic_settings import BaseSettings
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=(".env", "../.env"),
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
     APP_NAME: str = "MahaYatra API"
-    APP_VERSION: str = "1.0.0"
+    APP_VERSION: str = "2.0.0"
+    ENVIRONMENT: str = "development"
 
     BASE_DIR: Path = Path(__file__).resolve().parent.parent
     DATA_DIR: Path = BASE_DIR / "data"
@@ -15,6 +22,20 @@ class Settings(BaseSettings):
     REPORTS_DIR: Path = BASE_DIR / "generated_reports"
 
     DATABASE_URL: str | None = None
+
+    # Authentication & JWT
+    JWT_SECRET_KEY: str = "dev-mahayatra-local-secret-change-in-production-32chars"
+    JWT_ALGORITHM: str = "HS256"
+    JWT_ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440  # 24 hours
+
+    # Local LLM (Ollama)
+    OLLAMA_BASE_URL: str = "http://127.0.0.1:11434"
+    OLLAMA_MODEL: str = "llama3.2"
+    OLLAMA_TIMEOUT_SECONDS: float = 30.0
+
+    # Safety & Rate Limiting
+    RATE_LIMIT_PER_MINUTE: int = 120
+    MAX_REQUEST_BODY_BYTES: int = 2 * 1024 * 1024  # 2 MB
 
     CORS_ORIGINS: list[str] = [
         "http://localhost:5173",

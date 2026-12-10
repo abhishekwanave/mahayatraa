@@ -1,7 +1,7 @@
 """Pydantic schemas for Group Expense Splitter and Travel Checklist."""
 
 from datetime import datetime
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class MemberCreate(BaseModel):
@@ -10,13 +10,12 @@ class MemberCreate(BaseModel):
 
 
 class MemberOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: str
     trip_id: str
     name: str
     email_or_phone: str
-
-    class Config:
-        from_attributes = True
 
 
 class CustomShareIn(BaseModel):
@@ -116,6 +115,8 @@ class ChecklistItemUpdate(BaseModel):
 
 
 class ChecklistItemOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: str
     trip_id: str
     category: str
@@ -124,6 +125,3 @@ class ChecklistItemOut(BaseModel):
     is_custom: bool
     template_id: str
     order_index: int
-
-    class Config:
-        from_attributes = True

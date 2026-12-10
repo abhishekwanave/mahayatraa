@@ -1,7 +1,7 @@
 """Pydantic schemas for Smart Trip Planner, My Trips, and Budget Calculator."""
 
 from datetime import datetime
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class TripGenerateRequest(BaseModel):
@@ -31,11 +31,10 @@ class ItineraryItemIn(BaseModel):
 
 
 class ItineraryItemOut(ItineraryItemIn):
+    model_config = ConfigDict(from_attributes=True)
+
     id: int
     destination_name: str = ""
-
-    class Config:
-        from_attributes = True
 
 
 class TripUpdateRequest(BaseModel):

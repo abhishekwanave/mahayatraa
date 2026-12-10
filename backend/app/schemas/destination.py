@@ -1,19 +1,20 @@
 """Pydantic schemas for Destinations, Categories, Attractions, Images, and Official Sources."""
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 
 class CategoryOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: str
     slug: str
     name: str
     description: str
 
-    class Config:
-        from_attributes = True
-
 
 class OfficialSourceOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: str
     organisation_name: str
     website_title: str
@@ -23,22 +24,20 @@ class OfficialSourceOut(BaseModel):
     verification_status: str
     last_checked: str
 
-    class Config:
-        from_attributes = True
-
 
 class AttractionOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: int
     name: str
     activity_type: str
     recommended_hours: float
     description: str
 
-    class Config:
-        from_attributes = True
-
 
 class ImageOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     id: int
     title: str
     image_url: str
@@ -47,9 +46,6 @@ class ImageOut(BaseModel):
     license: str
     category_id: str
     is_fallback: int
-
-    class Config:
-        from_attributes = True
 
 
 class DestinationSummaryOut(BaseModel):

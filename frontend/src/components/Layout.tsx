@@ -1,5 +1,5 @@
 import React from 'react';
-import { NavLink, Link } from 'react-router-dom';
+import { NavLink, Link, useNavigate } from 'react-router-dom';
 import {
   Compass,
   Map,
@@ -13,7 +13,11 @@ import {
   Sun,
   Menu,
   X,
+  LogIn,
+  LogOut,
+  User as UserIcon,
 } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 
 const NAV_ITEMS = [
   { to: '/explore', label: 'Explore Places', icon: Compass },
@@ -30,6 +34,17 @@ const NAV_ITEMS = [
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [mobileOpen, setMobileOpen] = React.useState(false);
+  const { user, logout } = useAuth();
+  const navigate = useNavigate();
+
+  const handleLogout = async () => {
+    await logout();
+    navigate('/login', { replace: true });
+  };
+
+  if (!user) {
+    return <>{children}</>;
+  }
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
@@ -66,6 +81,39 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             ))}
           </nav>
 
+          <div className="hidden lg:flex items-center gap-2 shrink-0">
+            {user ? (
+              <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-medium text-slate-700">
+                  <UserIcon className="w-3.5 h-3.5 text-saffron-600" />
+                  <span className="max-w-[110px] truncate">{user.full_name}</span>
+                  {user.role === 'admin' && (
+                    <span className="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[10px] font-semibold">
+                      admin
+                    </span>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:bg-rose-50 hover:text-rose-700 transition-colors"
+                  title="Sign out"
+                >
+                  <LogOut className="w-3.5 h-3.5" />
+                  Logout
+                </button>
+              </div>
+            ) : (
+              <Link
+                to="/login"
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-saffron-600 hover:bg-saffron-700 text-white text-xs font-semibold transition-colors"
+              >
+                <LogIn className="w-3.5 h-3.5" />
+                Sign In
+              </Link>
+            )}
+          </div>
+
           <button
             type="button"
             onClick={() => setMobileOpen(!mobileOpen)}
@@ -95,6 +143,30 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 {label}
               </NavLink>
             ))}
+            <div className="col-span-2 pt-2 mt-1 border-t border-slate-100">
+              {user ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    handleLogout();
+                    setMobileOpen(false);
+                  }}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-rose-50 text-rose-700 text-xs font-semibold"
+                >
+                  <LogOut className="w-4 h-4" />
+                  Sign Out ({user.username})
+                </button>
+              ) : (
+                <Link
+                  to="/login"
+                  onClick={() => setMobileOpen(false)}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-saffron-600 text-white text-xs font-semibold"
+                >
+                  <LogIn className="w-4 h-4" />
+                  Sign In
+                </Link>
+              )}
+            </div>
           </nav>
         )}
       </header>

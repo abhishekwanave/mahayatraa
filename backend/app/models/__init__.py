@@ -10,8 +10,10 @@ from app.models.destination import (
 from app.models.trip import ItineraryItem, Trip, TripBudget, TripDestination
 from app.models.expense import ExpenseShare, Settlement, TripExpense, TripMember
 from app.models.checklist import TripChecklistItem
+from app.models.user import User
 
 __all__ = [
+    "User",
     "DestinationCategory",
     "OfficialSource",
     "Destination",

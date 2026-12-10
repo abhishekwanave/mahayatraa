@@ -54,3 +54,6 @@ backend/generated_reports/
 
 # TypeScript cache
 *.tsbuildinfo
+
+# Local demo credentials
+docs/DEMO_ACCOUNT_CREDENTIALS.txt

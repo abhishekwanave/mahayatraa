@@ -82,14 +82,13 @@ export const ReportsPage: React.FC = () => {
           </ul>
         </div>
 
-        <a
-          href={api.getTripPdfUrl(trip.id)}
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          type="button"
+          onClick={() => api.downloadTripPdf(trip.id, trip.title)}
           className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-semibold text-sm shadow-sm"
         >
           <Download className="w-4 h-4" /> Download PDF Travel Report
-        </a>
+        </button>
       </div>
     </div>
   );

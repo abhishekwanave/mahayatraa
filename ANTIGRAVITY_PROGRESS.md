@@ -42,3 +42,9 @@
 - **Real Destination Photographs**: Added `backend/scripts/fetch_verified_images.py` querying Wikipedia/Wikimedia APIs, verifying HTTP 200 `image/*` payloads, and caching **24 verified real photographs** in `backend/static/destination_photos/` served via `/api/gallery/photo/{destination_id}`, with **51** honest local vector fallbacks (`/api/gallery/destination/{destination_id}.svg`) where Wikipedia had no verified photo.
 - **Image Verification Report**: Generated `IMAGE_VERIFICATION_REPORT.md` covering all 75 destinations.
 - **Verification**: `validate_datasets.py` (48 JSON files, 75 destinations), `pytest -v` (**6/6 passed** in 13.49s), and `npm run build` (`tsc -b && vite build`, exit code 0 in 4.40s).
+
+## Phase 8: Authentication, Chunked RAG, LangChain, LangGraph & Local Dev Upgrade (Completed)
+- **Local Dev & Pydantic v2**: Updated `frontend/src/api/client.ts` to use `VITE_API_BASE_URL ?? ''`, created `.env.example` / `.env`, added `RequestSafetyMiddleware` in `main.py`, and migrated all 7 schemas to `ConfigDict(from_attributes=True)`.
+- **Argon2 + JWT Auth & 4 Demo Accounts**: Added `User` model, `owner_user_id` on `Trip`, `core/security.py`, `core/dependencies.py`, `services/auth_service.py`, `routers/auth.py`, `AuthContext.tsx`, `ProtectedRoute.tsx`, `LoginPage.tsx`, and authenticated PDF downloads. Protected private trip, expense, checklist, calendar, and report routes.
+- **Chunked RAG, Ollama, LangChain & LangGraph**: Added `document_chunking_service.py`, upgraded `rag_service.py` (`mahayatra_knowledge_chunks` + metadata filtering), `llm_service.py` (Ollama), `langchain_service.py`, `workflows/rag_workflow.py`, `workflows/trip_planning_workflow.py`, and `routers/assistant.py`.
+- **UI, PDF & VS Code**: Added AI Travel Assistant UI on `HomePage.tsx`, page-numbered footer in `pdf_generator.py`, `.vscode/` config files, and `docs/FINAL_UPGRADE_REPORT.md`.

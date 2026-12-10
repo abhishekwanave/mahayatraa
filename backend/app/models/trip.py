@@ -11,6 +11,7 @@ class Trip(Base):
     __tablename__ = "trips"
 
     id = Column(String, primary_key=True, index=True)
+    owner_user_id = Column(String, ForeignKey("users.id", ondelete="SET NULL"), nullable=True, index=True)
     title = Column(String, nullable=False)
     starting_location = Column(String, nullable=False)
     start_date = Column(String, nullable=False)  # ISO YYYY-MM-DD

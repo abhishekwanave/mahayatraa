@@ -232,5 +232,18 @@ def generate_trip_pdf(db: Session, trip: Trip) -> Path:
                 )
             )
 
-    doc.build(elements)
+    def _draw_footer(canvas, doc_obj):
+        canvas.saveState()
+        canvas.setFont("Helvetica", 8)
+        canvas.setFillColor(colors.HexColor("#64748B"))
+        canvas.line(16 * mm, 13 * mm, A4[0] - 16 * mm, 13 * mm)
+        canvas.drawString(
+            16 * mm,
+            8.5 * mm,
+            "MahaYatra Travel Dossier — Verified official fees distinguished from planning estimates",
+        )
+        canvas.drawRightString(A4[0] - 16 * mm, 8.5 * mm, f"Page {canvas.getPageNumber()}")
+        canvas.restoreState()
+
+    doc.build(elements, onFirstPage=_draw_footer, onLaterPages=_draw_footer)
     return out_path

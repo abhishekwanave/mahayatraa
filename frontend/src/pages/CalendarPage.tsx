@@ -163,14 +163,13 @@ export const CalendarPage: React.FC = () => {
                   >
                     Open in My Trips
                   </Link>
-                  <a
-                    href={api.getTripPdfUrl(selectedEvent.trip_id)}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <button
+                    type="button"
+                    onClick={() => api.downloadTripPdf(selectedEvent.trip_id, selectedEvent.title)}
                     className="flex-1 text-center py-2 rounded-xl bg-saffron-600 text-white text-xs font-semibold"
                   >
                     Download PDF
-                  </a>
+                  </button>
                 </div>
               </div>
             )}

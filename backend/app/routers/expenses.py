@@ -4,8 +4,9 @@ import uuid
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
+from app.core.dependencies import ensure_trip_access, get_current_user
 from app.database import get_db
-from app.models import ExpenseShare, Settlement, Trip, TripExpense, TripMember
+from app.models import ExpenseShare, Settlement, Trip, TripExpense, TripMember, User
 from app.schemas.expense import (
     ExpenseCreate,
     ExpenseOut,
@@ -21,22 +22,23 @@ from app.services.expense_splitter import compute_equal_shares, compute_expense_
 router = APIRouter(prefix="/api/trips/{trip_id}", tags=["Expenses"])
 
 
-def _get_trip_or_404(db: Session, trip_id: str) -> Trip:
+def _get_trip_or_404(db: Session, trip_id: str, current_user: User) -> Trip:
     trip = db.get(Trip, trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
+    ensure_trip_access(trip, current_user)
     return trip
 
 
 @router.get("/members", response_model=list[MemberOut])
-def list_members(trip_id: str, db: Session = Depends(get_db)):
-    trip = _get_trip_or_404(db, trip_id)
+def list_members(trip_id: str, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    trip = _get_trip_or_404(db, trip_id, current_user)
     return trip.members
 
 
 @router.post("/members", response_model=MemberOut, status_code=201)
-def add_member(trip_id: str, payload: MemberCreate, db: Session = Depends(get_db)):
-    _get_trip_or_404(db, trip_id)
+def add_member(trip_id: str, payload: MemberCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    _get_trip_or_404(db, trip_id, current_user)
     member = TripMember(
         id=f"mem-{uuid.uuid4().hex[:10]}",
         trip_id=trip_id,
@@ -50,7 +52,8 @@ def add_member(trip_id: str, payload: MemberCreate, db: Session = Depends(get_db
 
 
 @router.delete("/members/{member_id}")
-def delete_member(trip_id: str, member_id: str, db: Session = Depends(get_db)):
+def delete_member(trip_id: str, member_id: str, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    _get_trip_or_404(db, trip_id, current_user)
     member = db.get(TripMember, member_id)
     if not member or member.trip_id != trip_id:
         raise HTTPException(status_code=404, detail="Member not found.")
@@ -84,14 +87,14 @@ def _expense_to_out(e: TripExpense) -> ExpenseOut:
 
 
 @router.get("/expenses", response_model=list[ExpenseOut])
-def list_expenses(trip_id: str, db: Session = Depends(get_db)):
-    trip = _get_trip_or_404(db, trip_id)
+def list_expenses(trip_id: str, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    trip = _get_trip_or_404(db, trip_id, current_user)
     return [_expense_to_out(e) for e in trip.expenses]
 
 
 @router.post("/expenses", response_model=ExpenseOut, status_code=201)
-def create_expense(trip_id: str, payload: ExpenseCreate, db: Session = Depends(get_db)):
-    trip = _get_trip_or_404(db, trip_id)
+def create_expense(trip_id: str, payload: ExpenseCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    trip = _get_trip_or_404(db, trip_id, current_user)
     member_ids = [m.id for m in trip.members]
     if not member_ids:
         raise HTTPException(status_code=400, detail="Add at least one group member before recording expenses.")
@@ -133,7 +136,8 @@ def create_expense(trip_id: str, payload: ExpenseCreate, db: Session = Depends(g
 
 
 @router.delete("/expenses/{expense_id}")
-def delete_expense(trip_id: str, expense_id: str, db: Session = Depends(get_db)):
+def delete_expense(trip_id: str, expense_id: str, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    _get_trip_or_404(db, trip_id, current_user)
     exp = db.get(TripExpense, expense_id)
     if not exp or exp.trip_id != trip_id:
         raise HTTPException(status_code=404, detail="Expense not found.")
@@ -143,14 +147,14 @@ def delete_expense(trip_id: str, expense_id: str, db: Session = Depends(get_db))
 
 
 @router.get("/expenses/summary", response_model=ExpenseSummaryOut)
-def get_expense_summary(trip_id: str, db: Session = Depends(get_db)):
-    trip = _get_trip_or_404(db, trip_id)
+def get_expense_summary(trip_id: str, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    trip = _get_trip_or_404(db, trip_id, current_user)
     return compute_expense_summary(db, trip)
 
 
 @router.post("/settlements", response_model=SettlementOut, status_code=201)
-def record_settlement(trip_id: str, payload: SettlementCreate, db: Session = Depends(get_db)):
-    trip = _get_trip_or_404(db, trip_id)
+def record_settlement(trip_id: str, payload: SettlementCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    trip = _get_trip_or_404(db, trip_id, current_user)
     member_map = {m.id: m.name for m in trip.members}
     if payload.from_member_id not in member_map or payload.to_member_id not in member_map:
         raise HTTPException(status_code=400, detail="Both members must belong to this trip.")

@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from app.database import SessionLocal
 from app.main import health_check
+from app.models import User
 from app.routers import calendar, checklists, destinations, expenses, gallery, knowledge, reports, trips
 from app.schemas.expense import ChecklistItemCreate, ChecklistItemUpdate, ExpenseCreate, MemberCreate, SettlementCreate
 from app.schemas.trip import TripGenerateRequest, TripUpdateRequest
@@ -80,6 +81,8 @@ def test_unverified_entry_fee_not_treated_as_free():
 def test_full_trip_lifecycle_expenses_checklist_calendar_pdf():
     db = _get_db()
     trip_id = None
+    demo_user = db.get(User, "usr-demo-user")
+    assert demo_user is not None
     try:
         # 1. Create & save trip
         trip = trips.create_and_save_trip(
@@ -96,25 +99,26 @@ def test_full_trip_lifecycle_expenses_checklist_calendar_pdf():
                 available_budget_inr=20000,
             ),
             db=db,
+            current_user=demo_user,
         )
         trip_id = trip.id
         assert len(trip.itinerary_items) >= 3
 
         # 2. Update trip status
-        updated = trips.update_trip(trip_id, TripUpdateRequest(notes="Verified test note"), db=db)
+        updated = trips.update_trip(trip_id, TripUpdateRequest(notes="Verified test note"), db=db, current_user=demo_user)
         assert updated.notes == "Verified test note"
 
         # 3. Duplicate trip & check Calendar overlap detection
-        dup = trips.duplicate_trip(trip_id, db=db)
-        cal = calendar.list_calendar_events(month="", db=db)
+        dup = trips.duplicate_trip(trip_id, db=db, current_user=demo_user)
+        cal = calendar.list_calendar_events(month="", db=db, current_user=demo_user)
         matching = [e for e in cal["events"] if e["trip_id"] in (trip_id, dup.id)]
         assert len(matching) == 2
         assert all(e["has_overlap"] is True for e in matching)
-        trips.delete_trip(dup.id, db=db)
+        trips.delete_trip(dup.id, db=db, current_user=demo_user)
 
         # 4. Group Expense Splitter: add 2 members, record expense, check balances & settlement
-        m1 = expenses.add_member(trip_id, MemberCreate(name="Aarav"), db=db)
-        m2 = expenses.add_member(trip_id, MemberCreate(name="Meera"), db=db)
+        m1 = expenses.add_member(trip_id, MemberCreate(name="Aarav"), db=db, current_user=demo_user)
+        m2 = expenses.add_member(trip_id, MemberCreate(name="Meera"), db=db, current_user=demo_user)
 
         expenses.create_expense(
             trip_id,
@@ -127,8 +131,9 @@ def test_full_trip_lifecycle_expenses_checklist_calendar_pdf():
                 expense_date="2026-12-15",
             ),
             db=db,
+            current_user=demo_user,
         )
-        summary = expenses.get_expense_summary(trip_id, db=db)
+        summary = expenses.get_expense_summary(trip_id, db=db, current_user=demo_user)
         assert summary["total_actual_spent_inr"] == 3000.0
         assert len(summary["suggested_settlements"]) == 1
         s = summary["suggested_settlements"][0]
@@ -145,31 +150,33 @@ def test_full_trip_lifecycle_expenses_checklist_calendar_pdf():
                 settled_date="2026-12-16",
             ),
             db=db,
+            current_user=demo_user,
         )
-        summary2 = expenses.get_expense_summary(trip_id, db=db)
+        summary2 = expenses.get_expense_summary(trip_id, db=db, current_user=demo_user)
         assert len(summary2["suggested_settlements"]) == 0
 
         # 5. Checklist
-        chk_list = checklists.get_trip_checklist(trip_id, db=db)
+        chk_list = checklists.get_trip_checklist(trip_id, db=db, current_user=demo_user)
         assert len(chk_list) >= 5
-        toggled = checklists.update_checklist_item(chk_list[0].id, ChecklistItemUpdate(is_completed=True), db=db)
+        toggled = checklists.update_checklist_item(chk_list[0].id, ChecklistItemUpdate(is_completed=True), db=db, current_user=demo_user)
         assert toggled.is_completed is True
 
         custom_item = checklists.add_custom_checklist_item(
             trip_id,
             ChecklistItemCreate(category="Personal", title="Carry Torch"),
             db=db,
+            current_user=demo_user,
         )
         assert custom_item.is_custom is True
 
         # 6. PDF Report Generation
-        pdf_resp = reports.download_trip_report_pdf(trip_id, db=db)
+        pdf_resp = reports.download_trip_report_pdf(trip_id, db=db, current_user=demo_user)
         pdf_path = Path(pdf_resp.path)
         assert pdf_path.exists()
         assert pdf_path.read_bytes()[:4] == b"%PDF"
     finally:
         if trip_id:
-            trips.delete_trip(trip_id, db=db)
+            trips.delete_trip(trip_id, db=db, current_user=demo_user)
         db.close()
 
 
