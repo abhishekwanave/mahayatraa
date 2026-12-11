@@ -4,9 +4,8 @@ from datetime import datetime
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
 
-from app.core.dependencies import get_current_user
 from app.database import get_db
-from app.models import Trip, User
+from app.models import Trip
 
 router = APIRouter(prefix="/api/calendar", tags=["Calendar"])
 
@@ -15,12 +14,8 @@ router = APIRouter(prefix="/api/calendar", tags=["Calendar"])
 def list_calendar_events(
     month: str = Query(default="", description="Optional YYYY-MM filter"),
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
-    q = db.query(Trip)
-    if current_user.role != "admin":
-        q = q.filter((Trip.owner_user_id == current_user.id) | (Trip.owner_user_id.is_(None)))
-    trips = q.order_by(Trip.start_date.asc()).all()
+    trips = db.query(Trip).order_by(Trip.start_date.asc()).all()
     today_str = datetime.now().strftime("%Y-%m-%d")
 
     events = []

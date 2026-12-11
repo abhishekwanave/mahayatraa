@@ -23,15 +23,10 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str | None = None
 
-    # Authentication & JWT
-    JWT_SECRET_KEY: str = "dev-mahayatra-local-secret-change-in-production-32chars"
-    JWT_ALGORITHM: str = "HS256"
-    JWT_ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440  # 24 hours
-
-    # Local LLM (Ollama)
-    OLLAMA_BASE_URL: str = "http://127.0.0.1:11434"
-    OLLAMA_MODEL: str = "llama3.2"
-    OLLAMA_TIMEOUT_SECONDS: float = 30.0
+    # Google Gemini LLM
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-2.5-flash-lite"
+    GEMINI_TIMEOUT_SECONDS: float = 30.0
 
     # Safety & Rate Limiting
     RATE_LIMIT_PER_MINUTE: int = 120

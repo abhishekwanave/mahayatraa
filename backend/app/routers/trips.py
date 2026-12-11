@@ -5,7 +5,6 @@ import uuid
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 
-from app.core.dependencies import ensure_trip_access, get_current_user
 from app.database import get_db
 from app.models import (
     Destination,
@@ -13,7 +12,6 @@ from app.models import (
     Trip,
     TripBudget,
     TripDestination,
-    User,
 )
 from app.schemas.trip import (
     BudgetBreakdownOut,
@@ -158,7 +156,6 @@ def preview_trip_plan(payload: TripGenerateRequest, db: Session = Depends(get_db
 def create_and_save_trip(
     payload: TripGenerateRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     """Generate and persist a complete trip, itinerary, budget, and default checklist in SQLite."""
     destinations = _load_ordered_destinations(db, payload.destination_ids)
@@ -192,7 +189,7 @@ def create_and_save_trip(
     trip_id = f"trip-{uuid.uuid4().hex[:10]}"
     trip = Trip(
         id=trip_id,
-        owner_user_id=current_user.id,
+        owner_user_id=None,
         title=payload.title.strip(),
         starting_location=payload.starting_location.strip(),
         start_date=payload.start_date,
@@ -252,11 +249,8 @@ def create_and_save_trip(
 def list_trips(
     status: str = Query(default="", description="Filter by upcoming, completed, or empty for all"),
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     q = db.query(Trip)
-    if current_user.role != "admin":
-        q = q.filter((Trip.owner_user_id == current_user.id) | (Trip.owner_user_id.is_(None)))
     if status:
         q = q.filter(Trip.status == status)
     trips = q.order_by(Trip.start_date.asc()).all()
@@ -267,12 +261,10 @@ def list_trips(
 def get_trip(
     trip_id: str,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     trip = db.get(Trip, trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
-    ensure_trip_access(trip, current_user)
     return _trip_to_out(trip)
 
 
@@ -281,12 +273,10 @@ def update_trip(
     trip_id: str,
     payload: TripUpdateRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     trip = db.get(Trip, trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
-    ensure_trip_access(trip, current_user)
 
     if payload.title is not None:
         trip.title = payload.title.strip()
@@ -382,13 +372,11 @@ def update_trip(
 def regenerate_itinerary(
     trip_id: str,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     """Regenerate the day-wise itinerary and budget for an existing trip from its current parameters."""
     trip = db.get(Trip, trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
-    ensure_trip_access(trip, current_user)
 
     destinations = [td.destination for td in trip.destinations]
     itinerary = generate_daywise_itinerary(
@@ -424,17 +412,15 @@ def regenerate_itinerary(
 def duplicate_trip(
     trip_id: str,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     src = db.get(Trip, trip_id)
     if not src:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
-    ensure_trip_access(src, current_user)
 
     new_id = f"trip-{uuid.uuid4().hex[:10]}"
     dup = Trip(
         id=new_id,
-        owner_user_id=current_user.id,
+        owner_user_id=None,
         title=f"{src.title} (Copy)",
         starting_location=src.starting_location,
         start_date=src.start_date,
@@ -496,12 +482,10 @@ def duplicate_trip(
 def delete_trip(
     trip_id: str,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
 ):
     trip = db.get(Trip, trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip '{trip_id}' not found.")
-    ensure_trip_access(trip, current_user)
     db.delete(trip)
     db.commit()
     return {"deleted": True, "trip_id": trip_id}

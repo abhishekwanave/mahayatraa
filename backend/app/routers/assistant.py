@@ -1,4 +1,4 @@
-"""AI Travel Assistant API routes powered by Chunked RAG, LangChain, LangGraph, and local Ollama."""
+"""AI Travel Assistant API routes powered by Chunked RAG, LangChain, LangGraph, and Google Gemini."""
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models import Destination
 from app.schemas.trip import TripGenerateRequest
-from app.services.llm_service import check_ollama_health
+from app.services.llm_service import check_gemini_health
 from app.services.rag_service import knowledge_service
 from app.workflows.rag_workflow import rag_workflow
 from app.workflows.trip_planning_workflow import trip_planning_workflow
@@ -26,14 +26,14 @@ class AskAssistantRequest(BaseModel):
 def assistant_status():
     if knowledge_service.mode == "uninitialized":
         knowledge_service.initialize()
-    ollama = check_ollama_health()
+    gemini = check_gemini_health()
     return {
         "rag_mode": knowledge_service.mode,
         "documents_count": len(knowledge_service.docs),
         "chunks_count": len(knowledge_service.chunks),
         "langchain_enabled": True,
         "langgraph_enabled": True,
-        "ollama": ollama,
+        "gemini": gemini,
     }
 
 

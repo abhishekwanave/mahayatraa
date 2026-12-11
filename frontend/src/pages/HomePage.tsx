@@ -16,11 +16,9 @@ import {
   Bot,
 } from 'lucide-react';
 import { api } from '../api/client';
-import { useAuth } from '../context/AuthContext';
 import type { AssistantAskResponse, AssistantStatusResponse, KnowledgeSearchResult, Trip } from '../types';
 
 export const HomePage: React.FC = () => {
-  const { user } = useAuth();
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [ragResults, setRagResults] = useState<KnowledgeSearchResult[]>([]);
@@ -34,12 +32,8 @@ export const HomePage: React.FC = () => {
   const [aiError, setAiError] = useState('');
 
   useEffect(() => {
-    if (user) {
-      api.getTrips().then(setTrips).catch(() => {});
-    } else {
-      setTrips([]);
-    }
-  }, [user]);
+    api.getTrips().then(setTrips).catch(() => {});
+  }, []);
 
   useEffect(() => {
     api.getAssistantStatus().then(setAiStatus).catch(() => {});
@@ -158,8 +152,8 @@ export const HomePage: React.FC = () => {
           <div className="text-xs text-slate-500 mt-0.5">Tourism Categories</div>
         </div>
         <div className="bg-white rounded-2xl p-4 border border-slate-200">
-          <div className="text-2xl font-bold text-saffron-600">{user ? trips.length : '—'}</div>
-          <div className="text-xs text-slate-500 mt-0.5">{user ? 'Your Saved Trips' : 'Sign in for Trips'}</div>
+          <div className="text-2xl font-bold text-saffron-600">{trips.length}</div>
+          <div className="text-xs text-slate-500 mt-0.5">Saved Trips</div>
         </div>
         <div className="bg-white rounded-2xl p-4 border border-slate-200">
           <div className="text-2xl font-bold text-sahyadri-700">14</div>
@@ -167,7 +161,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* AI Travel Assistant (Chunked RAG + LangChain + LangGraph + Ollama) */}
+      {/* AI Travel Assistant (Chunked RAG + LangChain + LangGraph + Google Gemini) */}
       <section className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
@@ -177,7 +171,7 @@ export const HomePage: React.FC = () => {
             <div>
               <h2 className="text-lg font-bold text-slate-900">AI Travel Assistant</h2>
               <p className="text-xs text-slate-500">
-                Grounded Q&amp;A powered by Chunked RAG, LangChain, LangGraph &amp; local Ollama
+                Grounded Q&amp;A powered by Chunked RAG, LangChain, LangGraph &amp; Google Gemini
               </p>
             </div>
           </div>
@@ -188,14 +182,14 @@ export const HomePage: React.FC = () => {
               </span>
               <span
                 className={`px-2 py-0.5 rounded-full font-medium ${
-                  aiStatus.ollama.available
+                  aiStatus.gemini.available
                     ? 'bg-emerald-50 text-emerald-700'
                     : 'bg-amber-50 text-amber-700'
                 }`}
               >
-                {aiStatus.ollama.available
-                  ? `Ollama: ${aiStatus.ollama.configured_model}`
-                  : 'Ollama offline (Grounded fallback)'}
+                {aiStatus.gemini.available
+                  ? `Gemini: ${aiStatus.gemini.configured_model}`
+                  : 'Gemini unavailable (Grounded fallback)'}
               </span>
             </div>
           )}

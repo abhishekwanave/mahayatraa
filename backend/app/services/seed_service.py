@@ -13,7 +13,6 @@ from app.models import (
     DestinationImage,
     OfficialSource,
 )
-from app.services.auth_service import seed_demo_accounts
 
 
 def _ensure_additive_columns() -> None:
@@ -33,12 +32,11 @@ def _load_json(relative_path: str):
 
 
 def seed_reference_data(db: Session, force: bool = False) -> dict[str, int]:
-    """Upsert reference tables (categories, sources, 75 destinations, attractions, images)
-    and seed 4 demo user accounts. Preserves all user-created trips, expenses, checklists, and settlements.
+    """Upsert reference tables (categories, sources, 75 destinations, attractions, images).
+    Preserves all user-created trips, expenses, checklists, and settlements.
     """
     _ensure_additive_columns()
     Base.metadata.create_all(bind=engine)
-    seed_demo_accounts(db)
     if not force:
         dest_count = db.query(Destination).count()
         cat_count = db.query(DestinationCategory).count()

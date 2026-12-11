@@ -9,7 +9,7 @@ from fastapi.responses import JSONResponse
 
 from app.config import settings
 from app.database import SessionLocal
-from app.routers import assistant, auth, calendar, checklists, destinations, expenses, gallery, knowledge, reports, trips
+from app.routers import assistant, calendar, checklists, destinations, expenses, gallery, knowledge, reports, trips
 from app.services.rag_service import knowledge_service
 from app.services.seed_service import seed_reference_data
 
@@ -80,7 +80,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(auth.router)
 app.include_router(assistant.router)
 app.include_router(destinations.router)
 app.include_router(trips.router)

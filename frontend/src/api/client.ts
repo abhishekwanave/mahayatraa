@@ -1,7 +1,6 @@
 import type {
   AssistantAskResponse,
   AssistantStatusResponse,
-  AuthTokenResponse,
   CalendarEvent,
   Category,
   ChecklistItem,
@@ -14,49 +13,21 @@ import type {
   Trip,
   TripExpense,
   TripMember,
-  User,
 } from '../types';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '';
-const TOKEN_STORAGE_KEY = 'mahayatra_access_token';
-
-export function getStoredToken(): string | null {
-  try {
-    return localStorage.getItem(TOKEN_STORAGE_KEY);
-  } catch {
-    return null;
-  }
-}
-
-export function setStoredToken(token: string | null): void {
-  try {
-    if (token) {
-      localStorage.setItem(TOKEN_STORAGE_KEY, token);
-    } else {
-      localStorage.removeItem(TOKEN_STORAGE_KEY);
-    }
-  } catch {
-    // Ignore storage errors in restricted contexts
-  }
-}
 
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
-  const token = getStoredToken();
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
-    ...(token ? { Authorization: `Bearer ${token}` } : {}),
     ...((options?.headers as Record<string, string>) || {}),
   };
 
   const res = await fetch(`${API_BASE_URL}${url}`, {
     ...options,
-    credentials: 'include',
     headers,
   });
   if (!res.ok) {
-    if (res.status === 401) {
-      setStoredToken(null);
-    }
     const errBody = await res.json().catch(() => ({}));
     throw new Error(errBody.detail || `Request failed (${res.status})`);
   }
@@ -64,19 +35,6 @@ async function request<T>(url: string, options?: RequestInit): Promise<T> {
 }
 
 export const api = {
-  // Authentication
-  login: (identifier: string, password: string) =>
-    request<AuthTokenResponse>('/api/auth/login', {
-      method: 'POST',
-      body: JSON.stringify({ identifier, password }),
-    }),
-  register: (payload: { email: string; username: string; full_name: string; password: string }) =>
-    request<AuthTokenResponse>('/api/auth/register', {
-      method: 'POST',
-      body: JSON.stringify(payload),
-    }),
-  getMe: () => request<User>('/api/auth/me'),
-  logout: () => request<{ message: string }>('/api/auth/logout', { method: 'POST' }),
   // Destinations
   getCategories: () => request<Category[]>('/api/destinations/categories'),
   getFilterOptions: () => request<{ regions: string[]; districts: string[] }>('/api/destinations/filters'),
@@ -169,15 +127,11 @@ export const api = {
       body: JSON.stringify(payload),
     }),
 
-  // PDF Download URL & Authenticated Download Helper
+  // PDF Download URL & Helper
   getTripPdfUrl: (tripId: string) =>
     `${API_BASE_URL}/api/reports/trip/${tripId}/pdf`,
   downloadTripPdf: async (tripId: string, title = 'Trip_Report') => {
-    const token = getStoredToken();
-    const res = await fetch(`${API_BASE_URL}/api/reports/trip/${tripId}/pdf`, {
-      credentials: 'include',
-      headers: token ? { Authorization: `Bearer ${token}` } : {},
-    });
+    const res = await fetch(`${API_BASE_URL}/api/reports/trip/${tripId}/pdf`);
     if (!res.ok) {
       const errBody = await res.json().catch(() => ({}));
       throw new Error(errBody.detail || `Failed to download PDF (${res.status})`);

@@ -37,6 +37,8 @@ def test_assistant_status_ask_and_plan_explain():
             assert status_data["langchain_enabled"] is True
             assert status_data["langgraph_enabled"] is True
             assert status_data["chunks_count"] >= 75
+            assert "gemini" in status_data
+            assert status_data["gemini"]["configured_model"] == "gemini-2.5-flash-lite"
 
             ask_res = await client.post(
                 "/api/assistant/ask",
@@ -71,3 +73,54 @@ def test_assistant_status_ask_and_plan_explain():
             assert plan_data["workflow_steps"] == ["schedule_itinerary", "calculate_budget", "explain_plan"]
 
     asyncio.run(_run())
+
+
+def test_gemini_error_handling_and_fallbacks(monkeypatch):
+    from google.genai import errors as genai_errors
+    from app.config import settings
+    from app.services import llm_service
+
+    # 1. Missing API key
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    res_missing = llm_service.generate_gemini_response("Hello")
+    assert res_missing["ok"] is False
+    assert res_missing["error_code"] == "missing_api_key"
+
+    # 2. Rate limit (429)
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "test-key-not-real")
+
+    class _RateLimitClient:
+        class models:
+            @staticmethod
+            def generate_content(**kwargs):
+                raise genai_errors.APIError(429, {"error": {"message": "Quota exceeded", "status": "RESOURCE_EXHAUSTED"}})
+
+    monkeypatch.setattr(llm_service, "_create_client", lambda _key: _RateLimitClient())
+    res_429 = llm_service.generate_gemini_response("Hello")
+    assert res_429["ok"] is False
+    assert res_429["error_code"] == "rate_limit"
+
+    # 3. Invalid API key (400/401)
+    class _InvalidKeyClient:
+        class models:
+            @staticmethod
+            def generate_content(**kwargs):
+                raise genai_errors.APIError(400, {"error": {"message": "API key not valid", "status": "INVALID_ARGUMENT"}})
+
+    monkeypatch.setattr(llm_service, "_create_client", lambda _key: _InvalidKeyClient())
+    res_key = llm_service.generate_gemini_response("Hello")
+    assert res_key["ok"] is False
+    assert res_key["error_code"] == "invalid_api_key"
+
+    # 4. Network/timeout error
+    class _TimeoutClient:
+        class models:
+            @staticmethod
+            def generate_content(**kwargs):
+                raise TimeoutError("Request timed out")
+
+    monkeypatch.setattr(llm_service, "_create_client", lambda _key: _TimeoutClient())
+    res_net = llm_service.generate_gemini_response("Hello")
+    assert res_net["ok"] is False
+    assert res_net["error_code"] == "network_error"
